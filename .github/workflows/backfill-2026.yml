@@ -1,0 +1,103 @@
+name: Backfill 2026 Semiconductors News
+
+on:
+  workflow_dispatch:
+    inputs:
+      target_month:
+        description: "수집 대상 월 (ALL 또는 YYYY-MM, 예: 2026-11)"
+        required: true
+        default: "ALL"
+        type: string
+
+permissions:
+  contents: write
+  pull-requests: write
+
+concurrency:
+  group: backfill-semiconductors-2026
+  cancel-in-progress: false
+
+jobs:
+  prepare:
+    runs-on: ubuntu-latest
+    outputs:
+      months: ${{ steps.set-months.outputs.months }}
+    steps:
+      - name: Compute target month list
+        id: set-months
+        run: |
+          TARGET="${{ github.event.inputs.target_month || 'ALL' }}"
+          if [ -z "$TARGET" ] || [ "$TARGET" = "ALL" ]; then
+            echo 'months=["2026-12","2026-11"]' >> "$GITHUB_OUTPUT"
+          else
+            echo "months=[\"${TARGET}\"]" >> "$GITHUB_OUTPUT"
+          fi
+
+  backfill-semi-news:
+    needs: prepare
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    strategy:
+      fail-fast: false
+      max-parallel: 1
+      matrix:
+        month: ${{ fromJson(needs.prepare.outputs.months) }}
+    steps:
+      - name: Checkout base branch
+        uses: actions/checkout@v4
+        with:
+          ref: main
+          fetch-depth: 0
+
+      - name: Set up Python 3.12
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: "pip"
+          cache-dependency-path: requirements.txt
+
+      - name: Install dependencies
+        run: python -m pip install --upgrade pip && pip install -r requirements.txt
+
+      - name: Backfill Semiconductors news for target month
+        env:
+          PYTHONUNBUFFERED: "1"
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          GEMINI_TRIAGE_MODEL: ${{ vars.GEMINI_TRIAGE_MODEL || 'gemini-3.5-flash-lite' }}
+          GEMINI_MODEL_CHAIN: ${{ vars.GEMINI_BACKFILL_MODEL || 'gemini-4-hydrogen,gemini-helium,gemini-3.8-flash' }}
+          GEMINI_HTTP_TIMEOUT: "45"
+          GEMINI_WALL_TIMEOUT: "75"
+        run: |
+          python scripts/generate_news_draft.py --month "${{ matrix.month }}" --backfill-mode || true
+
+      - name: Cooldown between backfill months to prevent RPM spikes
+        run: sleep 20
+
+      - name: Shard, sort, and merge any collected items to main
+        env:
+          GH_TOKEN: ${{ secrets.GH_PAT || github.token }}
+        run: |
+          if [ -z "$(git status --porcelain data/)" ]; then
+            echo "해당 실행(${{ matrix.month }})에서 신규 백필 항목이 없어 커밋을 건너뜁니다."
+            exit 0
+          fi
+
+          python scripts/build_index.py
+
+          BRANCH_NAME="backfill-semi/${{ matrix.month }}-${GITHUB_RUN_ID}"
+          git config user.name "sentryradar-bot"
+          git config user.email "actions@users.noreply.github.com"
+          git checkout -b "$BRANCH_NAME"
+          git add data/
+          if [ -f sitemap.xml ]; then git add sitemap.xml; fi
+          git commit -m "[Backfill] semiconductors news for ${{ matrix.month }}"
+          git fetch origin main
+          git rebase origin/main || (git rebase --abort 2>/dev/null || true)
+          git push -u origin "$BRANCH_NAME"
+
+          PR_URL=$(gh pr create \
+            --base main \
+            --head "$BRANCH_NAME" \
+            --title "[Backfill] 반도체 ${{ matrix.month }} 백필 업데이트" \
+            --body "2026년 월별 역순 백필(${{ matrix.month }}) 자동 수집 결과입니다.")
+          gh pr merge "$PR_URL" --merge --delete-branch
