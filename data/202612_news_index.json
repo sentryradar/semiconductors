@@ -43,6 +43,20 @@
       "is_followup": false
     },
     {
+      "id": "MICRON-HBM-SIC-THERMAL-20261222",
+      "title": "마이크론, HBM 발열 해결 위해 SiC 기술 도입 검토",
+      "original_title": "",
+      "date": "2026-12-22",
+      "company": "Micron",
+      "source_type": "뉴스",
+      "topic": "패키징",
+      "summary": "마이크론(Micron)이 고대역폭메모리(HBM)의 발열 문제를 해결하기 위해 실리콘카바이드(SiC)를 활용하는 방안을 꺼내 들었다고 전자신문이 보도했습니다. HBM은 다수의 D램을 수직으로 적층하는 구조적 특성상 고성능 연산 과정에서 열 제어 기술이 핵심 경쟁력으로 꼽힙니다. 이번 보도는 열전도율이 우수한 SiC 소재를 HBM 방열 및 패키징 구조에 접목하려는 시도로 풀이됩니다. 다만 구체적인 양산 적용 시점과 수율 확보 여부는 향후 공식 발표 및 검증을 통해 확인되어야 합니다.",
+      "takeaway": "HBM 고단 적층 경쟁이 심화됨에 따라 SiC 등 차세대 방열 소재 및 첨단 패키징 기술이 메모리 공급망의 주요 차별화 요소로 부상하고 있습니다.",
+      "source_name": "전자신문",
+      "source_url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9UV1lyNTBaY0h5Q3BpcFVLX3FoX1NMa2luajdmZWZoLTFZU254X3Z6NTF0cFlfYlc4cDcxWHpzVVVLNlAzUWNXYmxyazhsQQ?oc=5",
+      "is_followup": false
+    },
+    {
       "id": "20261222-NVIDIA-SP-DOWNGRADE",
       "title": "S&P, 지배구조 우려 및 수출 조사 속 엔비디아 신용등급 1단계 하향",
       "original_title": "S&P downgrades Nvidia by one notch amid governance concerns, export scrutiny",
@@ -68,6 +82,20 @@
       "takeaway": "핵심 장비 공급사의 수출 통제 우려 제기는 글로벌 파운드리 및 메모리 설비투자 일정 전반의 불확실성 요인으로 작용할 수 있습니다.",
       "source_name": "Bloomberg",
       "source_url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQUWVSV25hQXRLWURZdk5GUUZETGVxdFplbDRlZXV3dy0yd0JpTm5IcjAzcUFKYzBaQzJfYy1PaG9lOHFZaEhuVjNiOUp3YTVUMUkxYjQ5ekROTU1NSGpxMDdhMW5sUlF0U05fQnlDODdoQmpuNG5nYkNqdDE0aWRMdkRxaEoxampCbFBPN0VCX0JCMUxNZ2RvVGFHQnMydFktVm1EZHVtMVFId2U0aXlLZjJSc1M?oc=5",
+      "is_followup": false
+    },
+    {
+      "id": "SAMSUNG-HBM-SHIPMENT-SHARE-20261221",
+      "title": "삼성전자, 내년 HBM 출하량 점유율 40%로 1위 전망",
+      "original_title": "",
+      "date": "2026-12-21",
+      "company": "삼성전자",
+      "source_type": "뉴스",
+      "topic": "메모리",
+      "summary": "삼성전자가 내년 고대역폭메모리(HBM) 시장에서 출하량 기준 점유율 40%를 기록하며 1위에 오를 것이라는 전망이 나왔다고 연합뉴스가 보도했습니다. 글로벌 AI 가속기 수요 확대 속에서 HBM 출하량 비중은 메모리 반도체 기업들의 핵심 실적 지표로 작용하고 있습니다. 이번 수치는 내년 시장 판도에 대한 전망치로, 실제 점유율 달성은 주요 고객사 공급 확대와 선단 공정 수율 안정화에 달려 있습니다. 향후 경쟁사들의 증설 속도와 차세대 HBM 제품 양산 일정에 따라 시장 구도는 변동될 수 있습니다.",
+      "takeaway": "HBM 출하량 1위 전망이 현실화되기 위해서는 차세대 제품 품질 인증 및 대규모 양산 수율 확보가 관건입니다.",
+      "source_name": "연합뉴스",
+      "source_url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBnWmJiVWJpTDlsQUhUeV9VMmkwRk96a083cnZ2SXNlaFNoLWtIbWxkMG9PcmF6aGFwOERnV0pERjhodVhuZjQ1ZnZnME9tZG1TWUtEZUZ0dlljVlNoMF9hadIBYEFVX3lxTFBnWmJiVWJpTDlsQUhUeV9VMmkwRk96a083cnZ2SXNlaFNoLWtIbWxkMG9PcmF6aGFwOERnV0pERjhodVhuZjQ1ZnZnME9tZG1TWUtEZUZ0dlljVlNoMF9haQ?oc=5",
       "is_followup": false
     }
   ]
