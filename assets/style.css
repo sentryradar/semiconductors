@@ -1809,3 +1809,38 @@ tr:last-child td {
 [data-theme="dark"] .badge--lab-mistral { color: #f87171; background: rgba(248, 113, 113, 0.14); border-color: rgba(248, 113, 113, 0.32); }
 .badge--lab-alibaba { color: #6d28d9; background: rgba(109, 40, 217, 0.09); border-color: rgba(109, 40, 217, 0.26); }
 [data-theme="dark"] .badge--lab-alibaba { color: #a78bfa; background: rgba(167, 139, 250, 0.14); border-color: rgba(167, 139, 250, 0.34); }
+
+.badge--semi-nvidia { color: #4d7c0f; background: rgba(77, 124, 15, 0.1); border-color: rgba(77, 124, 15, 0.28); }
+[data-theme="dark"] .badge--semi-nvidia { color: #a3e635; background: rgba(163, 230, 53, 0.14); border-color: rgba(163, 230, 53, 0.32); }
+.badge--semi-amd { color: #b91c1c; background: rgba(185, 28, 28, 0.09); border-color: rgba(185, 28, 28, 0.26); }
+[data-theme="dark"] .badge--semi-amd { color: #f87171; background: rgba(248, 113, 113, 0.14); border-color: rgba(248, 113, 113, 0.32); }
+.badge--semi-broadcom { color: #be123c; background: rgba(190, 18, 60, 0.09); border-color: rgba(190, 18, 60, 0.26); }
+[data-theme="dark"] .badge--semi-broadcom { color: #fb7185; background: rgba(251, 113, 133, 0.14); border-color: rgba(251, 113, 133, 0.32); }
+.badge--semi-qualcomm { color: #1d4ed8; background: rgba(29, 78, 216, 0.09); border-color: rgba(29, 78, 216, 0.26); }
+[data-theme="dark"] .badge--semi-qualcomm { color: #60a5fa; background: rgba(96, 165, 250, 0.14); border-color: rgba(96, 165, 250, 0.32); }
+.badge--semi-arm { color: #0369a1; background: rgba(3, 105, 161, 0.09); border-color: rgba(3, 105, 161, 0.26); }
+[data-theme="dark"] .badge--semi-arm { color: #38bdf8; background: rgba(56, 189, 248, 0.14); border-color: rgba(56, 189, 248, 0.32); }
+.badge--semi-tsmc { color: #991b1b; background: rgba(153, 27, 27, 0.09); border-color: rgba(153, 27, 27, 0.26); }
+[data-theme="dark"] .badge--semi-tsmc { color: #fca5a5; background: rgba(248, 113, 113, 0.14); border-color: rgba(248, 113, 113, 0.32); }
+.badge--semi-intel { color: #0068b5; background: rgba(0, 104, 181, 0.09); border-color: rgba(0, 104, 181, 0.26); }
+[data-theme="dark"] .badge--semi-intel { color: #38bdf8; background: rgba(56, 189, 248, 0.14); border-color: rgba(56, 189, 248, 0.32); }
+.badge--semi-samsung { color: #1428a0; background: rgba(20, 40, 160, 0.09); border-color: rgba(20, 40, 160, 0.26); }
+[data-theme="dark"] .badge--semi-samsung { color: #818cf8; background: rgba(129, 140, 248, 0.14); border-color: rgba(129, 140, 248, 0.32); }
+.badge--semi-smic { color: #c2410c; background: rgba(194, 65, 12, 0.09); border-color: rgba(194, 65, 12, 0.26); }
+[data-theme="dark"] .badge--semi-smic { color: #fb923c; background: rgba(251, 146, 60, 0.14); border-color: rgba(251, 146, 60, 0.32); }
+.badge--semi-skhynix { color: #ea580c; background: rgba(234, 88, 12, 0.09); border-color: rgba(234, 88, 12, 0.26); }
+[data-theme="dark"] .badge--semi-skhynix { color: #fdba74; background: rgba(251, 146, 60, 0.14); border-color: rgba(251, 146, 60, 0.32); }
+.badge--semi-micron { color: #4338ca; background: rgba(67, 56, 202, 0.09); border-color: rgba(67, 56, 202, 0.26); }
+[data-theme="dark"] .badge--semi-micron { color: #a78bfa; background: rgba(167, 139, 250, 0.14); border-color: rgba(167, 139, 250, 0.34); }
+.badge--semi-cxmt { color: #047857; background: rgba(4, 120, 87, 0.09); border-color: rgba(4, 120, 87, 0.26); }
+[data-theme="dark"] .badge--semi-cxmt { color: #34d399; background: rgba(52, 211, 153, 0.14); border-color: rgba(52, 211, 153, 0.32); }
+.badge--semi-ti { color: #cc0000; background: rgba(204, 0, 0, 0.09); border-color: rgba(204, 0, 0, 0.26); }
+[data-theme="dark"] .badge--semi-ti { color: #f87171; background: rgba(248, 113, 113, 0.14); border-color: rgba(248, 113, 113, 0.32); }
+.badge--semi-asml { color: #1e3a8a; background: rgba(30, 58, 138, 0.09); border-color: rgba(30, 58, 138, 0.26); }
+[data-theme="dark"] .badge--semi-asml { color: #93c5fd; background: rgba(147, 197, 253, 0.14); border-color: rgba(147, 197, 253, 0.32); }
+.badge--semi-amat { color: #0284c7; background: rgba(2, 132, 199, 0.09); border-color: rgba(2, 132, 199, 0.26); }
+[data-theme="dark"] .badge--semi-amat { color: #7dd3fc; background: rgba(125, 211, 252, 0.14); border-color: rgba(125, 211, 252, 0.32); }
+.badge--semi-lam { color: #0f766e; background: rgba(15, 118, 110, 0.09); border-color: rgba(15, 118, 110, 0.26); }
+[data-theme="dark"] .badge--semi-lam { color: #2dd4bf; background: rgba(45, 212, 191, 0.14); border-color: rgba(45, 212, 191, 0.32); }
+.badge--semi-tel { color: #6d28d9; background: rgba(109, 40, 217, 0.09); border-color: rgba(109, 40, 217, 0.26); }
+[data-theme="dark"] .badge--semi-tel { color: #c084fc; background: rgba(192, 132, 252, 0.14); border-color: rgba(192, 132, 252, 0.32); }
