@@ -1,15 +1,22 @@
 <!DOCTYPE html>
 <html lang="ko">
 <head>
+  <!-- Google tag (GTM-P6SFV6WM) -->
+  <script async src="https://www.googletagmanager.com/gtm.js?id=GTM-P6SFV6WM"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+  </script>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>반도체 — SENTRYRADAR</title>
-  <meta name="description" content="글로벌 주요 반도체 기업의 설계·파운드리·메모리·장비 소식을 정리합니다." />
+  <meta name="description" content="Nvidia, AMD, TSMC, 삼성전자, SK하이닉스, ASML 등 글로벌 17대 반도체 기업의 설계·파운드리·메모리·장비 소식을 1차 출처 기준으로 압축 정리합니다." />
   <link rel="canonical" href="https://sentryradar.github.io/semiconductors/" />
   <link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin />
   <link href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css" rel="stylesheet" />
   <link rel="icon" type="image/png" href="assets/favicon.png?v=20261224b" />
-  <link rel="stylesheet" href="assets/style.css?v=20261219d" />
+  <link rel="stylesheet" href="assets/style.css?v=20261224s" />
   <script>
     (function(){
       try {
@@ -43,29 +50,332 @@
         <span class="subnav-sep" aria-hidden="true">|</span>
         <a class="subnav-link" href="https://sentryradar.github.io/macro/">거시경제</a>
         <span class="subnav-sep" aria-hidden="true">|</span>
-        <a class="subnav-link" href="https://sentryradar.github.io/frontier-ai/">프론티어 AI</a>
-        <span class="subnav-sep" aria-hidden="true">|</span>
         <a class="subnav-link" href="index.html" aria-current="page">반도체</a>
+        <span class="subnav-sep" aria-hidden="true">|</span>
+        <a class="subnav-link" href="https://sentryradar.github.io/frontier-ai/">프론티어 AI</a>
       </div>
     </nav>
   </header>
 
   <main>
-    <section class="hero-stage hero-stage--briefing" aria-label="반도체 브리핑 소개">
+    <section class="hero-stage hero-stage--briefing" aria-label="반도체 소개">
+      <canvas class="hero-globe-canvas hero-aidots-canvas" id="hero-ai-dots" aria-hidden="true"></canvas>
       <div class="container hero-briefing-content">
         <div class="hero-text-col--briefing">
           <h1>반도체 브리핑</h1>
           <p class="lead">
-            준비 중 (Phase 2 파이프라인 연결 예정)
-          </p>
-          <p style="margin-top: 1rem;">
-            <a class="subnav-link" href="https://sentryradar.github.io/">← SENTRYRADAR 홈으로 돌아가기</a>
+            Nvidia, TSMC, 삼성전자, SK하이닉스, ASML 등 <span class="nowrap">글로벌 17대 반도체 기업의</span> <span class="nowrap">설계·파운드리·메모리·장비</span> 소식을<br class="lead-br" /> <span class="nowrap">1차 출처 기준으로</span> <span class="nowrap">압축 정리합니다.</span>
           </p>
         </div>
       </div>
     </section>
+
+    <div class="container">
+      <div class="archive-toolbar" role="region" aria-label="반도체 기업 필터">
+        <div class="filter-pills" id="lab-filters">
+          <button class="pill is-active" type="button" data-lab="전체">전체</button>
+          <button class="pill" type="button" data-lab="Nvidia">Nvidia</button>
+          <button class="pill" type="button" data-lab="AMD">AMD</button>
+          <button class="pill" type="button" data-lab="Broadcom">Broadcom</button>
+          <button class="pill" type="button" data-lab="Qualcomm">Qualcomm</button>
+          <button class="pill" type="button" data-lab="Arm">Arm</button>
+          <button class="pill" type="button" data-lab="TSMC">TSMC</button>
+          <button class="pill" type="button" data-lab="Intel">Intel</button>
+          <button class="pill" type="button" data-lab="삼성전자">삼성전자</button>
+          <button class="pill" type="button" data-lab="SMIC">SMIC</button>
+          <button class="pill" type="button" data-lab="SK하이닉스">SK하이닉스</button>
+          <button class="pill" type="button" data-lab="Micron">Micron</button>
+          <button class="pill" type="button" data-lab="CXMT">CXMT</button>
+          <button class="pill" type="button" data-lab="Texas Instruments">Texas Instruments</button>
+          <button class="pill" type="button" data-lab="ASML">ASML</button>
+          <button class="pill" type="button" data-lab="Applied Materials">Applied Materials</button>
+          <button class="pill" type="button" data-lab="Lam Research">Lam Research</button>
+          <button class="pill" type="button" data-lab="Tokyo Electron">Tokyo Electron</button>
+        </div>
+      </div>
+
+      <div class="archive-search-row">
+        <div class="search-box">
+          <svg class="search-box__icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="8"></circle><line x1="21" y1="21" x2="16.65" y2="16.65"></line></svg>
+          <input class="search-input" id="news-search" type="search" placeholder="키워드 검색" aria-label="반도체 뉴스 검색" />
+        </div>
+      </div>
+
+      <div class="archive-grid" id="news-list"></div>
+      <nav class="pagination-bar" id="pagination-bar" aria-label="페이지 이동"></nav>
+
+      <aside class="ad-slot" aria-label="광고" data-ad-slot="archive-bottom"></aside>
+    </div>
   </main>
 
-  <script src="assets/theme.js"></script>
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <span>&copy; 2026 SENTRYRADAR</span>
+      <div class="footer-links">
+        <a href="https://sentryradar.github.io/about.html">운영 원칙</a>
+        <a href="https://sentryradar.github.io/privacy.html">개인정보처리방침</a>
+      </div>
+    </div>
+    <div class="container footer-disclaimer">
+      <p class="footer-disclaimer__title">[면책 조항 및 투자 유의사항]</p>
+      <p>본 웹사이트(SENTRYRADAR)에서 제공하는 모든 거시경제·반도체·프론티어 AI 브리핑, 글로벌 시장 지수·원자재·환율·금리 차트 및 데이터는 이용자의 정보 이해를 돕기 위한 단순 참고용 자료이며, 특정 금융투자상품의 매수·매도를 권유하거나 투자·법률·세무 자문을 목적으로 하지 않습니다.</p>
+      <p>제공되는 시세·지표 데이터 및 원어 번역·요약 콘텐츠는 정보 제공처(Yahoo Finance, 한국은행 ECOS, 일본 재무성, ECB, BIS, FRED 및 각 공식·언론 출처)의 사정에 따라 지연, 누락 또는 오류가 발생할 수 있으며, 운영자는 정보의 정확성, 완전성, 최신성을 보장하지 않습니다. 본 사이트의 정보를 활용한 모든 투자 및 의사결정의 최종 판단과 그에 따른 손실 책임은 이용자 본인에게 있습니다.</p>
+    </div>
+  </footer>
+
+  <script src="assets/theme.js?v=20261219a"></script>
+  <script src="assets/semi-dots.js?v=20261224a"></script>
+  <script>
+    const COMPANY_BADGE_CLASS = {
+      "Nvidia": "badge--semi-nvidia",
+      "AMD": "badge--semi-amd",
+      "Broadcom": "badge--semi-broadcom",
+      "Qualcomm": "badge--semi-qualcomm",
+      "Arm": "badge--semi-arm",
+      "TSMC": "badge--semi-tsmc",
+      "Intel": "badge--semi-intel",
+      "삼성전자": "badge--semi-samsung",
+      "SMIC": "badge--semi-smic",
+      "SK하이닉스": "badge--semi-skhynix",
+      "Micron": "badge--semi-micron",
+      "CXMT": "badge--semi-cxmt",
+      "Texas Instruments": "badge--semi-ti",
+      "ASML": "badge--semi-asml",
+      "Applied Materials": "badge--semi-amat",
+      "Lam Research": "badge--semi-lam",
+      "Tokyo Electron": "badge--semi-tel"
+    };
+    const PAGE_SIZE = 5;
+
+    let allNews = [];
+    let activeCompany = "전체";
+    let currentPage = 1;
+    let loadError = false;
+
+    const listEl = document.getElementById("news-list");
+    const paginationEl = document.getElementById("pagination-bar");
+    const searchEl = document.getElementById("news-search");
+
+    function escapeHtml(s) {
+      return String(s).replace(/[&<>"']/g, function (c) {
+        return {"&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;"}[c];
+      });
+    }
+
+    const SVG_FIRST_BLOCK = '<svg viewBox="0 0 24 24" aria-hidden="true"><polyline points="11 17 6 12 11 7"></polyline><polyline points="18 17 13 12 18 7"></polyline></svg>';
+    const SVG_PREV_PAGE = '<svg viewBox="0 0 24 24" aria-hidden="true"><polyline points="15 18 9 12 15 6"></polyline></svg>';
+    const SVG_NEXT_PAGE = '<svg viewBox="0 0 24 24" aria-hidden="true"><polyline points="9 18 15 12 9 6"></polyline></svg>';
+    const SVG_NEXT_BLOCK = '<svg viewBox="0 0 24 24" aria-hidden="true"><polyline points="6 17 11 12 6 7"></polyline><polyline points="13 17 18 12 13 7"></polyline></svg>';
+
+    function renderPagination(totalItems) {
+      const totalPages = Math.max(1, Math.ceil(totalItems / PAGE_SIZE));
+      if (currentPage > totalPages) currentPage = totalPages;
+      if (!totalItems) {
+        paginationEl.innerHTML = "";
+        return;
+      }
+
+      const BLOCK_SIZE = 10;
+      const blockStart = Math.floor((currentPage - 1) / BLOCK_SIZE) * BLOCK_SIZE + 1;
+      const blockEnd = Math.min(totalPages, blockStart + BLOCK_SIZE - 1);
+      const prevBlockPage = Math.max(1, blockStart - BLOCK_SIZE);
+      const nextBlockPage = Math.min(totalPages, blockStart + BLOCK_SIZE);
+
+      const buttons = [];
+      buttons.push(
+        '<button class="page-btn page-btn--icon" type="button" data-page="' + prevBlockPage + '" aria-label="이전 10페이지" title="이전 10페이지"' +
+        (blockStart <= 1 ? " disabled" : "") + ">" + SVG_FIRST_BLOCK + "</button>"
+      );
+      buttons.push(
+        '<button class="page-btn page-btn--icon" type="button" data-page="' + Math.max(1, currentPage - 1) + '" aria-label="이전 페이지" title="이전 페이지"' +
+        (currentPage <= 1 ? " disabled" : "") + ">" + SVG_PREV_PAGE + "</button>"
+      );
+      for (let p = blockStart; p <= blockEnd; p++) {
+        const isActive = p === currentPage;
+        buttons.push(
+          '<button class="page-btn' + (isActive ? " is-active" : "") + '" type="button" data-page="' + p + '"' +
+          (isActive ? ' aria-current="page"' : "") + ">" + p + "</button>"
+        );
+      }
+      buttons.push(
+        '<button class="page-btn page-btn--icon" type="button" data-page="' + Math.min(totalPages, currentPage + 1) + '" aria-label="다음 페이지" title="다음 페이지"' +
+        (currentPage >= totalPages ? " disabled" : "") + ">" + SVG_NEXT_PAGE + "</button>"
+      );
+      buttons.push(
+        '<button class="page-btn page-btn--icon" type="button" data-page="' + nextBlockPage + '" aria-label="다음 10페이지" title="다음 10페이지"' +
+        (blockEnd >= totalPages ? " disabled" : "") + ">" + SVG_NEXT_BLOCK + "</button>"
+      );
+      paginationEl.innerHTML = buttons.join("");
+    }
+
+    function renderNews() {
+      if (loadError) {
+        listEl.innerHTML = '<div class="empty-state">반도체 산업 데이터를 불러오지 못했습니다.</div>';
+        paginationEl.innerHTML = "";
+        return;
+      }
+
+      const query = searchEl.value.trim().toLowerCase();
+      const filtered = allNews.filter(function (item) {
+        const itemCompany = item.company || item.lab || "";
+        const matchCompany = activeCompany === "전체" || itemCompany === activeCompany;
+        const haystack = [
+          item.title,
+          itemCompany,
+          item.topic || "",
+          item.summary || "",
+          item.takeaway || "",
+          item.source_name || ""
+        ].join(" ").toLowerCase();
+        return matchCompany && (!query || haystack.includes(query));
+      });
+
+      if (!filtered.length) {
+        listEl.innerHTML =
+          '<div class="empty-state">조건에 맞는 반도체 산업 브리핑이 아직 없습니다.</div>';
+        paginationEl.innerHTML = "";
+        return;
+      }
+
+      const totalPages = Math.max(1, Math.ceil(filtered.length / PAGE_SIZE));
+      if (currentPage > totalPages) currentPage = totalPages;
+      const startIdx = (currentPage - 1) * PAGE_SIZE;
+      const pageItems = filtered.slice(startIdx, startIdx + PAGE_SIZE);
+
+      listEl.innerHTML = pageItems.map(function (item) {
+        const followupBadge = item.is_followup
+          ? '<span class="badge badge--followup">[후속]</span>'
+          : "";
+        const itemCompany = item.company || item.lab || "";
+        const companyClass = COMPANY_BADGE_CLASS[itemCompany] || "badge--ai";
+        const sourceType = item.source_type === "뉴스" ? "뉴스" : "공식";
+        const sourceTypeCls = sourceType === "뉴스" ? "badge--news" : "badge--official";
+        const topicBadge = item.topic
+          ? '<span class="badge badge--neutral">' + escapeHtml(item.topic) + "</span>"
+          : "";
+        const takeawayHtml = item.takeaway
+          ? '<div class="takeaway-box">' + escapeHtml(item.takeaway) + "</div>"
+          : "";
+        const sourceUrl = item.source_url || "#";
+        const titleHtml = sourceUrl !== "#"
+          ? '<a href="' + escapeHtml(sourceUrl) + '" target="_blank" rel="noopener noreferrer">' + escapeHtml(item.title) + "</a>"
+          : escapeHtml(item.title);
+        const origTitleHtml = (sourceType === "뉴스" && item.original_title && item.original_title !== item.title)
+          ? '<p class="entry-title-orig">' + escapeHtml(item.original_title) + "</p>"
+          : "";
+        const sourceHtml = sourceUrl !== "#"
+          ? '<a class="source-link" href="' + escapeHtml(sourceUrl) + '" target="_blank" rel="noopener noreferrer">원문 출처: ' + escapeHtml(item.source_name || "공식 발표") + " &#8599;</a>"
+          : "";
+
+        return (
+          '<article class="entry-card">' +
+            '<div class="entry-top">' +
+              followupBadge +
+              '<span class="badge ' + companyClass + '">' + escapeHtml(itemCompany) + "</span>" +
+              '<span class="badge ' + sourceTypeCls + '">' + sourceType + "</span>" +
+              topicBadge +
+              '<span class="entry-date">' + escapeHtml(item.date || "") + "</span>" +
+            "</div>" +
+            '<h2 class="entry-title">' + titleHtml + "</h2>" +
+            origTitleHtml +
+            '<p class="entry-excerpt">' + escapeHtml(item.summary || "") + "</p>" +
+            takeawayHtml +
+            (sourceHtml ? '<div class="card-meta-links">' + sourceHtml + "</div>" : "") +
+          "</article>"
+        );
+      }).join("");
+
+      renderPagination(filtered.length);
+    }
+
+    paginationEl.addEventListener("click", function (event) {
+      const btn = event.target.closest("button[data-page]");
+      if (!btn || btn.disabled) return;
+      const nextPage = Number(btn.getAttribute("data-page"));
+      if (!Number.isFinite(nextPage) || nextPage === currentPage) return;
+      currentPage = nextPage;
+      renderNews();
+      window.scrollTo({ top: 0, behavior: "smooth" });
+    });
+
+    document.querySelectorAll("#lab-filters .pill").forEach(function (btn) {
+      btn.addEventListener("click", function () {
+        document.querySelectorAll("#lab-filters .pill").forEach(function (b) {
+          b.classList.remove("is-active");
+        });
+        btn.classList.add("is-active");
+        activeCompany = btn.getAttribute("data-lab");
+        currentPage = 1;
+        if (window.SentryRadarAiDots) {
+          window.SentryRadarAiDots.focusLab(activeCompany);
+        }
+        renderNews();
+      });
+    });
+
+    searchEl.addEventListener("input", function () {
+      currentPage = 1;
+      renderNews();
+    });
+
+    function mergeAndSortItems(chunks) {
+      const byId = {};
+      chunks.forEach(function (arr) {
+        (Array.isArray(arr) ? arr : []).forEach(function (it) {
+          if (it && it.id) byId[it.id] = it;
+        });
+      });
+      const merged = Object.keys(byId).map(function (k) { return byId[k]; });
+      merged.sort(function (a, b) {
+        return String(b.date || "").localeCompare(String(a.date || "")) ||
+          String(b.id || "").localeCompare(String(a.id || ""));
+      });
+      return merged;
+    }
+
+    fetch("data/index_manifest.json")
+      .then(function (resp) {
+        if (!resp.ok) throw new Error("No manifest");
+        return resp.json();
+      })
+      .then(function (manifest) {
+        const months = Array.isArray(manifest.months) ? manifest.months : [];
+        if (!months.length) throw new Error("Empty manifest");
+        return fetch(months[0].file)
+          .then(function (r) { if (!r.ok) throw new Error("HTTP " + r.status); return r.json(); })
+          .then(function (firstPayload) {
+            allNews = mergeAndSortItems([firstPayload.items]);
+            renderNews();
+            if (months.length > 1) {
+              return Promise.all(
+                months.slice(1).map(function (m) {
+                  return fetch(m.file)
+                    .then(function (r) { return r.ok ? r.json() : { items: [] }; })
+                    .then(function (p) { return p.items || []; })
+                    .catch(function () { return []; });
+                })
+              ).then(function (restLists) {
+                allNews = mergeAndSortItems([allNews].concat(restLists));
+                renderNews();
+              });
+            }
+          });
+      })
+      .catch(function () {
+        return fetch("data/news_index.json")
+          .then(function (resp) {
+            if (!resp.ok) throw new Error("HTTP " + resp.status);
+            return resp.json();
+          })
+          .then(function (payload) {
+            allNews = mergeAndSortItems([payload.items]);
+            renderNews();
+          })
+          .catch(function () {
+            loadError = true;
+            renderNews();
+          });
+      });
+  </script>
 </body>
 </html>
