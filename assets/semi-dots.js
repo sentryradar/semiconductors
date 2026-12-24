@@ -238,11 +238,12 @@
   }
 
   function getTargets(name) {
+    if (name === "전체") return getDefaultTargets();
     if (targetCache[name]) return targetCache[name];
     if (LOGO_FILES[name]) {
       loadLogoTargets(name);
     }
-    return getDefaultTargets();
+    return null;
   }
 
   const particles = [];
@@ -266,6 +267,7 @@
   function applyTargets(labName, instant) {
     currentLab = PALETTES[labName] ? labName : "전체";
     const targets = getTargets(currentLab);
+    if (!targets) return;
     const isDark = document.documentElement.getAttribute("data-theme") === "dark";
     const pair = PALETTES[currentLab][isDark ? "dark" : "light"];
     const c1 = pair[0];
@@ -392,6 +394,7 @@
   resize();
   applyTargets("전체", true);
   drawFrame();
+  Object.keys(LOGO_FILES).forEach(loadLogoTargets);
 
   if (!reducedMotion) {
     window.requestAnimationFrame(tick);
