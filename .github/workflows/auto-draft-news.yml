@@ -1,10 +1,12 @@
 name: Auto Draft Semiconductors News
 
 on:
+  schedule:
+    - cron: "7 * * * *"
   workflow_dispatch:
     inputs:
       lookback_days:
-        description: "최근 며칠간의 반도체 뉴스를 탐색할지 지정"
+        description: "최근 며칠간의 반도체 소식을 탐색할지 지정"
         required: false
         default: "2"
         type: string
@@ -38,21 +40,54 @@ jobs:
       - name: Install dependencies
         run: python -m pip install --upgrade pip && pip install -r requirements.txt
 
-      - name: Verify bootstrap or run news pipeline
+      - name: Check semiconductor feeds and generate cards
         env:
           PYTHONUNBUFFERED: "1"
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
           GEMINI_TRIAGE_MODEL: ${{ vars.GEMINI_TRIAGE_MODEL || 'gemini-3.5-flash-lite' }}
           GEMINI_MODEL_CHAIN: ${{ vars.GEMINI_MODEL_CHAIN || 'gemma-4-31b-it,gemini-4-hydrogen,gemini-helium,gemini-3.8-flash' }}
+          GEMINI_HTTP_TIMEOUT: "45"
+          GEMINI_WALL_TIMEOUT: "75"
         run: |
-          if [ -n "$GEMINI_API_KEY" ]; then
-            echo "GEMINI_API_KEY configured: yes"
-          else
-            echo "GEMINI_API_KEY configured: no"
-          fi
-          if [ ! -f "scripts/generate_news_draft.py" ]; then
-            echo "Phase 1 bootstrap verified; ready for Phase 2 pipeline."
+          LOOKBACK="${{ github.event.inputs.lookback_days || '2' }}"
+          python scripts/generate_news_draft.py --lookback-days "$LOOKBACK" || true
+
+      - name: Sort index and create Pull Request only when data changed
+        env:
+          GH_TOKEN: ${{ secrets.GH_PAT || github.token }}
+        run: |
+          if [ -z "$(git status --porcelain data/)" ]; then
+            echo "신규 반도체 뉴스 및 캐시 변경이 없어 PR을 생성하지 않고 종료합니다."
             exit 0
           fi
-          LOOKBACK="${{ github.event.inputs.lookback_days || '2' }}"
-          python scripts/generate_news_draft.py --lookback-days "$LOOKBACK"
+
+          HAS_CARDS=$(git status --porcelain data/news_index.json)
+          python scripts/build_index.py
+
+          BRANCH_NAME="auto-semi-news/$(date -u +%Y%m%d-%H%M%S)-${GITHUB_RUN_ID}"
+          git config user.name "sentryradar-bot"
+          git config user.email "actions@users.noreply.github.com"
+          git checkout -b "$BRANCH_NAME"
+          git add data/ sitemap.xml
+
+          if [ -n "$HAS_CARDS" ]; then
+            COMMIT_MSG="[Add] auto-drafted semiconductors news cards"
+            PR_TITLE="[Auto-Draft] 반도체 뉴스 브리핑 업데이트 ($(date -u +%Y-%m-%d))"
+            PR_BODY="GitHub Actions 2단계 하이브리드 파이프라인(3.5 Flash Lite 선별 → Gemma 4 31B 4단 체인 작성)으로 자동 생성 및 머지한 카드 브리핑 PR입니다."
+          else
+            COMMIT_MSG="[Chore] update triaged semiconductors RSS cache"
+            PR_TITLE="[Chore] 반도체 검토 완료 RSS 캐시 갱신 ($(date -u +%Y-%m-%d))"
+            PR_BODY="신규 카드화 대상이 없는 시간대의 검토 완료 RSS URL(seen_urls)을 기록해 중복 호출을 방지하는 자동 캐시 갱신 PR입니다."
+          fi
+
+          git commit -m "$COMMIT_MSG"
+          git fetch origin main
+          git rebase origin/main || (git rebase --abort 2>/dev/null || true)
+          git push -u origin "$BRANCH_NAME"
+
+          PR_URL=$(gh pr create \
+            --base main \
+            --head "$BRANCH_NAME" \
+            --title "$PR_TITLE" \
+            --body "$PR_BODY")
+          gh pr merge "$PR_URL" --merge --delete-branch
