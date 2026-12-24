@@ -170,6 +170,7 @@ body.is-page-leaving main {
 }
 
 .header-subnav {
+  position: relative;
   border-top: 1px solid color-mix(in srgb, var(--border) 65%, transparent);
 }
 
@@ -178,12 +179,22 @@ body.is-page-leaving main {
   align-items: center;
   gap: 0.55rem;
   min-height: 40px;
+  overflow-x: auto;
+  white-space: nowrap;
+  scrollbar-width: none;
+  -webkit-overflow-scrolling: touch;
+  touch-action: pan-x;
+}
+
+.header-subnav-inner::-webkit-scrollbar {
+  display: none;
 }
 
 .subnav-link {
   position: relative;
   display: inline-flex;
   align-items: center;
+  flex-shrink: 0;
   padding: 0.48rem 0.25rem;
   color: var(--ink-muted);
   font-size: 0.94rem;
@@ -221,9 +232,57 @@ body.is-page-leaving main {
 }
 
 .subnav-sep {
+  flex-shrink: 0;
   color: var(--border-strong);
   font-size: 0.85rem;
   user-select: none;
+}
+
+.subnav-arrow {
+  position: absolute;
+  top: 0;
+  bottom: 0;
+  width: 32px;
+  z-index: 2;
+  border: none;
+  padding: 0;
+  display: inline-flex;
+  align-items: center;
+  color: var(--ink-muted);
+  cursor: pointer;
+  opacity: 0;
+  pointer-events: none;
+  touch-action: pan-x;
+  transition: opacity 0.18s ease, color 0.15s ease;
+}
+
+.subnav-arrow:hover {
+  color: var(--ink);
+}
+
+.subnav-arrow svg {
+  width: 16px;
+  height: 16px;
+}
+
+.subnav-arrow--left {
+  left: 0;
+  justify-content: flex-start;
+  padding-left: 0.3rem;
+  background: linear-gradient(to right, var(--bg) 55%, transparent);
+}
+
+.subnav-arrow--right {
+  right: 0;
+  justify-content: flex-end;
+  padding-right: 0.3rem;
+  background: linear-gradient(to left, var(--bg) 55%, transparent);
+}
+
+.header-subnav.has-scroll-left .subnav-arrow--left,
+.header-subnav.has-scroll-right .subnav-arrow--right {
+  opacity: 1;
+  pointer-events: auto;
 }
 
 .header-inner {
