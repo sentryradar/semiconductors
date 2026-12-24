@@ -15,6 +15,20 @@
       "is_followup": false
     },
     {
+      "id": "NVIDIA-EXPORT-CONTROL-INVESTIGATION-20261223",
+      "title": "엔비디아, 대만향 통제 품목 선적 관련 자체 조사 착수",
+      "original_title": "",
+      "date": "2026-12-23",
+      "company": "Nvidia",
+      "source_type": "뉴스",
+      "topic": "수출 규제",
+      "summary": "엔비디아(Nvidia)가 대만으로 수출한 통제 품목의 선적 과정에 대해 자체 조사를 진행하고 있습니다. 이번 조사는 미국의 수출 통제 규정을 준수했는지 확인하기 위한 절차로 알려졌습니다. 업계에서는 이번 사안이 국내 HBM 및 AI 서버 공급망 전반에 영향을 미칠 가능성을 주목하고 있습니다. 현재 구체적인 위반 사항이나 제재 규모는 공식적으로 확인되지 않은 상태입니다.",
+      "takeaway": "미국의 수출 규제 강화 기조 속에서 공급망 관리 리스크가 다시 부각되고 있습니다.",
+      "source_name": "전자신문",
+      "source_url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFAzZ3g3SWd2Q05pQVFQblNveGlIMlFjX0daS2VDZ2tSTWQ1QXBwOE9XcTY1aEtJWUhVOW5fRlRhcnVkWE5lTjRZSXFvR21NZw?oc=5",
+      "is_followup": false
+    },
+    {
       "id": "20261223-INTEL-CHINA-AI-CHIP",
       "title": "인텔, 엔비디아 부진 속 중국 내 주요 AI 칩 공급 약정 확보",
       "original_title": "EXCLUSIVE: Intel wins major China AI chip commitments as Nvidia falters - Reuters",
