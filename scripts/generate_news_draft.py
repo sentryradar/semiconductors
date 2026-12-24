@@ -328,6 +328,39 @@ def is_foreign_edition_source(url: str, source_name: str, publisher_url: str = "
     return False
 
 
+def strip_publisher_suffix(title: str, source_name: str = "") -> str:
+    """Remove trailing Google News RSS publisher suffixes like ' - Reuters' or ' - Bloomberg.com'."""
+    cleaned = str(title or "").strip()
+    if not cleaned:
+        return cleaned
+    for sep in (" - ", " | ", " — ", " – "):
+        if sep in cleaned:
+            head, tail = cleaned.rsplit(sep, 1)
+            tail_s = tail.strip()
+            if not head.strip() or not tail_s:
+                continue
+            low_tail = tail_s.lower()
+            src_low = str(source_name or "").strip().lower()
+            is_known = (
+                (src_low and (low_tail == src_low or src_low in low_tail or low_tail in src_low))
+                or any(
+                    k in low_tail
+                    for k in (
+                        "reuters", "bloomberg", "financial times", "wsj", "wall street journal",
+                        "techcrunch", "the verge", "cnbc", "bbc", "cnn", "npr", "pbs", "dw",
+                        "france 24", "scmp", "south china morning post", "caixin", "xinhua",
+                        "cgtn", "nikkei", "nhk", "wired", "ars technica", "guardian", "verge",
+                        "tom's hardware", "ee times", "stat news", "fierce", "nature", "nejm",
+                        "연합뉴스", "전자신문", "zdnet", "kbs", ".com", ".co.kr", ".org", ".net",
+                    )
+                )
+            )
+            if is_known or (len(tail_s) <= 32 and len(tail_s.split()) <= 4 and sep == " - "):
+                cleaned = head.strip()
+                break
+    return cleaned
+
+
 def normalize_publisher_name(source_name: str, source_url: str = "") -> str:
     """Normalize foreign-script or regional publisher aliases into canonical outlet names."""
     cleaned = str(source_name or "").strip()
@@ -1052,7 +1085,7 @@ def build_prompt(
         "- 사실·수치·공정·공급망 영향 중심의 건조하고 객관적인 리서치 에디터 어조를 일관되게 유지하십시오.\n\n"
         "출처 및 카드 압축 작성 원칙 (Google Search 그라운딩 미사용):\n"
         "1. 아래 1차 선별을 통과한 후보 목록의 URL과 사실만 바탕으로 작성하고, 후보에 없는 수치나 URL을 지어내지 마십시오.\n"
-        "2. 공신력 검증, source_type 및 원문 제목 병기: tier1_official(기업 공식 뉴스룸·정부 기관)은 source_type='공식', tier2_wire/tier3_media(신뢰 통신사·국영/공영 방송·전문 매체)는 source_type='뉴스'로 표기하십시오. tier3_media 미만 출처는 절대 포함하지 마십시오. 특히 tier2_wire 및 tier3_media의 외국어 기사는 반드시 original_title에 원문 제목을 그대로 병기하십시오(한국어 원문 기사 또는 공식 발표는 original_title=\"\").\n"
+        "2. 공신력 검증, source_type 및 원문 제목 병기: tier1_official(기업 공식 뉴스룸·정부 기관)은 source_type='공식', tier2_wire/tier3_media(신뢰 통신사·국영/공영 방송·전문 매체)는 source_type='뉴스'로 표기하십시오. tier3_media 미만 출처는 절대 포함하지 마십시오. 특히 tier2_wire 및 tier3_media의 외국어 기사는 반드시 original_title에 원문 제목을 그대로 병기하되, ' - Reuters', ' - Bloomberg.com' 같은 언론사 접미사는 절대 포함하지 마십시오(한국어 원문 기사 또는 공식 발표는 original_title=\"\").\n"
         "3. 태그 규칙: topic에는 '/'로 여러 주제를 묶지 말고 반드시 단일 태그(예: 'AI 칩', '파운드리', '메모리', '장비', '패키징', '공정 기술', '아날로그', '수출 규제', '설비투자', '실적', '공급망', '아키텍처', '인수합병') 1개만 작성하십시오.\n"
         "4. 요약 길이(최소 3줄~최대 5줄) 및 핵심 키워드 보존: summary는 PC 기준 최소 3줄~최대 5줄(180~520자, 최소 3문장, 모든 문장 '~습니다/~입니다' 체)로 작성하십시오. 기사에 등장하는 핵심 고유명사(칩셋명·아키텍처·공정 노드·장비명·팹 위치·규제 기관명)와 핵심 수치(투자 금액·수율·대역폭·출하 일정·매출)를 절대 빠뜨리지 말고 구체적으로 반영하십시오. takeaway에는 과장 없이 1줄 공급망·산업 시사점('~습니다/~입니다' 체)을 작성하십시오.\n"
         f"5. 최근 14일 내 이미 다룬 story_key 목록: [{active_keys_text}]. "
@@ -1565,7 +1598,7 @@ def main(argv: list[str] | None = None) -> int:
             {
                 "id": item.item_id,
                 "title": display_title,
-                "original_title": item.original_title,
+                "original_title": strip_publisher_suffix(item.original_title, item.source_name),
                 "date": item.published_date,
                 "company": item.company,
                 "source_type": item.source_type,
