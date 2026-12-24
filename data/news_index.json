@@ -97,6 +97,20 @@
       "source_name": "연합뉴스",
       "source_url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBnWmJiVWJpTDlsQUhUeV9VMmkwRk96a083cnZ2SXNlaFNoLWtIbWxkMG9PcmF6aGFwOERnV0pERjhodVhuZjQ1ZnZnME9tZG1TWUtEZUZ0dlljVlNoMF9hadIBYEFVX3lxTFBnWmJiVWJpTDlsQUhUeV9VMmkwRk96a083cnZ2SXNlaFNoLWtIbWxkMG9PcmF6aGFwOERnV0pERjhodVhuZjQ1ZnZnME9tZG1TWUtEZUZ0dlljVlNoMF9haQ?oc=5",
       "is_followup": false
+    },
+    {
+      "id": "2026-11-26-SAMSUNG-4NM-CUSTOM-HBM",
+      "title": "삼성전자, 4나노 '완전 디지털' 통신 관문 기술 확보…커스텀 HBM 고도화",
+      "original_title": "",
+      "date": "2026-11-26",
+      "company": "삼성전자",
+      "source_type": "뉴스",
+      "topic": "메모리",
+      "summary": "삼성전자가 4나노 공정 기반의 완전 디지털 통신 관문 기술을 확보했다고 전자신문이 보도했습니다. 이번 기술 확보는 향후 커스텀 HBM(고대역폭 메모리) 고도화를 위한 핵심 기반이 될 것으로 전해졌습니다. 기존 아날로그 방식 대비 디지털 통신 기술을 적용함으로써 차세대 맞춤형 HBM의 인터페이스 성능을 강화하려는 시도로 풀이됩니다. 다만 구체적인 양산 적용 시점과 고객사 공급 일정 등은 후속 확인이 필요합니다.",
+      "takeaway": "4나노 기반 디지털 통신 기술 확보는 삼성전자의 커스텀 HBM 베이스다이 경쟁력과 선단 공정 연계 역량을 높이는 데 의미가 있습니다.",
+      "source_name": "전자신문",
+      "source_url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBXeDhzV0FwdDBsQVZfelZaQk1xNkdBSV9HOHZaSHRfdFU2TTdnZWdyNk52RmxraUFLa3A5Nm5ZVmRjZld4TXV1QkxQUnJGdw?oc=5",
+      "is_followup": false
     }
   ]
 }
