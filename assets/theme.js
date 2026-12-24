@@ -177,12 +177,68 @@
     });
   }
 
+  function initSubnavScroll() {
+    const wrap = document.querySelector(".header-subnav");
+    const nav = wrap ? wrap.querySelector(".header-subnav-inner") : null;
+    if (!wrap || !nav) return;
+
+    let prevBtn = wrap.querySelector(".subnav-arrow--left");
+    if (!prevBtn) {
+      prevBtn = document.createElement("button");
+      prevBtn.type = "button";
+      prevBtn.className = "subnav-arrow subnav-arrow--left";
+      prevBtn.setAttribute("aria-label", "메뉴 왼쪽으로 스크롤");
+      prevBtn.innerHTML =
+        '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m15 18-6-6 6-6"></path></svg>';
+      wrap.insertBefore(prevBtn, nav);
+    }
+
+    let nextBtn = wrap.querySelector(".subnav-arrow--right");
+    if (!nextBtn) {
+      nextBtn = document.createElement("button");
+      nextBtn.type = "button";
+      nextBtn.className = "subnav-arrow subnav-arrow--right";
+      nextBtn.setAttribute("aria-label", "메뉴 오른쪽으로 스크롤");
+      nextBtn.innerHTML =
+        '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m9 18 6-6-6-6"></path></svg>';
+      wrap.appendChild(nextBtn);
+    }
+
+    function updateScrollCues() {
+      const maxScroll = Math.max(0, nav.scrollWidth - nav.clientWidth);
+      wrap.classList.toggle("has-scroll-left", nav.scrollLeft > 4);
+      wrap.classList.toggle("has-scroll-right", nav.scrollLeft < maxScroll - 4);
+    }
+
+    prevBtn.addEventListener("click", function () {
+      nav.scrollBy({ left: -140, behavior: "smooth" });
+    });
+
+    nextBtn.addEventListener("click", function () {
+      nav.scrollBy({ left: 140, behavior: "smooth" });
+    });
+
+    nav.addEventListener("scroll", updateScrollCues, { passive: true });
+    window.addEventListener("resize", updateScrollCues);
+
+    const activeLink = nav.querySelector('a[aria-current="page"]');
+    if (activeLink && nav.scrollWidth > nav.clientWidth) {
+      activeLink.scrollIntoView({ inline: "center", block: "nearest", behavior: "instant" });
+    }
+    updateScrollCues();
+
+    if (document.fonts && document.fonts.ready) {
+      document.fonts.ready.then(updateScrollCues).catch(function () {});
+    }
+  }
+
   document.addEventListener("DOMContentLoaded", function () {
     applyTheme(getPreferredTheme());
     document.querySelectorAll("[data-theme-toggle]").forEach(function (btn) {
       btn.addEventListener("click", toggleTheme);
     });
     initMobileMenu();
+    initSubnavScroll();
     initPageTransitions();
     initVisitorCounter();
   });
