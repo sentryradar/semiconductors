@@ -33,7 +33,7 @@
       dark: [[96, 165, 250], [45, 212, 191]],
       light: [[37, 99, 235], [15, 118, 110]]
     },
-    "Nvidia": {
+    "NVIDIA": {
       dark: [[163, 230, 53], [74, 222, 128]],
       light: [[77, 124, 15], [21, 128, 61]]
     },
@@ -104,7 +104,7 @@
   };
 
   const LOGO_FILES = {
-    "Nvidia": "assets/logos/nvidia.png?v=20261224",
+    "NVIDIA": "assets/logos/nvidia.png?v=20261224",
     "AMD": "assets/logos/amd.png?v=20261224",
     "Broadcom": "assets/logos/broadcom.png?v=20261224",
     "Qualcomm": "assets/logos/qualcomm.png?v=20261224",
