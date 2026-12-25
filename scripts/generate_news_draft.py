@@ -164,6 +164,8 @@ TIER3_MEDIA_DOMAINS: tuple[str, ...] = (
     "rthk.hk",
     "caixin.com",
     "caixinglobal.com",
+    "economictimes.indiatimes.com",
+    "livemint.com",
 )
 
 ALLOWED_SOURCE_DOMAINS: tuple[str, ...] = (
@@ -258,6 +260,10 @@ TIER3_MEDIA_MARKERS: tuple[str, ...] = (
     "rthk",
     "caixin",
     "财新",
+    "economic times",
+    "economictimes.indiatimes.com",
+    "livemint",
+    "livemint.com",
 )
 
 FOREIGN_EDITION_SUBDOMAIN_PREFIXES: tuple[str, ...] = (
