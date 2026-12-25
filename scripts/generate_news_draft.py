@@ -932,11 +932,6 @@ def collect_semi_news_candidates(
     target_month: str = "",
 ) -> list[dict[str, str]]:
     """Collect unseen semiconductor candidates across all 17 companies and Tier 1-3 feeds."""
-    tier_sites_en = (
-        "(site:reuters.com OR site:bloomberg.com OR site:wsj.com OR site:ft.com "
-        "OR site:cnbc.com OR site:tomshardware.com OR site:eetimes.com "
-        "OR site:techcrunch.com OR site:theverge.com OR site:arstechnica.com)"
-    )
     if target_month:
         windows = _month_5day_windows(target_month)
         feeds = []
@@ -967,14 +962,14 @@ def collect_semi_news_candidates(
         gn_wide_days = max(lookback_days, 7)
         feeds = [
             ("Nvidia Newsroom", "https://nvidianews.nvidia.com/releases.xml"),
-            ("Google News Nvidia Hardware", _gn_url(f"Nvidia (chip OR GPU OR Blackwell OR Rubin OR HBM OR CoWoS OR TSMC OR tariff OR export) {tier_sites_en} when:{gn_days}d")),
-            ("Google News AMD/Broadcom", _gn_url(f"(AMD OR Broadcom) (chip OR CPU OR GPU OR ASIC OR wafer OR foundry OR earnings OR AI) {tier_sites_en} when:{gn_days}d")),
-            ("Google News Qualcomm/Arm", _gn_url(f"(Qualcomm OR Snapdragon OR \"Arm Holdings\" OR \"Arm chip\") {tier_sites_en} when:{gn_wide_days}d")),
-            ("Google News TSMC/Intel", _gn_url(f"(TSMC OR Intel) (foundry OR 2nm OR 3nm OR fab OR packaging OR CoWoS OR wafer OR chip OR earnings) {tier_sites_en} when:{gn_days}d")),
-            ("Google News Memory (Hynix/Micron)", _gn_url(f"(\"SK Hynix\" OR Micron OR \"Samsung Semiconductor\" OR \"Samsung Foundry\" OR HBM OR DRAM OR NAND) {tier_sites_en} when:{gn_days}d")),
-            ("Google News China Semi (SMIC/CXMT)", _gn_url(f"(SMIC OR CXMT OR \"ChangXin\") (site:reuters.com OR site:bloomberg.com OR site:wsj.com OR site:ft.com OR site:scmp.com OR site:caixinglobal.com OR site:cnbc.com OR site:tomshardware.com) when:{gn_wide_days}d")),
-            ("Google News Texas Instruments", _gn_url(f"\"Texas Instruments\" (chip OR fab OR analog OR earnings OR CHIPS OR semiconductor) {tier_sites_en} when:{gn_wide_days}d")),
-            ("Google News Equipment (WFE)", _gn_url(f"(ASML OR \"Applied Materials\" OR \"Lam Research\" OR \"Tokyo Electron\") {tier_sites_en} when:{gn_wide_days}d")),
+            ("Google News Nvidia Hardware", _gn_url(f"Nvidia (chip OR GPU OR Blackwell OR Rubin OR HBM OR CoWoS OR TSMC OR tariff OR export) when:{gn_days}d")),
+            ("Google News AMD/Broadcom", _gn_url(f"(AMD OR Broadcom) (chip OR CPU OR GPU OR ASIC OR wafer OR foundry OR earnings OR AI) when:{gn_days}d")),
+            ("Google News Qualcomm/Arm", _gn_url(f"(Qualcomm OR Snapdragon OR \"Arm Holdings\" OR \"Arm chip\") when:{gn_wide_days}d")),
+            ("Google News TSMC/Intel", _gn_url(f"(TSMC OR Intel) (foundry OR 2nm OR 3nm OR fab OR packaging OR CoWoS OR wafer OR chip OR earnings) when:{gn_days}d")),
+            ("Google News Memory (Hynix/Micron)", _gn_url(f"(\"SK Hynix\" OR Micron OR \"Samsung Semiconductor\" OR \"Samsung Foundry\" OR HBM OR DRAM OR NAND) when:{gn_days}d")),
+            ("Google News China Semi (SMIC/CXMT)", _gn_url(f"(SMIC OR CXMT OR \"ChangXin\") when:{gn_wide_days}d")),
+            ("Google News Texas Instruments", _gn_url(f"\"Texas Instruments\" (chip OR fab OR analog OR earnings OR CHIPS OR semiconductor) when:{gn_wide_days}d")),
+            ("Google News Equipment (WFE)", _gn_url(f"(ASML OR \"Applied Materials\" OR \"Lam Research\" OR \"Tokyo Electron\") when:{gn_wide_days}d")),
             ("Google News KR Semi", _gn_url(f"(삼성전자 반도체 OR 삼성전자 파운드리 OR SK하이닉스 OR HBM OR TSMC OR ASML OR 엔비디아) (site:www.yna.co.kr OR site:zdnet.co.kr OR site:etnews.com) when:{gn_days}d", "hl=ko&gl=KR&ceid=KR:ko")),
             ("BBC Business", "https://feeds.bbci.co.uk/news/business/rss.xml"),
             ("CNBC Tech", "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=19854910"),
