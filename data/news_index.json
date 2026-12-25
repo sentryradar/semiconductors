@@ -99,6 +99,20 @@
       "is_followup": false
     },
     {
+      "id": "MICRON-NY-ADV-PACKAGING-INVESTMENT-20261217",
+      "title": "마이크론, 뉴욕주 첨단 패키징 시설로 250억 달러 투자",
+      "original_title": "Micron to Invest $25 Billion in Advanced Packing Site in New York",
+      "date": "2026-12-17",
+      "company": "Micron",
+      "source_type": "뉴스",
+      "topic": "설비투자",
+      "summary": "마이크론이 미국 뉴욕주에 첨단 패키징 사이트를 구축하기 위해 250억 달러를 투자할 계획이라고 밝혔습니다. 이번 투자는 고대역폭 메모리(HBM)를 포함한 AI 메모리 솔루션의 생산 능력을 확대하고 미국 내 공급망 안정성을 강화하는 것을 목표로 하고 있습니다. 해당 시설에서는 차세대 메모리 패키징 기술이 적용되어 AI 가속기용 고성능 메모리 공급에 대응할 예정입니다. 이는 미국 정부의 반도체법(CHIPS Act) 보조금 혜택과 연계된 대규모 설비투자 전략의 일환으로 보도되었습니다.",
+      "takeaway": "미국 내 첨단 패키징 생태계 구축을 통해 AI 메모리 공급망의 지리적 리스크를 낮추고 HBM 생산 경쟁력을 확보하려는 전략입니다.",
+      "source_name": "WSJ",
+      "source_url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPN1Nzamd4VGdLLVZmcFM2UHZIR2ZZeVYxekNseU0tdkEzdTBmU3ozckxpemUwU2pGMjRMZ19VMlRmVERCUDBSb1Zzem5GUUlmaTcwaFFSTUJTRHV1SmZkdG1zdWJFZjR0WEVJU1RldzE3LVQ2d0FoYVBBX3BZRkRBbG13cVR0eVB4Y3lwamx1Z1c1UFZqZkE?oc=5",
+      "is_followup": false
+    },
+    {
       "id": "2026-11-26-SAMSUNG-4NM-CUSTOM-HBM",
       "title": "삼성전자, 4나노 '완전 디지털' 통신 관문 기술 확보…커스텀 HBM 고도화",
       "original_title": "",
