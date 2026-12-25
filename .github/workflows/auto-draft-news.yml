@@ -69,6 +69,10 @@ jobs:
           git config user.email "actions@users.noreply.github.com"
           git checkout -b "$BRANCH_NAME"
           git add data/ sitemap.xml
+          if git diff --cached --quiet; then
+            echo "build_index 정규화 후 실제 변경 사항이 없어 커밋을 건너뜁니다."
+            exit 0
+          fi
 
           if [ -n "$HAS_CARDS" ]; then
             COMMIT_MSG="[Add] auto-drafted semiconductors news cards"
