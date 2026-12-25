@@ -64,9 +64,9 @@ jobs:
           PYTHONUNBUFFERED: "1"
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
           GEMINI_TRIAGE_MODEL: ${{ vars.GEMINI_TRIAGE_MODEL || 'gemini-3.5-flash-lite' }}
-          GEMINI_MODEL_CHAIN: ${{ vars.GEMINI_BACKFILL_MODEL || 'gemini-4-hydrogen,gemini-helium,gemini-3.8-flash' }}
+          GEMINI_MODEL_CHAIN: ${{ vars.GEMINI_BACKFILL_MODEL || 'gemma-4-31b-it,gemini-3.8-flash' }}
           GEMINI_HTTP_TIMEOUT: "45"
-          GEMINI_WALL_TIMEOUT: "75"
+          GEMINI_WALL_TIMEOUT: "90"
         run: |
           python scripts/generate_news_draft.py --month "${{ matrix.month }}" --backfill-mode || true
 
