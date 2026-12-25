@@ -14,7 +14,7 @@ import time
 import urllib.parse
 import xml.etree.ElementTree as ET
 from contextlib import contextmanager
-from datetime import datetime, timedelta, timezone
+from datetime import date, datetime, timedelta, timezone
 from email.utils import parsedate_to_datetime
 from pathlib import Path
 from typing import Any, Iterator, Literal
@@ -907,18 +907,57 @@ def _month_bounds(target_month: str) -> tuple[str, str]:
     return start, end
 
 
+def _date_range_5day_windows(start_date: str, end_date: str) -> list[tuple[str, str]]:
+    """Split inclusive YYYY-MM-DD range into 5-day [cur, nxt) windows for Google News RSS."""
+    start_d = date.fromisoformat(start_date)
+    end_excl = date.fromisoformat(end_date) + timedelta(days=1)
+    windows: list[tuple[str, str]] = []
+    cur = start_d
+    while cur < end_excl:
+        nxt = min(cur + timedelta(days=5), end_excl)
+        windows.append((cur.isoformat(), nxt.isoformat()))
+        cur = nxt
+    return windows
+
+
 def _month_5day_windows(target_month: str) -> list[tuple[str, str]]:
     """Split YYYY-MM into 6 five-day windows to avoid Google News RSS 100-item cap."""
-    start, next_month = _month_bounds(target_month)
-    ym = start[:7]
-    return [
-        (f"{ym}-01", f"{ym}-06"),
-        (f"{ym}-06", f"{ym}-11"),
-        (f"{ym}-11", f"{ym}-16"),
-        (f"{ym}-16", f"{ym}-21"),
-        (f"{ym}-21", f"{ym}-26"),
-        (f"{ym}-26", next_month),
-    ]
+    start_s, next_month_s = _month_bounds(target_month)
+    end_s = (date.fromisoformat(next_month_s) - timedelta(days=1)).isoformat()
+    return _date_range_5day_windows(start_s, end_s)
+
+
+def _validate_and_normalize_range(
+    start_date: str,
+    end_date: str,
+    target_month: str,
+    today_utc: date,
+) -> tuple[str, str]:
+    """Validate and normalize inclusive backfill date range."""
+    s_raw = start_date.strip()
+    e_raw = end_date.strip()
+    if s_raw or e_raw:
+        if not s_raw or not e_raw:
+            raise ValueError("Both --start-date and --end-date must be provided together.")
+        start_d = date.fromisoformat(s_raw)
+        end_d = date.fromisoformat(e_raw)
+        if start_d > end_d:
+            raise ValueError(f"start_date ({s_raw}) must be <= end_date ({e_raw}).")
+        if end_d > today_utc:
+            print(f"[Range] Clamping end_date {end_d.isoformat()} -> {today_utc.isoformat()}", flush=True)
+            end_d = today_utc
+        span_days = (end_d - start_d).days + 1
+        if span_days > 60:
+            print(
+                f"[Range Warning] {span_days} days requested (>60d); run may stop at budget_sec and resume on re-run.",
+                flush=True,
+            )
+        return start_d.isoformat(), end_d.isoformat()
+    if target_month:
+        s_str, next_m_str = _month_bounds(target_month)
+        end_d = min(date.fromisoformat(next_m_str) - timedelta(days=1), today_utc)
+        return s_str, end_d.isoformat()
+    return "", ""
 
 
 def _gn_url(query: str, loc: str = "hl=en-US&gl=US&ceid=US:en") -> str:
@@ -930,10 +969,18 @@ def collect_semi_news_candidates(
     reported_map: dict[str, Any],
     seen_urls: dict[str, Any],
     target_month: str = "",
+    start_date: str = "",
+    end_date: str = "",
+    ignore_seen_cache: bool = False,
 ) -> list[dict[str, str]]:
     """Collect unseen semiconductor candidates across all 17 companies and Tier 1-3 feeds."""
-    if target_month:
-        windows = _month_5day_windows(target_month)
+    is_range_mode = bool((start_date and end_date) or target_month)
+    if is_range_mode:
+        windows = (
+            _date_range_5day_windows(start_date, end_date)
+            if (start_date and end_date)
+            else _month_5day_windows(target_month)
+        )
         feeds = []
         for w_start, w_end in windows:
             tag = f"{w_start[5:]}~{w_end[5:]}"
@@ -990,9 +1037,9 @@ def collect_semi_news_candidates(
         added_from_feed = 0
         try:
             if "news.google.com" in feed_url:
-                time.sleep(1.2 if target_month else 0.8)
+                time.sleep(1.2 if is_range_mode else 0.8)
             resp = requests.get(feed_url, headers=HTTP_HEADERS, timeout=10)
-            if target_month and resp.status_code == 503:
+            if is_range_mode and resp.status_code == 503:
                 time.sleep(3.0)
                 resp = requests.get(feed_url, headers=HTTP_HEADERS, timeout=10)
             if not resp.ok:
@@ -1002,10 +1049,17 @@ def collect_semi_news_candidates(
             for title, link, raw_date, desc, src_pub, src_url in _extract_feed_entries(root):
                 if not title or not link or link in batch_urls:
                     continue
-                if link in reported_source_urls or link in seen_urls:
+                if link in reported_source_urls:
+                    continue
+                if not ignore_seen_cache and link in seen_urls:
                     continue
                 pub_dt = parse_rss_pubdate(raw_date)
-                if target_month:
+                if start_date and end_date:
+                    if pub_dt is not None:
+                        pub_iso_check = pub_dt.strftime("%Y-%m-%d")
+                        if pub_iso_check < start_date or pub_iso_check > end_date:
+                            continue
+                elif target_month:
                     if pub_dt is not None and not pub_dt.strftime("%Y-%m-%d").startswith(target_month):
                         continue
                 elif pub_dt is not None and pub_dt < cutoff_dt:
@@ -1145,10 +1199,17 @@ def build_prompt(
     active_story_keys: list[str],
     candidates: list[dict[str, str]],
     target_month: str = "",
+    start_date: str = "",
+    end_date: str = "",
 ) -> str:
     """Build deterministic Stage 2 drafting prompt grounded solely on triaged candidates."""
     today_utc = datetime.now(timezone.utc).strftime("%Y-%m-%d")
-    if target_month:
+    if start_date and end_date:
+        period_line = (
+            f"오늘 날짜(UTC): {today_utc}. 일회성 기간 백필 대상 기간: {start_date} ~ {end_date} "
+            "(일회성 기간 백필 모드이므로 오늘 날짜가 아닌 해당 기간의 후보를 모두 정상 평가하십시오.).\n\n"
+        )
+    elif target_month:
         start_str, next_month_str = _month_bounds(target_month)
         end_dt = datetime.strptime(next_month_str, "%Y-%m-%d") - timedelta(days=1)
         end_str = end_dt.strftime("%Y-%m-%d")
@@ -1519,7 +1580,9 @@ def request_gemini_semi_news(
     candidates: list[dict[str, str]],
     backfill_mode: bool = False,
     target_month: str = "",
-) -> tuple[list[SemiNewsItem], str, bool]:
+    start_date: str = "",
+    end_date: str = "",
+) -> tuple[list[SemiNewsItem], str, bool, set[str], set[str], int]:
     system_instruction = (
         "당신은 글로벌 반도체 기업과 공급망 소식만 엄선해 카드 한 장으로 압축하는 중립적 리서치 에디터입니다. "
         "어느 모델로 실행되든 summary와 takeaway의 모든 문장은 예외 없이 정중한 격식체('~습니다.', '~입니다.')로만 작성하고, "
@@ -1529,20 +1592,33 @@ def request_gemini_semi_news(
     validated_items: list[SemiNewsItem] = []
     used_model = "none"
     quota_exhausted = False
+    succeeded_urls: set[str] = set()
+    failed_urls: set[str] = set()
+    failed_batches = 0
+    consecutive_failures = 0
 
-    is_gemma_backfill = bool((backfill_mode or target_month) and resolve_model_chain()[0].startswith("gemma"))
+    is_range_bf = bool(backfill_mode or target_month or (start_date and end_date))
+    is_gemma_backfill = bool(is_range_bf and resolve_model_chain()[0].startswith("gemma"))
     batch_size = DRAFT_GEMMA_BATCH_SIZE if is_gemma_backfill else DRAFT_MEGA_BATCH_SIZE
     gemma_interval = GEMMA_BACKFILL_CALL_INTERVAL_SECONDS if is_gemma_backfill else None
 
     total_chunks = (len(candidates) + batch_size - 1) // batch_size
     run_start = time.monotonic()
-    budget_sec = 2100 if is_gemma_backfill else (1320 if backfill_mode else MAX_RUN_SECONDS)
+    budget_sec = 2100 if is_gemma_backfill else (1320 if is_range_bf else MAX_RUN_SECONDS)
 
     for chunk_idx in range(total_chunks):
-        if time.monotonic() - run_start > budget_sec:
-            print("[Budget] Time budget reached; saving items collected so far", flush=True)
-            break
         chunk = candidates[chunk_idx * batch_size : (chunk_idx + 1) * batch_size]
+        chunk_urls = {str(c.get("url", "")).strip() for c in chunk if str(c.get("url", "")).strip()}
+        if time.monotonic() - run_start > budget_sec:
+            print(
+                f"[TimeGuard] Budget {budget_sec}s exceeded at batch {chunk_idx + 1}/{total_chunks}; keeping remaining URLs unseen.",
+                flush=True,
+            )
+            for rem_cand in candidates[chunk_idx * batch_size :]:
+                u = str(rem_cand.get("url", "")).strip()
+                if u:
+                    failed_urls.add(u)
+            break
         print(
             f"[Draft] Stage 2 batch {chunk_idx + 1}/{total_chunks} ({len(chunk)} selected candidates, gemma_safe={is_gemma_backfill})",
             flush=True,
@@ -1551,25 +1627,40 @@ def request_gemini_semi_news(
             raw_json, used_model = call_gemini_with_retry_and_fallback(
                 client=client,
                 system_instruction=system_instruction,
-                prompt=build_prompt(lookback_days, active_story_keys, chunk, target_month=target_month),
+                prompt=build_prompt(
+                    lookback_days,
+                    active_story_keys,
+                    chunk,
+                    target_month=target_month,
+                    start_date=start_date,
+                    end_date=end_date,
+                ),
                 schema=schema,
                 max_output_tokens=8192,
                 gemma_min_interval=gemma_interval,
             )
-        except QuotaExhaustedError as exc:
-            print(f"[CircuitBreaker] Stage 2 halted: {exc}", flush=True)
-            quota_exhausted = True
-            break
         except Exception as exc:  # noqa: BLE001
-            if is_retryable_api_error(exc):
-                print(
-                    f"[PartialSave] Stage 2 mega-batch {chunk_idx + 1}/{total_chunks} failed ({type(exc).__name__}); "
-                    "stopping remaining batches to preserve quota.",
-                    flush=True,
-                )
+            if not (isinstance(exc, QuotaExhaustedError) or is_retryable_api_error(exc)):
+                raise
+            failed_batches += 1
+            consecutive_failures += 1
+            failed_urls.update(chunk_urls)
+            print(
+                f"[BatchSkip] Stage 2 batch {chunk_idx + 1}/{total_chunks} failed "
+                f"(consecutive={consecutive_failures}/3, {type(exc).__name__}): {str(exc)[:180]}",
+                flush=True,
+            )
+            if consecutive_failures >= 3:
                 quota_exhausted = True
+                for rem_cand in candidates[(chunk_idx + 1) * batch_size :]:
+                    u = str(rem_cand.get("url", "")).strip()
+                    if u:
+                        failed_urls.add(u)
+                print("[CircuitBreaker] 3 consecutive batch failures; stopping early to preserve remaining URLs.", flush=True)
                 break
-            raise
+            continue
+        succeeded_urls.update(chunk_urls)
+        consecutive_failures = 0
         if not raw_json:
             continue
         payload = json.loads(raw_json)
@@ -1581,13 +1672,16 @@ def request_gemini_semi_news(
                 validated_items.append(SemiNewsItem.model_validate(raw_item))
             except ValidationError as exc:
                 print(f"[SKIP invalid schema item] {exc}", flush=True)
-    return validated_items, used_model, quota_exhausted
+    return validated_items, used_model, quota_exhausted, succeeded_urls, failed_urls, failed_batches
 
 
 def parse_args(argv: list[str] | None = None) -> argparse.Namespace:
     parser = argparse.ArgumentParser(description="Generate SentryRadar card-first semiconductor news.")
     parser.add_argument("--lookback-days", type=int, default=2)
     parser.add_argument("--month", default="")
+    parser.add_argument("--start-date", default="")
+    parser.add_argument("--end-date", default="")
+    parser.add_argument("--ignore-seen-cache", action="store_true")
     parser.add_argument("--backfill-mode", action="store_true")
     return parser.parse_args(argv)
 
@@ -1596,6 +1690,11 @@ def main(argv: list[str] | None = None) -> int:
     args = parse_args(argv)
     now_utc = datetime.now(timezone.utc)
     now_iso = now_utc.isoformat()
+    target_month = args.month.strip()
+    start_date, end_date = _validate_and_normalize_range(
+        args.start_date, args.end_date, target_month, now_utc.date()
+    )
+    is_range_bf = bool(args.backfill_mode or target_month or (start_date and end_date))
 
     reported_payload = load_reported()
     raw_reported: dict[str, Any] = reported_payload.get("reported", {})
@@ -1619,7 +1718,10 @@ def main(argv: list[str] | None = None) -> int:
         args.lookback_days,
         reported_map,
         seen_urls,
-        target_month=args.month.strip(),
+        target_month=target_month,
+        start_date=start_date,
+        end_date=end_date,
+        ignore_seen_cache=bool(args.ignore_seen_cache),
     )
     if not rss_candidates:
         print("No new semiconductor news candidates detected; skipping Gemini API call.")
@@ -1640,18 +1742,30 @@ def main(argv: list[str] | None = None) -> int:
         candidates=rss_candidates,
     )
     quota_exhausted = triage_quota_hit
+    succeeded_urls: set[str] = set()
+    failed_urls: set[str] = set()
+    failed_batches = 0
     if selected_candidates:
-        is_gemma_bf = bool((args.backfill_mode or args.month.strip()) and resolve_model_chain()[0].startswith("gemma"))
+        is_gemma_bf = bool(is_range_bf and resolve_model_chain()[0].startswith("gemma"))
         enriched_selected = enrich_selected_candidates_with_body(
             selected_candidates, max_chars=1200 if is_gemma_bf else 2500
         )
-        candidates, draft_model, draft_quota_hit = request_gemini_semi_news(
+        (
+            candidates,
+            draft_model,
+            draft_quota_hit,
+            succeeded_urls,
+            failed_urls,
+            failed_batches,
+        ) = request_gemini_semi_news(
             client=client,
             lookback_days=args.lookback_days,
             active_story_keys=active_story_keys,
             candidates=enriched_selected,
-            backfill_mode=args.backfill_mode,
-            target_month=args.month.strip(),
+            backfill_mode=is_range_bf,
+            target_month=target_month,
+            start_date=start_date,
+            end_date=end_date,
         )
         quota_exhausted = quota_exhausted or draft_quota_hit
     else:
@@ -1731,24 +1845,25 @@ def main(argv: list[str] | None = None) -> int:
         print(f"[CREATED] {item.item_id} ({item.company})")
 
     seen_added = 0
-    if not quota_exhausted and triaged_candidates:
-        skip_selected_urls: set[str] = set()
-        if (args.backfill_mode or args.month.strip()) and selected_candidates and created_count == 0:
-            skip_selected_urls = {
-                str(cand.get("url", "")).strip()
-                for cand in selected_candidates
-                if cand.get("url")
-            }
-            print(
-                f"[Guard] Backfill selected={len(selected_candidates)} but created=0; "
-                "skipping seen_urls recording for selected items.",
-                flush=True,
-            )
-        for cand in triaged_candidates:
-            cand_url = str(cand.get("url", "")).strip()
-            if cand_url and cand_url not in seen_urls and cand_url not in skip_selected_urls:
-                seen_urls[cand_url] = now_iso
-                seen_added += 1
+    selected_url_set = {
+        str(cand.get("url", "")).strip()
+        for cand in selected_candidates
+        if cand.get("url")
+    }
+    rejected_urls = {
+        str(cand.get("url", "")).strip()
+        for cand in triaged_candidates
+        if str(cand.get("url", "")).strip() and str(cand.get("url", "")).strip() not in selected_url_set
+    }
+    urls_to_mark: set[str] = set()
+    urls_to_mark.update(succeeded_urls)
+    if succeeded_urls or (triaged_candidates and not selected_candidates):
+        urls_to_mark.update(rejected_urls)
+    urls_to_mark.difference_update(failed_urls)
+    for cand_url in urls_to_mark:
+        if cand_url and cand_url not in seen_urls:
+            seen_urls[cand_url] = now_iso
+            seen_added += 1
 
     if known_tags != tags_before:
         TOPIC_TAGS_PATH.write_text(
@@ -1778,6 +1893,7 @@ def main(argv: list[str] | None = None) -> int:
         f"[Summary] triage_model={triage_model} draft_model={draft_model} "
         f"triaged={len(triaged_candidates)} selected={len(selected_candidates)} "
         f"created={created_count} seen_added={seen_added} "
+        f"failed_batches={failed_batches} failed_urls={len(failed_urls)} "
         f"quota_exhausted={'true' if quota_exhausted else 'false'}",
         flush=True,
     )
