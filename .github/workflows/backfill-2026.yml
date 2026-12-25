@@ -3,11 +3,26 @@ name: Backfill 2026 Semiconductors News
 on:
   workflow_dispatch:
     inputs:
-      target_month:
-        description: "수집 대상 월 (ALL 또는 YYYY-MM, 예: 2026-11)"
+      start_date:
+        description: "수집 시작일 (YYYY-MM-DD, 포함)"
         required: true
-        default: "ALL"
+        default: "2026-12-01"
         type: string
+      end_date:
+        description: "수집 종료일 (YYYY-MM-DD, 포함)"
+        required: true
+        default: "2026-12-25"
+        type: string
+      ignore_seen_cache:
+        description: "seen_urls 캐시 무시 여부 (쿼리·프롬프트 개편 직후 재백필 시 true)"
+        required: false
+        default: false
+        type: boolean
+      allow_big_fallback:
+        description: "Gemma 503 시 큰 모델(3.8 Flash/Helium/Hydrogen) 구제 허용 여부"
+        required: false
+        default: false
+        type: boolean
 
 permissions:
   contents: write
@@ -18,30 +33,9 @@ concurrency:
   cancel-in-progress: false
 
 jobs:
-  prepare:
-    runs-on: ubuntu-latest
-    outputs:
-      months: ${{ steps.set-months.outputs.months }}
-    steps:
-      - name: Compute target month list
-        id: set-months
-        run: |
-          TARGET="${{ github.event.inputs.target_month || 'ALL' }}"
-          if [ -z "$TARGET" ] || [ "$TARGET" = "ALL" ]; then
-            echo 'months=["2026-12","2026-11"]' >> "$GITHUB_OUTPUT"
-          else
-            echo "months=[\"${TARGET}\"]" >> "$GITHUB_OUTPUT"
-          fi
-
   backfill-semi-news:
-    needs: prepare
     runs-on: ubuntu-latest
     timeout-minutes: 45
-    strategy:
-      fail-fast: false
-      max-parallel: 1
-      matrix:
-        month: ${{ fromJson(needs.prepare.outputs.months) }}
     steps:
       - name: Checkout base branch
         uses: actions/checkout@v4
@@ -59,49 +53,85 @@ jobs:
       - name: Install dependencies
         run: python -m pip install --upgrade pip && pip install -r requirements.txt
 
-      - name: Backfill Semiconductors news for target month
+      - name: Backfill Semiconductors news for date range
         env:
           PYTHONUNBUFFERED: "1"
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
           GEMINI_TRIAGE_MODEL: ${{ vars.GEMINI_TRIAGE_MODEL || 'gemini-3.5-flash-lite' }}
-          GEMINI_MODEL_CHAIN: ${{ vars.GEMINI_BACKFILL_MODEL || 'gemma-4-31b-it,gemini-3.8-flash' }}
+          START_DATE: ${{ github.event.inputs.start_date }}
+          END_DATE: ${{ github.event.inputs.end_date }}
+          IGNORE_SEEN: ${{ github.event.inputs.ignore_seen_cache }}
+          ALLOW_BIG_FALLBACK: ${{ github.event.inputs.allow_big_fallback }}
           GEMINI_HTTP_TIMEOUT: "110"
           GEMINI_WALL_TIMEOUT: "135"
         run: |
-          python scripts/generate_news_draft.py --month "${{ matrix.month }}" --backfill-mode || true
+          if [ "$ALLOW_BIG_FALLBACK" = "true" ]; then
+            export GEMINI_MODEL_CHAIN="gemma-4-31b-it,gemini-3.8-flash,gemini-helium,gemini-4-hydrogen"
+          else
+            export GEMINI_MODEL_CHAIN="gemma-4-31b-it"
+          fi
+          EXTRA_FLAGS=""
+          if [ "$IGNORE_SEEN" = "true" ]; then
+            EXTRA_FLAGS="--ignore-seen-cache"
+          fi
+          echo "Running range backfill: ${START_DATE} ~ ${END_DATE} | chain=${GEMINI_MODEL_CHAIN} | ignore_seen=${IGNORE_SEEN}"
+          python scripts/generate_news_draft.py \
+            --start-date "$START_DATE" \
+            --end-date "$END_DATE" \
+            --backfill-mode \
+            $EXTRA_FLAGS || true
 
-      - name: Cooldown between backfill months to prevent RPM spikes
-        run: sleep 20
-
-      - name: Shard, sort, and merge any collected items to main
+      - name: Auto-union merge, shard, and PR merge to main (up to 3 attempts)
         env:
           GH_TOKEN: ${{ secrets.GH_PAT || github.token }}
+          START_DATE: ${{ github.event.inputs.start_date }}
+          END_DATE: ${{ github.event.inputs.end_date }}
         run: |
           if [ -z "$(git status --porcelain data/)" ]; then
-            echo "해당 실행(${{ matrix.month }})에서 신규 백필 항목이 없어 커밋을 건너뜁니다."
+            echo "해당 기간(${START_DATE} ~ ${END_DATE})에서 신규 백필 항목이 없어 커밋을 건너뜁니다."
             exit 0
           fi
 
-          python scripts/build_index.py
-
-          BRANCH_NAME="backfill-semi/${{ matrix.month }}-${GITHUB_RUN_ID}"
+          BRANCH_NAME="backfill-semi/${START_DATE}-${END_DATE}-${GITHUB_RUN_ID}"
           git config user.name "sentryradar-bot"
           git config user.email "actions@users.noreply.github.com"
           git checkout -b "$BRANCH_NAME"
-          git add data/
-          if [ -f sitemap.xml ]; then git add sitemap.xml; fi
-          if git diff --cached --quiet; then
-            echo "build_index 정규화 후 실제 변경 사항이 없어 커밋을 건너뜁니다."
-            exit 0
-          fi
-          git commit -m "[Backfill] semiconductors news for ${{ matrix.month }}"
-          git fetch origin main
-          git rebase origin/main || (git rebase --abort 2>/dev/null || true)
-          git push -u origin "$BRANCH_NAME"
+          PR_URL=""
 
-          PR_URL=$(gh pr create \
-            --base main \
-            --head "$BRANCH_NAME" \
-            --title "[Backfill] 반도체 ${{ matrix.month }} 백필 업데이트" \
-            --body "2026년 월별 역순 백필(${{ matrix.month }}) 자동 수집 결과입니다.")
-          gh pr merge "$PR_URL" --merge --delete-branch
+          for ATTEMPT in 1 2 3; do
+            echo "[MergeLoop] Attempt ${ATTEMPT}/3..."
+            git fetch origin main
+            python scripts/merge_backfill_data.py origin/main
+            python scripts/build_index.py
+            git reset --soft origin/main
+
+            git add data/
+            if [ -f sitemap.xml ]; then git add sitemap.xml; fi
+            if git diff --cached --quiet; then
+              if [ "$ATTEMPT" -eq 1 ]; then
+                echo "build_index 정규화 후 실제 변경 사항이 없어 커밋을 건너뜁니다."
+                exit 0
+              fi
+            else
+              git commit -m "[Backfill] semiconductors news for ${START_DATE}..${END_DATE} (attempt ${ATTEMPT})"
+            fi
+
+            git push --force-with-lease -u origin "$BRANCH_NAME"
+            if [ -z "$PR_URL" ]; then
+              PR_URL=$(gh pr create \
+                --base main \
+                --head "$BRANCH_NAME" \
+                --title "[Backfill] 반도체 ${START_DATE} ~ ${END_DATE} 백필 업데이트" \
+                --body "일회성 기간 백필(${START_DATE} ~ ${END_DATE}) 자동 수집 결과입니다. (무손실 자동 합집합 병합)")
+            fi
+
+            if gh pr merge "$PR_URL" --merge --delete-branch; then
+              echo "[MergeLoop] Merged successfully on attempt ${ATTEMPT}: ${PR_URL}"
+              exit 0
+            fi
+            echo "[MergeLoop] Merge conflicted on attempt ${ATTEMPT}; retrying in 5s..."
+            sleep 5
+          done
+
+          echo "[MergeLoop] Failed to merge after 3 attempts: ${PR_URL}"
+          exit 1
