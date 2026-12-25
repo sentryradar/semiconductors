@@ -330,11 +330,31 @@ def is_foreign_edition_source(url: str, source_name: str, publisher_url: str = "
     return False
 
 
-def strip_publisher_suffix(title: str, source_name: str = "") -> str:
-    """Remove trailing Google News RSS publisher suffixes like ' - Reuters' or ' - Bloomberg.com'."""
+def is_korean_news_source(source_name: str, source_url: str = "") -> bool:
+    """Return True if the article publisher or domain belongs to South Korea."""
+    host = urlparse(str(source_url or "")).netloc.lower()
+    if host.endswith(".kr"):
+        return True
+    name = str(source_name or "").strip()
+    if re.search(r"[가-힣]", name):
+        return True
+    low = name.lower()
+    return any(
+        k in low
+        for k in (
+            "yonhap", "zdnet korea", "etnews", "hankyung", "mk.co.kr", "chosun",
+            "joongang", "donga", "kbs", "mbc", "sbs", "bank of korea", "kosis", "mfds",
+        )
+    )
+
+
+def strip_publisher_suffix(title: str, source_name: str = "", source_url: str = "") -> str:
+    """Remove trailing Google News RSS suffixes and suppress Korean subtitles."""
     cleaned = str(title or "").strip()
     if not cleaned:
         return cleaned
+    if is_korean_news_source(source_name, source_url) or re.search(r"[가-힣]", cleaned):
+        return ""
     for sep in (" - ", " | ", " — ", " – "):
         if sep in cleaned:
             head, tail = cleaned.rsplit(sep, 1)
@@ -1636,7 +1656,7 @@ def main(argv: list[str] | None = None) -> int:
             {
                 "id": item.item_id,
                 "title": display_title,
-                "original_title": strip_publisher_suffix(item.original_title, item.source_name),
+                "original_title": strip_publisher_suffix(item.original_title, item.source_name, item.source_url),
                 "date": item.published_date,
                 "company": item.company,
                 "source_type": item.source_type,
