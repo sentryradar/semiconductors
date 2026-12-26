@@ -407,6 +407,20 @@
       "is_followup": false
     },
     {
+      "id": "NVIDIA-SEA-SHIPMENT-PAUSE-20261126",
+      "title": "NVIDIA, 동남아시아 지역 GPU 출하 일시 중단 요청",
+      "original_title": "Nvidia Tells Partners to Pause Shipments to Southeast Asia",
+      "date": "2026-11-26",
+      "company": "NVIDIA",
+      "source_type": "뉴스",
+      "topic": "수출 규제",
+      "summary": "NVIDIA가 파트너사들에게 동남아시아 지역으로의 GPU 출하를 일시적으로 중단해 달라고 요청했다는 소식이 보도되었습니다. 이는 미국 정부의 수출 규제 준수 여부를 검토하고 우회 수출 경로를 차단하기 위한 조치로 풀이됩니다. 현재 규제 대상 국가로의 유입 가능성을 면밀히 점검하고 있는 것으로 알려졌습니다.",
+      "takeaway": "미국 정부의 수출 규제 강화에 따라 동남아시아를 통한 AI 칩 우회 수출 경로에 대한 통제가 엄격해질 것으로 보입니다.",
+      "source_name": "WSJ",
+      "source_url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOMGFER2Vpbl9JMXo5TFF1MFdQemdLcWFENFE0eGhwRS1pWkVyVTJvMFQ3RnRxUURGSjBxbHVMVVlyYzk0N3ZVU0tfb0tJa3NJREFmSzNmbkVWd0xxdDlvLUlqNzQ1bnBmUExWNWxmVTczRG1UNEQzd3NReXh5N2xTU3IwbkRwcDJFT1BXYzExU3NLMVNkZ3RR?oc=5",
+      "is_followup": false
+    },
+    {
       "id": "2026-11-26-SAMSUNG-4NM-CUSTOM-HBM",
       "title": "삼성전자, 4나노 '완전 디지털' 통신 관문 기술 확보…커스텀 HBM 고도화",
       "original_title": "",
