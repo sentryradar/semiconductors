@@ -461,6 +461,48 @@
       "source_name": "전자신문",
       "source_url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBXeDhzV0FwdDBsQVZfelZaQk1xNkdBSV9HOHZaSHRfdFU2TTdnZWdyNk52RmxraUFLa3A5Nm5ZVmRjZld4TXV1QkxQUnJGdw?oc=5",
       "is_followup": false
+    },
+    {
+      "id": "NVIDIA-EXPORT-COMMITTEE-20261117",
+      "title": "NVIDIA, 국가 안보 및 수출 통제 감독 위원회 신설",
+      "original_title": "NVIDIA Board of Directors Establishes National Security and Export Control Oversight Committee",
+      "date": "2026-11-17",
+      "company": "NVIDIA",
+      "source_type": "공식",
+      "topic": "수출 규제",
+      "summary": "NVIDIA 이사회가 국가 안보 및 수출 통제 감독 위원회를 공식적으로 신설하였습니다. 해당 위원회는 급변하는 글로벌 무역 환경과 각국 정부의 반도체 수출 규제 대응 체계를 강화하기 위해 설립되었습니다. 이를 통해 미국 정부의 수출 통제 지침을 준수하며 제품 공급망의 안정성을 확보하고 리스크 관리를 체계화할 계획입니다.",
+      "takeaway": "정부 규제 대응을 위한 전담 기구를 통해 수출 리스크 관리 체계를 강화하려는 전략입니다.",
+      "source_name": "NVIDIA Newsroom",
+      "source_url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQWDZiLU4xOS11RzRYaDZaQTNEbjNUYVAyTGtyazd1akRpVDYyTVZyanJ6WTBmc3lMamdVdFZ4Y0V0d3EtTmttZ3VOZ3IydThUcXN2b2RBRU5sQ2hsWm9yWXV2V0JGQ1B5eG42VzQxQkt4czl1SFBzTDZCd1NwNS1xSkJWRHRTUnFqLTBTazdVRTF1T3FudDE4dFZpLWViUzlvdkhseEVkUEcwc09ERU8zdDVfanFsMnV5elR1NFlndDhVTTZXSVlNTg?oc=5",
+      "is_followup": false
+    },
+    {
+      "id": "NVIDIA-RUBIN-HPC-LAUNCH-20261116",
+      "title": "NVIDIA, 과학 및 분석 가속을 위한 Rubin HPC GPU 공개",
+      "original_title": "NVIDIA Announces Rubin HPC — A New GPU to Accelerate Agents for Science, Engineering and Analytics",
+      "date": "2026-11-16",
+      "company": "NVIDIA",
+      "source_type": "공식",
+      "topic": "AI 칩",
+      "summary": "NVIDIA가 과학, 공학 및 분석 분야의 AI 에이전트 가속을 위한 새로운 GPU인 Rubin HPC를 발표했습니다. 해당 제품은 고성능 컴퓨팅 환경에서 복잡한 시뮬레이션과 데이터 분석 성능을 극대화하도록 설계되었습니다. 특히 과학적 발견과 엔지니어링 최적화를 위한 연산 능력을 대폭 강화하여 연구 개발 효율성을 높이는 데 집중했습니다. 차세대 아키텍처를 통해 기존 시스템 대비 연산 처리량과 에너지 효율성을 개선한 것이 특징입니다.",
+      "takeaway": "HPC 특화 Rubin GPU 라인업 확대를 통해 산업용 AI 가속기 시장의 지배력을 더욱 공고히 할 것으로 보입니다.",
+      "source_name": "NVIDIA Blog",
+      "source_url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE45VUN4TFNYSi04aUh5dFJOTUNGRUYtbnFrVGI1NkVPaTRibDludFZST2JYd29ETkQ4Y0xJUURqcmNYWERkajZKZ0JZSFRUQ2RmSWc?oc=5",
+      "is_followup": false
+    },
+    {
+      "id": "QUALCOMM-SPACEX-STARLINK-5G-20261104",
+      "title": "Qualcomm, SpaceX Starlink Mobile 5G 네트워크 공급망 협력",
+      "original_title": "SpaceX Selects Qualcomm to Accelerate Starlink Mobile’s Nationwide 5G Network",
+      "date": "2026-11-04",
+      "company": "Qualcomm",
+      "source_type": "공식",
+      "topic": "공급망",
+      "summary": "Qualcomm이 SpaceX의 Starlink Mobile 서비스 구축을 위한 5G 네트워크 기술 및 칩셋 솔루션을 공급합니다. 이번 협력을 통해 SpaceX는 Starlink Mobile의 전국적인 5G 네트워크 확장 속도를 높이고 연결성을 강화할 예정입니다. Qualcomm의 최신 모뎀-RF 시스템의 통합과 최적화가 핵심적인 역할을 수행하게 됩니다.",
+      "takeaway": "위성 통신과 지상 5G 네트워크의 융합을 통해 Qualcomm의 연결성 솔루션 적용 범위가 우주 인프라 영역으로 확대되었습니다.",
+      "source_name": "Qualcomm",
+      "source_url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNQ3pGdGZwT3U0Z2JZQy15cENOSVRzWkNHRTlhSUFuT083SEhHRy1DZ09vMUNiaWh0T2JqaGptNFBOdlAwYms0TEhTSU5Za1JvMG1fZDFFREZXU05rUWhwVUdHekczcVhxckRCTjg0VVVvZjk1MjM4U0ZNSDYyUWQ0dGxHazJxTWF0RHZlNWhHb3RrbEdtVkZhbnRDdXNIcENRZHBybFdrRUNHbm5pYk9uTA?oc=5",
+      "is_followup": false
     }
   ]
 }
