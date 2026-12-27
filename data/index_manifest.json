@@ -3,7 +3,7 @@
     {
       "ym": "202612",
       "file": "data/202612_news_index.json",
-      "count": 29
+      "count": 31
     },
     {
       "ym": "202611",
@@ -11,5 +11,5 @@
       "count": 2
     }
   ],
-  "total": 31
+  "total": 33
 }
