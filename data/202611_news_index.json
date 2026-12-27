@@ -29,6 +29,20 @@
       "is_followup": false
     },
     {
+      "id": "TSMC-CHINA-AI-CURBS-20261119",
+      "title": "TSMC, 미 신규 규정으로 제조 허점 차단되자 대중 AI 칩 제한 강화",
+      "original_title": "TSMC tightens China AI chip curbs as new US rules close manufacturing loophole, sources say",
+      "date": "2026-11-19",
+      "company": "TSMC",
+      "source_type": "뉴스",
+      "topic": "수출 규제",
+      "summary": "로이터는 복수의 소식통을 인용해 TSMC가 중국향 AI 칩에 대한 제한 조치를 한층 강화했다고 보도했습니다. 이번 조치는 미국이 새로운 규정을 통해 기존 반도체 제조상의 허점을 차단한 데 따른 대응으로 전해졌습니다. 이에 따라 TSMC는 중국 고객사 대상 첨단 AI 칩 생산 및 공급과 관련한 준수 기준을 더욱 엄격하게 적용하게 되었습니다. 구체적인 제한 대상 공정이나 매출 영향에 대한 공식 수치는 보도되지 않았으며, 추가적인 공식 확인이 필요한 상황입니다.",
+      "takeaway": "미국의 대중 수출 규제 강화가 글로벌 파운드리 공급망 전반의 중국향 AI 칩 접근성을 지속적으로 제약하는 요인으로 작용하고 있습니다.",
+      "source_name": "Reuters",
+      "source_url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNc1pDUGRULVJNeGdkT21ERVNzMEl6RHJKTEtLRWFFQjFpYjdxWU5NMmM3Zl8zUzlHQUd3UzJlNE1UV2tlZnZFTEZrNnRKSWU1Y1lkSU1ISmF6U1JGNWNEeUJETVpHNDI5QTEwMWJTTmRraUgyaDR2RUJ1UlRadVJZMW9MUTZCeXdpZHRZRWl1X1VIZ0xBbllSWEUxMGxmdmllVFgxbmxuTmljOFFBTUkyUGR2NDRfTmM0Rm5xcXFxaHk?oc=5",
+      "is_followup": false
+    },
+    {
       "id": "NVIDIA-EXPORT-COMMITTEE-20261117",
       "title": "NVIDIA, 국가 안보 및 수출 통제 감독 위원회 신설",
       "original_title": "NVIDIA Board of Directors Establishes National Security and Export Control Oversight Committee",
@@ -57,6 +71,48 @@
       "is_followup": false
     },
     {
+      "id": "SMIC-RECORD-REVENUE-AI-BOOST-20261112",
+      "title": "중국 SMIC, AI 수요 확대에 힘입어 순이익 2배 증가 및 사상 최대 매출 기록",
+      "original_title": "China’s SMIC Doubles Profit, Posts Record Revenue on AI Boost",
+      "date": "2026-11-12",
+      "company": "SMIC",
+      "source_type": "뉴스",
+      "topic": "실적",
+      "summary": "월스트리트저널은 중국 최대 파운드리 기업인 SMIC가 AI 수요 증가에 힘입어 사상 최대 매출을 기록했다고 보도했습니다. 같은 기간 SMIC의 순이익은 기존 대비 두 배 수준으로 크게 증가한 것으로 전해졌습니다. 이번 실적은 대외 규제 환경 속에서도 중국 내 AI 관련 반도체 수요 확대가 SMIC의 가동률과 매출 성장을 뒷받침하고 있음을 보여줍니다. 다만 향후 분기 매출 가이던스나 공정별 비중 등 세부 수치는 이번 요약 자료에 포함되지 않았습니다.",
+      "takeaway": "중국 내 AI 반도체 자급 수요가 확대되면서 SMIC의 실적 성장세가 글로벌 파운드리 시장의 중요한 변수로 부상하고 있습니다.",
+      "source_name": "WSJ",
+      "source_url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQZ1UwVEFUV2t6MDF4SEl1NERkQ0pJN0NEVFh3N0Z4aXhYWFExdjI2d3lDMlV2VkZialMwc1NIRWRzeUo2T0ZIV293M1A2emFuNkphM05zdzZzN1cteklNQkEzZGRVaDdsdmt4SWhSSzZoQ1dheHpvQk5zWDNRekYxVWVWWlpiR3hSdnRmN0YzM0xLSnBGWlZzZnlNdFRUaWIwNkdwTnJtZ1BfbW1QMDdRQldMbjJhOE5YZ0E?oc=5",
+      "is_followup": false
+    },
+    {
+      "id": "AMAT-Q-REV-FORECAST-20261112",
+      "title": "Applied Materials, AI 칩 수요 호조에 힘입어 분기 매출 전망치 상회 예상",
+      "original_title": "Applied Materials forecasts quarterly revenue above estimates on strong AI chip demand",
+      "date": "2026-11-12",
+      "company": "Applied Materials",
+      "source_type": "뉴스",
+      "topic": "실적",
+      "summary": "Applied Materials가 강력한 AI 칩 수요에 힘입어 시장 예상치를 웃도는 분기 매출 전망치를 제시했다고 Reuters가 보도했습니다. AI 가속기 및 고대역폭 메모리 등 첨단 반도체 생산 확대로 인해 전공정 장비 발주가 견조하게 이어지고 있는 흐름을 반영한 결과입니다. 구체적인 매출 수치와 세부 부문별 실적 가이던스는 보도 원문에 포함되어 있지 않으나, 전반적인 반도체 설비투자 회복세가 장비 실적 전망에 긍정적으로 작용하고 있습니다.",
+      "takeaway": "AI 반도체 중심의 첨단 공정 설비투자 수요가 전공정 장비 업체의 실적 가이던스를 지지하고 있습니다.",
+      "source_name": "Reuters",
+      "source_url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNeVJYSC1hal9odmptblkwc25YV0pZQXBaaTd0SGFyMW5tT1ZtNzZaTlN0OGFnY2I0dnI3ZmZRaXpwUThvZW5kay1tMElieklOVVZLTDFBTmtQbkpiSWpUZzlLNnZPRmlJSkxoWVZhZGlveTdzNjVsN0ZtZUVMMnk2REQtYmRHRzQwMDhNMVBYQXVQbjBpcHNNYnFWWldTbUItYV9pT1hMYkwwZi1jS0pvZXp4eHJhbHE4OEp6RW13?oc=5",
+      "is_followup": false
+    },
+    {
+      "id": "AMD-SAMSUNG-TEST-INFRA-20261111",
+      "title": "AMD, 삼성전자와 차세대 반도체 테스트 인프라 협력 추진",
+      "original_title": "",
+      "date": "2026-11-11",
+      "company": "AMD",
+      "source_type": "뉴스",
+      "topic": "공급망",
+      "summary": "AMD가 삼성전자와 차세대 반도체 테스트 인프라 구축 및 고도화를 위해 협력한다고 전자신문이 보도했습니다. 이번 협력은 고성능 AI 가속기 및 차세대 칩의 신뢰성과 수율 검증을 강화하기 위한 공급망 협업체계 구축의 일환입니다. 세부적인 협력 규모와 구체적인 적용 제품군은 공개된 요약본에 명시되어 있지 않으나, 양사 간 후공정 및 테스트 영역에서의 기술 연대가 확대되고 있음을 시사합니다.",
+      "takeaway": "차세대 반도체의 복잡도가 높아지면서 팹리스와 종합반도체기업 간 테스트 인프라 협력이 공급망 경쟁력의 핵심 요소로 부상하고 있습니다.",
+      "source_name": "전자신문",
+      "source_url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE51NU1SY0VwWllacUVabl9NdHh0UHo5dE03WlZSQmxtQWFJQ21fUE9jMTFDTkFxQmI3TkN3SlVkd195N2daN09LQktrLUQxUQ?oc=5",
+      "is_followup": false
+    },
+    {
       "id": "QUALCOMM-SPACEX-STARLINK-5G-20261104",
       "title": "Qualcomm, SpaceX Starlink Mobile 5G 네트워크 공급망 협력",
       "original_title": "SpaceX Selects Qualcomm to Accelerate Starlink Mobile’s Nationwide 5G Network",
@@ -68,6 +124,20 @@
       "takeaway": "위성 통신과 지상 5G 네트워크의 융합을 통해 Qualcomm의 연결성 솔루션 적용 범위가 우주 인프라 영역으로 확대되었습니다.",
       "source_name": "Qualcomm",
       "source_url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNQ3pGdGZwT3U0Z2JZQy15cENOSVRzWkNHRTlhSUFuT083SEhHRy1DZ09vMUNiaWh0T2JqaGptNFBOdlAwYms0TEhTSU5Za1JvMG1fZDFFREZXU05rUWhwVUdHekczcVhxckRCTjg0VVVvZjk1MjM4U0ZNSDYyUWQ0dGxHazJxTWF0RHZlNWhHb3RrbEdtVkZhbnRDdXNIcENRZHBybFdrRUNHbm5pYk9uTA?oc=5",
+      "is_followup": false
+    },
+    {
+      "id": "CXMT-6G-DRAM-PROTOTYPE-20261101",
+      "title": "CXMT, 4F² 공정 기반 6세대 D램 시제품 검증 완료",
+      "original_title": "",
+      "date": "2026-11-01",
+      "company": "CXMT",
+      "source_type": "뉴스",
+      "topic": "메모리",
+      "summary": "중국 CXMT가 4F² 공정 기술을 적용한 6세대 D램 시제품의 검증을 완료하였습니다. 회사는 해당 시제품의 성능과 신뢰성을 확인하였으며, 이를 바탕으로 향후 점진적인 양산 체제로 전환할 계획이라고 밝혔습니다. 이번 성과는 중국 내 메모리 반도체 자립도를 높이는 전략의 일환으로 평가받고 있습니다.",
+      "takeaway": "중국 메모리 업체가 선단 공정 D램 시제품 검증을 통해 양산 진입을 추진하며 기술 격차 축소에 집중하고 있습니다.",
+      "source_name": "연합뉴스",
+      "source_url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1YOE92MzItYVRlLU1YQ2t2d0dLTElJa0NuWEhYb3liVXl1OWRpNHlRNkFMS2tnOXVpbEtvbnkwX0RNOXE3VUJ4c2JjZDNwT19MSzNBX1U5UDdjMWfSAWBBVV95cUxQWURWUURSaUdfZ29GT3pHSjRkNDcxNmNWOVJFSy1lSVN1U0FGeFBqdUk0bjlKYzlQbEhvcnVybU1mY1VSQmgyYS1lYzgyT0luVFhxS1BGeEtBZDhyS0ZEZ0w?oc=5",
       "is_followup": false
     }
   ]

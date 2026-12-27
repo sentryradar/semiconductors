@@ -287,6 +287,46 @@
       "published_date": "2026-11-04",
       "source_url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNQ3pGdGZwT3U0Z2JZQy15cENOSVRzWkNHRTlhSUFuT083SEhHRy1DZ09vMUNiaWh0T2JqaGptNFBOdlAwYms0TEhTSU5Za1JvMG1fZDFFREZXU05rUWhwVUdHekczcVhxckRCTjg0VVVvZjk1MjM4U0ZNSDYyUWQ0dGxHazJxTWF0RHZlNWhHb3RrbEdtVkZhbnRDdXNIcENRZHBybFdrRUNHbm5pYk9uTA?oc=5",
       "recorded_at": "2026-12-27T04:13:17.272004+00:00"
+    },
+    "TSMC-CHINA-AI-CURBS-20261119": {
+      "story_key": "TSMC-CHINA-AI-CURBS-20261119",
+      "company": "TSMC",
+      "title": "TSMC, 미 신규 규정으로 제조 허점 차단되자 대중 AI 칩 제한 강화",
+      "published_date": "2026-11-19",
+      "source_url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNc1pDUGRULVJNeGdkT21ERVNzMEl6RHJKTEtLRWFFQjFpYjdxWU5NMmM3Zl8zUzlHQUd3UzJlNE1UV2tlZnZFTEZrNnRKSWU1Y1lkSU1ISmF6U1JGNWNEeUJETVpHNDI5QTEwMWJTTmRraUgyaDR2RUJ1UlRadVJZMW9MUTZCeXdpZHRZRWl1X1VIZ0xBbllSWEUxMGxmdmllVFgxbmxuTmljOFFBTUkyUGR2NDRfTmM0Rm5xcXFxaHk?oc=5",
+      "recorded_at": "2026-12-27T05:29:47.093786+00:00"
+    },
+    "SMIC-RECORD-REVENUE-AI-BOOST-20261112": {
+      "story_key": "SMIC-RECORD-REVENUE-AI-BOOST-20261112",
+      "company": "SMIC",
+      "title": "중국 SMIC, AI 수요 확대에 힘입어 순이익 2배 증가 및 사상 최대 매출 기록",
+      "published_date": "2026-11-12",
+      "source_url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQZ1UwVEFUV2t6MDF4SEl1NERkQ0pJN0NEVFh3N0Z4aXhYWFExdjI2d3lDMlV2VkZialMwc1NIRWRzeUo2T0ZIV293M1A2emFuNkphM05zdzZzN1cteklNQkEzZGRVaDdsdmt4SWhSSzZoQ1dheHpvQk5zWDNRekYxVWVWWlpiR3hSdnRmN0YzM0xLSnBGWlZzZnlNdFRUaWIwNkdwTnJtZ1BfbW1QMDdRQldMbjJhOE5YZ0E?oc=5",
+      "recorded_at": "2026-12-27T05:29:47.093786+00:00"
+    },
+    "AMAT-Q-REV-FORECAST-20261112": {
+      "story_key": "AMAT-Q-REV-FORECAST-20261112",
+      "company": "Applied Materials",
+      "title": "Applied Materials, AI 칩 수요 호조에 힘입어 분기 매출 전망치 상회 예상",
+      "published_date": "2026-11-12",
+      "source_url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNeVJYSC1hal9odmptblkwc25YV0pZQXBaaTd0SGFyMW5tT1ZtNzZaTlN0OGFnY2I0dnI3ZmZRaXpwUThvZW5kay1tMElieklOVVZLTDFBTmtQbkpiSWpUZzlLNnZPRmlJSkxoWVZhZGlveTdzNjVsN0ZtZUVMMnk2REQtYmRHRzQwMDhNMVBYQXVQbjBpcHNNYnFWWldTbUItYV9pT1hMYkwwZi1jS0pvZXp4eHJhbHE4OEp6RW13?oc=5",
+      "recorded_at": "2026-12-27T05:29:47.093786+00:00"
+    },
+    "AMD-SAMSUNG-TEST-INFRA-20261111": {
+      "story_key": "AMD-SAMSUNG-TEST-INFRA-20261111",
+      "company": "AMD",
+      "title": "AMD, 삼성전자와 차세대 반도체 테스트 인프라 협력 추진",
+      "published_date": "2026-11-11",
+      "source_url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE51NU1SY0VwWllacUVabl9NdHh0UHo5dE03WlZSQmxtQWFJQ21fUE9jMTFDTkFxQmI3TkN3SlVkd195N2daN09LQktrLUQxUQ?oc=5",
+      "recorded_at": "2026-12-27T05:29:47.093786+00:00"
+    },
+    "CXMT-6G-DRAM-PROTOTYPE-20261101": {
+      "story_key": "CXMT-6G-DRAM-PROTOTYPE-20261101",
+      "company": "CXMT",
+      "title": "CXMT, 4F² 공정 기반 6세대 D램 시제품 검증 완료",
+      "published_date": "2026-11-01",
+      "source_url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1YOE92MzItYVRlLU1YQ2t2d0dLTElJa0NuWEhYb3liVXl1OWRpNHlRNkFMS2tnOXVpbEtvbnkwX0RNOXE3VUJ4c2JjZDNwT19MSzNBX1U5UDdjMWfSAWBBVV95cUxQWURWUURSaUdfZ29GT3pHSjRkNDcxNmNWOVJFSy1lSVN1U0FGeFBqdUk0bjlKYzlQbEhvcnVybU1mY1VSQmgyYS1lYzgyT0luVFhxS1BGeEtBZDhyS0ZEZ0w?oc=5",
+      "recorded_at": "2026-12-27T05:29:47.093786+00:00"
     }
   },
   "seen_urls": {
@@ -1199,6 +1239,17 @@
     "https://news.google.com/rss/articles/CBMixAFBVV95cUxQRUY0VkRHZEFvcVJCNDNOeGNKR2Vac1JxZExKVmFaZjVaWnp4bUxjbENtR0NlN2RUNEFOV2hUUjBqTnliSVpRejVGZTdwQUdqU0sxZFlGdXZJZ1YxNjFKSDlhMkVsZGJhajFZT3FtZ2VkNm1CMXk1MDU3U0lXbUc4MzhfN0FFTXRUdzNHNnZ6UlJ5WEFtVnI5ZDZUVVJVM1BRcFdsZ0puR0xkaUFPQ0hZMG4wTHhMQ3Bia3hybWFrb2t5WnJp?oc=5": "2026-12-27T04:13:17.272004+00:00",
     "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1MNk5PUUlEOVhCRmVZYUtwLTloV3ltLWx0S3RTU1lEYnNMRGJkTEFzU0VaN1hQU3gtTkc1MEJEcFJqb1ByamVQRDAyc0VHWVAwTTdOU19B?oc=5": "2026-12-27T04:13:17.272004+00:00",
     "https://news.google.com/rss/articles/CBMiTkFVX3lxTE0yelpJeVc5U2hQdHZ2ZERocDZpUENlM3NtcDJCWjFlX0t2Xy0xUVJsYWdQSWV6OFJ3MDdjOVBrb05jNlhqeWt6dEpkZlNNQQ?oc=5": "2026-12-27T05:08:00.034104+00:00",
-    "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5kd1M1eXBBTXVEYmtxWU1FbUROM20tRjVyajBkUWZsTDR2aUxIOEdpMVhnd2l3VFFjeElJWTZkUVVrekNCV29Qekc0MjhsUQ?oc=5": "2026-12-27T05:08:00.034104+00:00"
+    "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5kd1M1eXBBTXVEYmtxWU1FbUROM20tRjVyajBkUWZsTDR2aUxIOEdpMVhnd2l3VFFjeElJWTZkUVVrekNCV29Qekc0MjhsUQ?oc=5": "2026-12-27T05:08:00.034104+00:00",
+    "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNc1pDUGRULVJNeGdkT21ERVNzMEl6RHJKTEtLRWFFQjFpYjdxWU5NMmM3Zl8zUzlHQUd3UzJlNE1UV2tlZnZFTEZrNnRKSWU1Y1lkSU1ISmF6U1JGNWNEeUJETVpHNDI5QTEwMWJTTmRraUgyaDR2RUJ1UlRadVJZMW9MUTZCeXdpZHRZRWl1X1VIZ0xBbllSWEUxMGxmdmllVFgxbmxuTmljOFFBTUkyUGR2NDRfTmM0Rm5xcXFxaHk?oc=5": "2026-12-27T05:29:47.093786+00:00",
+    "https://news.google.com/rss/articles/CBMiugFBVV95cUxQZ1UwVEFUV2t6MDF4SEl1NERkQ0pJN0NEVFh3N0Z4aXhYWFExdjI2d3lDMlV2VkZialMwc1NIRWRzeUo2T0ZIV293M1A2emFuNkphM05zdzZzN1cteklNQkEzZGRVaDdsdmt4SWhSSzZoQ1dheHpvQk5zWDNRekYxVWVWWlpiR3hSdnRmN0YzM0xLSnBGWlZzZnlNdFRUaWIwNkdwTnJtZ1BfbW1QMDdRQldMbjJhOE5YZ0E?oc=5": "2026-12-27T05:29:47.093786+00:00",
+    "https://news.google.com/rss/articles/CBMivgFBVV95cUxNeVJYSC1hal9odmptblkwc25YV0pZQXBaaTd0SGFyMW5tT1ZtNzZaTlN0OGFnY2I0dnI3ZmZRaXpwUThvZW5kay1tMElieklOVVZLTDFBTmtQbkpiSWpUZzlLNnZPRmlJSkxoWVZhZGlveTdzNjVsN0ZtZUVMMnk2REQtYmRHRzQwMDhNMVBYQXVQbjBpcHNNYnFWWldTbUItYV9pT1hMYkwwZi1jS0pvZXp4eHJhbHE4OEp6RW13?oc=5": "2026-12-27T05:29:47.093786+00:00",
+    "https://news.google.com/rss/articles/CBMiTkFVX3lxTE51NU1SY0VwWllacUVabl9NdHh0UHo5dE03WlZSQmxtQWFJQ21fUE9jMTFDTkFxQmI3TkN3SlVkd195N2daN09LQktrLUQxUQ?oc=5": "2026-12-27T05:29:47.093786+00:00",
+    "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1YOE92MzItYVRlLU1YQ2t2d0dLTElJa0NuWEhYb3liVXl1OWRpNHlRNkFMS2tnOXVpbEtvbnkwX0RNOXE3VUJ4c2JjZDNwT19MSzNBX1U5UDdjMWfSAWBBVV95cUxQWURWUURSaUdfZ29GT3pHSjRkNDcxNmNWOVJFSy1lSVN1U0FGeFBqdUk0bjlKYzlQbEhvcnVybU1mY1VSQmgyYS1lYzgyT0luVFhxS1BGeEtBZDhyS0ZEZ0w?oc=5": "2026-12-27T05:29:47.093786+00:00",
+    "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1mak1RUW9QS2pkNzJ0RUVyZFc5VzFlYzZDcWR4M1d0NHJjc2o0aS1oXzU0cWVjSEt2SXlMQUQzMnBqMHg0TEI3NnlIejRGS0NLU1BiY1lxaHE3d2xUanRBSQ?oc=5": "2026-12-27T05:29:47.093786+00:00",
+    "https://news.google.com/rss/articles/CBMirgJBVV95cUxNSnBJMnEtekQ4Q0M3YzhBYUI5Mk5rTzlydVBDeG9HX2JQYWUxYWpmOXBsX2R5OWVZYlM4bmJwUmg1RDRkX25zUWQyRVp1eHFKZEFoRER4SzBHajRyUDQyNGxuY1Zad3BoUWNNcnpRSTdHS3hIREwxRWpEbnpzcG56eDB6S2JnYWxTbThEd2VqSE1ZeTlHV284SGdYcU9zeTNiSmNQeUxGcFgzWlVOMTlsOUItclN6NDRlWjZsY1FrbEhERkZtNjZ6ME1BVnJtcXUyRmpnTzRfY1Qyb2hkUGVNVTdLNjZBeW43Uk5INjVYTFlUemtQSTY3bkg5V1FWOHFla21UVW5iMVlJNWtoZVhockFfTDdLMFBEY3NIWFhsSW5iZWRzY18yZE1zZzIxdw?oc=5": "2026-12-27T05:29:47.093786+00:00",
+    "https://news.google.com/rss/articles/CBMiTkFVX3lxTE12dGhnZ3RNdW53R3pGNXdWUUdiRmlPLV9vMVNNQXVBNGlKNkozUWZVWFRtaVBBb25LcTQwTUhadjZfYWgwSjd0VEFIMkZldw?oc=5": "2026-12-27T05:29:47.093786+00:00",
+    "https://news.google.com/rss/articles/CBMiTkFVX3lxTE40R05wQ3Z2Ql9ZWmhJVW5MRmM0RjBsdlN1M0wwMGFYNnBjQ3Z0WkpNbjVNZzdEbzlKcHZJaDE0Q1ZaMWtpMk1namxYeUc5QQ?oc=5": "2026-12-27T05:29:47.093786+00:00",
+    "https://news.google.com/rss/articles/CBMitgJBVV95cUxNc1dxRnlHVHFNazlLanlnRTYxcExQc1VBWXMxSEY0ZzBoY2MyWjJKZzEzbVdzVlBaRE9FU1JISjh1VnUtUU81SzUxMTBEaDllbExjRlAtd2VIQ0Z3bFdsUWdnTC1leUxpbHdqc2k1ZmYtbmlpbXBVQUpFc2dJQnZJZGRIVEdvTjA3UkVPVTQzdEVWdmF5bnpjM3hYU1V1cGRmbUI2dFE0R0ZodEVWb1NleWJlRDdOQXRBc2I2QUJiTzN0ZXZSTmxibHhNTHc0eGlRSTlmc0dkOVJiNmxZbENVNW53UkVvc2RoU2lQSHZ6RFNXSWZFU3dpOGZndEM4LW1faUVYcGxFYlE3ZG5CTmhNc09XNHZzdXNfemQwZWV0R2RqdXdkUHJHQmI1c3JzdmlVbjZnc0N3?oc=5": "2026-12-27T05:29:47.093786+00:00",
+    "https://news.google.com/rss/articles/CBMiTkFVX3lxTFB2V3R2YVg2VjFTbTJTWTExS2hzejRlclpiRW9pUFozX0tabTU4UlBBOGRIbHpnWXhVaVpyZ0RfclBDZVVsMG5LOFlhUkx2Zw?oc=5": "2026-12-27T05:29:47.093786+00:00"
   }
 }
