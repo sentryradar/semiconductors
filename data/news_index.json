@@ -1,6 +1,34 @@
 {
   "items": [
     {
+      "id": "20261227-SAMSUNG-SKHYNIX-HBM4E-COMPETITION",
+      "title": "내년 HBM 시장 내 NVIDIA 비중 과반 하회 전망 및 7세대 경쟁 본격화",
+      "original_title": "",
+      "date": "2026-12-27",
+      "company": "삼성전자",
+      "source_type": "뉴스",
+      "topic": "메모리",
+      "summary": "연합뉴스 보도에 따르면 내년 고대역폭메모리(HBM) 시장에서 NVIDIA의 수요 비중이 과반을 밑돌 것으로 전망되었습니다. 이에 따라 삼성전자와 SK하이닉스 간의 7세대 HBM 경쟁이 본격화될 것으로 전해졌습니다. 다만 구체적인 기업별 점유율 전망치나 7세대 제품의 세부 양산 일정 및 공급 조건 등은 제공된 요약 정보에 포함되지 않았습니다.",
+      "takeaway": "NVIDIA 외 다른 AI 칩 고객사들의 HBM 수요 확대 가능성과 함께, 삼성전자·SK하이닉스의 7세대 HBM 기술 및 공급망 경쟁이 심화될 것으로 예상됩니다.",
+      "source_name": "연합뉴스",
+      "source_url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9pU1NJTEhwUkZMdHA5c0ZqTFJ6bWU4R0hrMXQ0UWFZMy1PUENrUzBGV2pfcTlQeGhETDI4MVg0VmxLQ0VuNml4UHVXVEZ1VHZONzJ6NDhsQjA5OUHSAWBBVV95cUxOcWxGNHd0dWZpVDViSWFpMFJvbThGd1hJbVUtdm9MUy1DblQ2UTlIMzdSYmNjbFZHTDIzYlNmNF83bC1TY2dMeWNJVE1IeGlmU2hRN2pHQkpiY2FpYkdDM2c?oc=5",
+      "is_followup": false
+    },
+    {
+      "id": "20261227-SKHYNIX-HBM4E-8HI-MASS-PRODUCTION",
+      "title": "SK하이닉스, 업계 최초 HBM4E 8단 조기 양산 돌입",
+      "original_title": "",
+      "date": "2026-12-26",
+      "company": "SK하이닉스",
+      "source_type": "뉴스",
+      "topic": "메모리",
+      "summary": "전자신문 보도에 따르면 SK하이닉스가 업계 최초로 7세대 고대역폭메모리인 'HBM4E' 8단 제품의 조기 양산에 돌입했습니다. 이번 양산은 차세대 AI 가속기용 메모리 시장에서 선제적인 공급망을 확보하기 위한 행보로 파악됩니다. 다만 보도 제목 외에 구체적인 양산 물량, 수율, 고객사 공급 일정 및 세부 사양은 제공된 기사 정보에서 확인되지 않았습니다.",
+      "takeaway": "HBM4E 8단 조기 양산 소식은 SK하이닉스의 차세대 HBM 세대 전환 속도와 시장 선점 전략을 보여주는 지표로, 향후 실제 수율과 고객사 탑재 검증이 관건입니다.",
+      "source_name": "전자신문",
+      "source_url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBNU0xQV2MySVlNaHZMQ1VndWV5QS1MVmNnUTl5Y01JS2lmUGc0aVdtcDlVZmxtcEZCdE9Za1RQMXFlQ0pDaFhFam8tUjlKUQ?oc=5",
+      "is_followup": false
+    },
+    {
       "id": "20261224-SKHYNIX-AI-INVESTMENT",
       "title": "SK하이닉스, AI 및 반도체 분야에 100억 달러 투자 계획 발표",
       "original_title": "SK Hynix says it will invest $10 billion in AI, semiconductors",
