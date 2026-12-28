@@ -1,6 +1,20 @@
 {
   "items": [
     {
+      "id": "NVIDIA-SINGAPORE-MEGASPEED-EXPORT-20261228",
+      "title": "싱가포르, NVIDIA 칩 무단 전송 혐의로 메가스피드 기소",
+      "original_title": "Singapore charges Megaspeed over Nvidia chip transfers",
+      "date": "2026-12-28",
+      "company": "NVIDIA",
+      "source_type": "뉴스",
+      "topic": "수출 규제",
+      "summary": "싱가포르 정부가 NVIDIA의 AI 가속기를 무단으로 전송한 혐의로 현지 기업 메가스피드(Megaspeed)를 기소했습니다. 해당 사건은 미국 정부의 반도체 수출 통제 지침을 우회하여 칩을 공급하려는 시도와 관련이 있는 것으로 알려졌습니다. 현재 싱가포르 당국은 관련 거래 내역과 유통 경로를 정밀 조사하고 있습니다. 이번 조치는 글로벌 공급망 내의 수출 규제 준수 감시가 더욱 강화되는 추세임을 시사합니다.",
+      "takeaway": "미국 수출 규제의 우회 경로로 지목된 싱가포르 내 유통망에 대한 법적 제재가 본격화되었습니다.",
+      "source_name": "Financial Times",
+      "source_url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQRDQwRWx1YjQyNjA0MmN4Y2JBbmtiWl9aam9PZzlCOUg1Rjc1NzNpS3M0U1VYTEVWV2s4cDdjUXRHclUtOG96N1NGVjAwNFJTRmcwYkVXNmREb0t2Y1A2cFF5SFB4eHI1d0VDa2hxR3Q0RFFLdERNNUJVVzN1WVVmWXVQcHc?oc=5",
+      "is_followup": false
+    },
+    {
       "id": "20261227-SAMSUNG-SKHYNIX-HBM4E-COMPETITION",
       "title": "내년 HBM 시장 내 NVIDIA 비중 과반 하회 전망 및 7세대 경쟁 본격화",
       "original_title": "",
