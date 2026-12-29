@@ -1,6 +1,20 @@
 {
   "items": [
     {
+      "id": "TSMC-1Q27-ADVANCED-NODE-PRICE-HIKE-20261229",
+      "title": "TSMC, 2027년 1분기 선단 공정 가격 5~10% 인상 검토 보도",
+      "original_title": "[News] TSMC Reportedly Eyes 5–10% Advanced-Node Price Hikes in 1Q27; What to Watch at January Earnings Call",
+      "date": "2026-12-29",
+      "company": "TSMC",
+      "source_type": "뉴스",
+      "topic": "파운드리",
+      "summary": "TSMC가 2027년 1분기 선단 공정 파운드리 가격을 5~10% 인상하는 방안을 검토하고 있다고 TrendForce가 보도되었습니다. 이번 가격 인상 검토는 공식 발표가 아닌 보도 단계이며, 구체적인 적용 공정과 고객사별 협상 조건은 아직 확인되지 않았습니다. 시장은 오는 1월 열릴 예정인 TSMC 실적 발표(어닝콜)에서 선단 공정 가격 정책과 관련한 공식 언급이 나올지 주목하고 있습니다.",
+      "takeaway": "선단 공정 파운드리 단가가 실제로 인상될 경우 AI 칩 및 첨단 SoC 고객사의 제조 원가와 공급망 수익성에 영향을 미칠 가능성이 있습니다.",
+      "source_name": "TrendForce",
+      "source_url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxOTUp4SUltOGI2NmpJOWpXRmVfZS1TU2tHUEtKM0JYcE9Sc0d5QlNUTDVzWDFKdC1hWHJjckpqeTFTRDNXNGp6MVdCa1VQcmFybUpDNkFwVUJOOWpUcmZ5enMzcXJKYjE0UkIyR0gzcjVJTFBnYkNHNE9HamhCRzRKblBNeElvdl9vQS1RVmIyTmhxTTJoTFRnNHN6bE5IbF9FR2phXzJWOVV2R1FTS0YxNzAwV0tENENNS1dNSWhmME9SMjNwdEt6UEc3NjBBaVA4Zk45S0V2SnMwUVk0ZVJlQQ?oc=5",
+      "is_followup": false
+    },
+    {
       "id": "SKHYNIX-HBM4E-MASS-PRODUCTION-20261228",
       "title": "SK하이닉스, 차세대 메모리 'HBM4E' 개발 완료 및 양산 개시",
       "original_title": "",
