@@ -1144,7 +1144,9 @@ def build_triage_prompt(
         "- 주제: AI 가속기·GPU·CPU·ASIC·SoC·아날로그 칩 발표, 선단 파운드리 공정(2nm·3nm·GAA 등)·수율·첨단 패키징(CoWoS 등), "
         "HBM·DRAM·NAND 메모리 양산 및 공급 계약, 반도체 장비(EUV·식각·증착·도포현상), 신규 팹(Fab)·설비투자(CapEx)·보조금(CHIPS Act 등), "
         "반도체 수출 통제·관세·제재, 공급망·수요 지표가 포함된 실적 발표 및 대규모 수주·M&A\n"
-        "- 단독 공식 발표나 단일 매체 기사라도 위 기준에 부합하는 실질적 뉴스라면 반드시 선택하십시오. 화제성(중복 보도 수)은 선택 기준이 아닙니다.\n\n"
+        "- 단독 공식 발표나 단일 매체 기사라도 위 기준에 부합하는 실질적 뉴스라면 반드시 선택하십시오. 화제성(중복 보도 수)은 선택 기준이 아닙니다.\n"
+        "- [공식 출시 및 중대 사고 보호] source_tier가 'tier1_official'인 공식 발표(신규 칩·공정·장비·수주·투자)는 기존 유사 기사와 대상 제품·고객사가 다르면 별도 신규 사건으로 반드시 선택하십시오. "
+        "또한 주요 팹 사고(화재·지진·가동 중단), 보안 침해·기술 유출, 수출통제·제재 위반 및 기소·조치 기사도 반드시 포함하십시오.\n\n"
         "[2. 제외 기준 (Exclude)]\n"
         "- NVIDIA의 순수 AI 파운데이션 모델·에이전트 SW·LLM 벤치마크 등 소프트웨어 전용 기사 (프론티어 AI 섹터 관할)\n"
         "- 삼성전자의 스마트폰(갤럭시)·가전(TV·냉장고 등)·디스플레이 완제품 기사 (반도체 DS부문만 포함)\n"
@@ -1740,6 +1742,11 @@ def main(argv: list[str] | None = None) -> int:
         end_date=end_date,
         ignore_seen_cache=bool(args.ignore_seen_cache),
     )
+    candidate_source_by_url = {
+        str(cand.get("url", "")).strip(): str(cand.get("source_name", "")).strip()
+        for cand in rss_candidates
+        if cand.get("url") and cand.get("source_name")
+    }
     if not rss_candidates:
         print("No new semiconductor news candidates detected; skipping Gemini API call.")
         print(
@@ -1850,7 +1857,10 @@ def main(argv: list[str] | None = None) -> int:
                 "topic": clean_topic,
                 "summary": item.summary,
                 "takeaway": item.takeaway,
-                "source_name": normalize_publisher_name(item.source_name, item.source_url),
+                "source_name": normalize_publisher_name(
+                    candidate_source_by_url.get(item.source_url, item.source_name),
+                    item.source_url,
+                ),
                 "source_url": item.source_url,
                 "is_followup": is_followup,
             },
