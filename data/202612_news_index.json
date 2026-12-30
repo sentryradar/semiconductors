@@ -1,6 +1,20 @@
 {
   "items": [
     {
+      "id": "SKHYNIX-ASML-7B-GEAR-20261230",
+      "title": "SK하이닉스, ASML 반도체 장비에 70억 달러 투자 계획",
+      "original_title": "SK Hynix Plans to Spend $7 Billion on ASML Chipmaking Gear",
+      "date": "2026-12-30",
+      "company": "SK하이닉스",
+      "source_type": "뉴스",
+      "topic": "설비투자",
+      "summary": "블룸버그 보도에 따르면 SK하이닉스가 네덜란드 반도체 장비 기업 ASML의 제조 장비 도입을 위해 70억 달러를 지출할 계획인 것으로 전해졌습니다. 이번 투자 계획은 첨단 메모리 반도체 생산 역량 확충 및 공정 미세화 대응을 위한 핵심 전공정 장비 확보 행보로 해석됩니다. 구체적인 장비 기종과 도입 일정, 배치 팹 위치 등에 대한 세부 내역은 해당 보도 요약에서 확인되지 않았으며 양사의 공식 확인 여부도 추가로 지켜볼 필요가 있습니다.",
+      "takeaway": "선단 메모리 공급망 내에서 ASML 장비 확보를 둘러싼 대규모 설비투자 기조가 이어지고 있음을 시사합니다.",
+      "source_name": "Bloomberg",
+      "source_url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNMEhuTVR2S0pHVjZqdF9TeWw2RGhNQzl1TmItZFhvRHpLeXR4QUYyRGFrRDdsUWJjSlZQdVFOVTdtZW8tYTVnVGhpTHlUdGJiNUZ5ZVNPWVRNNzlYYnVvUW92QThaYW9vRXdWZmJqOXZJcXNtel9HeE9XUXdsR0tSQUNabmxvS2RKQXNrb2xoT2VUYTFhcnlHamEtX1ZWWFdRdWRSXzJtQURfNmtq?oc=5",
+      "is_followup": false
+    },
+    {
       "id": "TSMC-1Q27-ADVANCED-NODE-PRICE-HIKE-20261229",
       "title": "TSMC, 2027년 1분기 선단 공정 가격 5~10% 인상 검토 보도",
       "original_title": "[News] TSMC Reportedly Eyes 5–10% Advanced-Node Price Hikes in 1Q27; What to Watch at January Earnings Call",
