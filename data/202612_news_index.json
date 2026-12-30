@@ -1,6 +1,20 @@
 {
   "items": [
     {
+      "id": "SKHYNIX-ASML-DUV-INVESTMENT-20261230",
+      "title": "[후속] SK하이닉스, ASML로부터 약 70억 달러 규모의 DUV 노광 장비 도입",
+      "original_title": "SK Hynix to buy $6.9 billion worth of DUV chipmaking tools from ASML",
+      "date": "2026-12-30",
+      "company": "SK하이닉스",
+      "source_type": "뉴스",
+      "topic": "설비투자",
+      "summary": "SK하이닉스가 ASML로부터 약 69억 달러에서 70억 달러 규모의 DUV(심자외선) 노광 장비를 구매하기로 결정했습니다. 이번 장비 도입은 차세대 메모리 반도체 생산 능력을 확대하고 공정 미세화를 가속화하기 위한 전략적 투자입니다. 대규모 장비 발주를 통해 고대역폭 메모리(HBM)를 포함한 최신 DRAM 공정의 수율 개선과 생산량 증대에 집중할 계획입니다.",
+      "takeaway": "공격적인 설비 투자를 통해 HBM 및 선단 DRAM 시장에서의 지배력을 공고히 하려는 전략으로 분석됩니다.",
+      "source_name": "Reuters",
+      "source_url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNQUprS1UxWGJiZFhDWXo5LU5DLVJYbGdzNnVkR2M0Q214a1lkZzA2bFVWTmczNExDZDV5cmdTcDJDdXExZVhqWmtncGtHa0p4TGZYbTVaM0U5eFdqRlNlMEVXZEJJZXJjSnptZ1F1ZFRzYW9KSk9ZMlJkeldkRDNpT2dxSlFOMVBRdmpwSzhxZWtSYXdOaVB3LTRzejhyY1dHMUdUeTF6WVlHMzBYMWdCVWJvNA?oc=5",
+      "is_followup": true
+    },
+    {
       "id": "SKHYNIX-ASML-7B-GEAR-20261230",
       "title": "SK하이닉스, ASML 반도체 장비에 70억 달러 투자 계획",
       "original_title": "SK Hynix Plans to Spend $7 Billion on ASML Chipmaking Gear",
@@ -267,6 +281,34 @@
       "is_followup": false
     },
     {
+      "id": "SKHYNIX-IEDM2026-HBM-STCO-20261217",
+      "title": "SK하이닉스, IEDM 2026에서 차세대 HBM STCO 플랫폼 공개",
+      "original_title": "",
+      "date": "2026-12-17",
+      "company": "SK하이닉스",
+      "source_type": "공식",
+      "topic": "패키징",
+      "summary": "SK하이닉스는 국제전자소자학회(IEDM 2026)에서 소자와 AI 시스템을 연계하는 차세대 HBM STCO(System Technology Co-Optimization) 플랫폼을 공개했습니다. 회사는 AI 서비스 유형에 따라 요구되는 최적 메모리 설루션이 다르다는 점에 착안하여 해당 플랫폼을 제시했습니다. 이번 발표는 메모리 소자 단위의 설계를 넘어 전체 AI 시스템 아키텍처와의 통합 최적화를 강화하려는 기술 방향성을 보여줍니다.",
+      "takeaway": "AI 가속기 환경에서 메모리와 시스템 간 공동 최적화가 차세대 HBM 경쟁력의 핵심 변수로 부상하고 있습니다.",
+      "source_name": "SK hynix",
+      "source_url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5vRmg2WUdBV3ZscmJubFZKbnFCdDZ6NTIyR3NnLWYyQjZNT2pMclVUQWVTMVlSM2lVZTQzWFl2TEszX3lhdjFiLWE1Y1VRVHlDaEtveEc3QzBaaGZnV1E0?oc=5",
+      "is_followup": false
+    },
+    {
+      "id": "SAMSUNG-TEXAS-INVESTMENT-181T-20261217",
+      "title": "삼성전자, 텍사스 반도체 투자 181조원으로 확대 및 공장 3곳 추가 건설",
+      "original_title": "",
+      "date": "2026-12-17",
+      "company": "삼성전자",
+      "source_type": "뉴스",
+      "topic": "설비투자",
+      "summary": "삼성전자가 미국 텍사스주 반도체 투자 규모를 181조원으로 확대하고 공장 3곳을 추가로 건설한다는 소식이 연합뉴스를 통해 보도되었습니다. 이는 기존 텍사스 파운드리 거점을 중심으로 북미 생산 인프라를 대폭 확충하는 움직임입니다. 글로벌 AI 및 선단 공정 수요에 대응하기 위한 중장기 설비투자 전략의 일환으로 풀이됩니다.",
+      "takeaway": "북미 내 대규모 파운드리 생산 거점 확대로 글로벌 선단 공정 공급망 재편과 현지화 속도가 빨라질 전망입니다.",
+      "source_name": "연합뉴스",
+      "source_url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5JQTdmUGg1S1dwVVBxZjE0cHhoQ3dhWm8zQnNsekU2TjZtZHpONDRJVHlPUmFvZmpWTXlaY2pTdlZaeFBsbWtlRFFiRnZKTnFST1NmV3gyTkNqQm_SAWBBVV95cUxPQ0xtTlJ1SWlQcGhIUldLUGdwcF9wQUlLZzBXVllQN29kVTRvNFR3VEw5VDhaRmxka3hTMUJpYldsVzFFaVY3M28yVU05M2RFOXlibGREamtkWi11b0Vld0Q?oc=5",
+      "is_followup": false
+    },
+    {
       "id": "MICRON-NY-ADV-PACKAGING-INVESTMENT-20261217",
       "title": "마이크론, 뉴욕주 첨단 패키징 시설로 250억 달러 투자",
       "original_title": "Micron to Invest $25 Billion in Advanced Packing Site in New York",
@@ -309,6 +351,20 @@
       "is_followup": false
     },
     {
+      "id": "HBM-HYBRID-BONDING-KR-US-20261216",
+      "title": "한·미, 차세대 HBM 하이브리드 본딩 전략 엇갈려",
+      "original_title": "",
+      "date": "2026-12-16",
+      "company": "SK하이닉스",
+      "source_type": "뉴스",
+      "topic": "패키징",
+      "summary": "지디넷코리아 보도에 따르면 한국과 미국 반도체 업계가 차세대 HBM 패키징의 핵심 공정인 하이브리드 본딩을 두고 서로 다른 도입 전략을 검토하고 있는 것으로 전해졌습니다. 하이브리드 본딩은 칩과 칩을 범프 없이 직접 접합해 전력 효율과 발열 특성을 개선하는 첨단 패키징 기술입니다. 메모리 적층 단수가 높아질수록 해당 공정의 중요성이 커지고 있으나, 초기 투자 비용과 수율 확보 등 양산 검증 과제가 남아 있는 상황입니다. 양국 주요 기업들의 공정 채택 시점과 방식에 따라 향후 HBM 공급망과 패키징 장비 수요의 방향이 달라질 수 있다는 분석이 제기됩니다.",
+      "takeaway": "차세대 HBM의 하이브리드 본딩 도입 전략 차이는 향후 패키징 장비 수주와 메모리 제조사별 공정 경쟁력에 직접적인 영향을 미칠 전망입니다.",
+      "source_name": "ZDNet Korea",
+      "source_url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1TQm1rMlltdE5IeHhDWVpub2prYkF2RFZhbXZPN05ZVEhEQVUwX1lUUzZaN0EzUWVhNEp3UG1Gb09GaU5kNVo0WW1PU1NZV3ZZNlNtZmJR?oc=5",
+      "is_followup": false
+    },
+    {
       "id": "BROADCOM-SPACEX-AI-CHIP-DEV-20261216",
       "title": "Broadcom, SpaceX와 협력하여 자체 AI 칩 개발 추진",
       "original_title": "EXCLUSIVE: SpaceX developing in-house AI chip with Broadcom, sources say",
@@ -323,6 +379,20 @@
       "is_followup": false
     },
     {
+      "id": "NVIDIA-CHINA-SHIPMENT-HALT-20261215",
+      "title": "NVIDIA, 미국 수출 규정 충족 AI 칩 일부의 중국 출하 중단 보도",
+      "original_title": "EXCLUSIVE: Nvidia halts China shipments of several AI chips that meet US export rules, sources say",
+      "date": "2026-12-15",
+      "company": "NVIDIA",
+      "source_type": "뉴스",
+      "topic": "수출 규제",
+      "summary": "NVIDIA가 미국 수출 규정을 충족하는 일부 AI 칩의 중국향 출하를 중단했다고 로이터통신이 소식통을 인용해 보도했습니다. 이번 조치는 기존 대미 수출 규제 기준을 통과한 제품군까지 출하 중단 대상에 포함되었다는 점에서 공급망의 불확실성을 보여줍니다. 구체적인 중단 대상 칩셋명과 시행 기간, 기업 공식 입장 등은 추가 확인이 필요한 상태입니다.",
+      "takeaway": "규정 충족 제품의 출하까지 위축될 경우 중국향 AI 가속기 공급망과 관련 고객사의 조달 계획에 변수가 생길 수 있습니다.",
+      "source_name": "Reuters",
+      "source_url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNNmRoMWVWS1JkVGpidHRvV2FVclBnbktER1FTdUJkMXZGNlI0bDdFWExqRkZoSmUxR3RkNEJwaTEzUkNKenZzbEk4eTA1LTNFbUZSYTlLcHZkS2ZoLWhDbG1WSzE2QnVEeXNTb1ltXzdhOEZxRUNJRENkMTZnbGJiZ01icjZlR0dDdmhXeTgwRDUzWmwxc1I0ZjJsTmtZMVhHTm1WWDEzUkRSaTUwcThrME5aSEh1MVFfQlhwVTF0dmNPb3lr?oc=5",
+      "is_followup": false
+    },
+    {
       "id": "BROADCOM-AI-REVENUE-FORECAST-20261214",
       "title": "Broadcom, AI 칩 수요 강세로 2027 회계연도 AI 매출 전망치 상향",
       "original_title": "Broadcom raises fiscal 2027 AI revenue forecast on strong chip demand",
@@ -334,6 +404,34 @@
       "takeaway": "AI 맞춤형 칩 시장의 성장세가 가속화되며 Broadcom의 실적 성장이 기대됩니다.",
       "source_name": "Reuters",
       "source_url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQMW5fSF8xNjdVcFVUTUFKbEhHbUNTNnRWRXNxR3F1NTk4SllBd2Z0T05WMlhPTVMzNDhNNXBQSzVER3hNTXhQNEc3aGpNQjhIRjlwR3BvSFNpLXJ1c1JYc2ZfSGxDU2Q4VnZBUk1pcDBiRXE1c1drSEM5UFhabmRKRDB6YW9ld1VtdUd0T2RWeWxBVWZDcm16M042MGhRWWZSR1Fwc3Z1V1VxdEV5YmFzVA?oc=5",
+      "is_followup": false
+    },
+    {
+      "id": "20261214-SKHYNIX-JAPAN-FAB-01",
+      "title": "SK하이닉스, 일본 내 반도체 시설 건설 추진 보도",
+      "original_title": "SK Hynix to build semiconductor facility in Japan, Nikkei reports",
+      "date": "2026-12-14",
+      "company": "SK하이닉스",
+      "source_type": "뉴스",
+      "topic": "설비투자",
+      "summary": "로이터는 니혼게이자이신문 보도를 인용해 SK하이닉스가 일본 내에 반도체 시설을 건설할 계획이라고 전했습니다. 이번 소식은 글로벌 메모리 공급망 다변화와 해외 거점 확대 흐름 속에서 전해졌습니다. 다만 구체적인 투자 규모, 착공 일정, 생산 품목 및 팹 위치 등 세부 사항은 제공된 보도 내용에 포함되지 않아 추가적인 공식 발표 확인이 필요합니다.",
+      "takeaway": "SK하이닉스의 일본 거점 추진이 현실화될 경우 메모리 제조 및 소재·장비 공급망 협력이 한층 확대될 것으로 예상됩니다.",
+      "source_name": "Reuters",
+      "source_url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPM0JNaFdCaGxnMXRpbzBRbTd6Q1Fpc2ZXanNBNmZ2UTF0bTViYUllckRYWlpCSEZPSWx6WmxQaFRLNzE1NUpGVGwzbk55TER4dG0zdUloc2N6UzBNd2o2aG5fS2VLbVoyWFFfVURNY0NINFdKS3UyQnJPNHNlMUI3SFdzbGRvczlPWDBCZHdwRmVTQzBKTzBRS1RQdjMxeXptbUVEd1pramJKZHZ4SzFuc2tKbw?oc=5",
+      "is_followup": false
+    },
+    {
+      "id": "INTEL-PENANG-PLANT-OPENING-20261211",
+      "title": "Intel, 내년 1월 말레이시아 페낭 첨단 패키징 공장 개소 예정",
+      "original_title": "[News] Intel Sets January Opening for Penang Plant: Inside Its Global Advanced Packaging Push",
+      "date": "2026-12-11",
+      "company": "Intel",
+      "source_type": "뉴스",
+      "topic": "패키징",
+      "summary": "Intel이 글로벌 첨단 패키징 역량 확대를 추진하는 가운데 말레이시아 페낭 공장을 내년 1월에 개소할 예정이라고 TrendForce가 보도했습니다. 이번 개소는 Intel이 전 세계적으로 전개하고 있는 첨단 패키징 생산 거점 강화 전략의 일환으로 전해졌습니다. 다만 제공된 보도 내용만으로는 구체적인 설비 투자 규모나 초기 양산 일정, 적용 패키징 공정 등 세부 사항은 확인되지 않습니다.",
+      "takeaway": "Intel의 페낭 거점 개소는 글로벌 첨단 패키징 공급망 다변화 흐름 속에서 향후 후공정 생산 능력 확대로 이어질 가능성이 있습니다.",
+      "source_name": "TrendForce",
+      "source_url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPRnFsQzRwd1Bidzc5LTNvSGhuRzRNN1BhTUd1b3ZlMVIwT3FXRk8xZE42VGFTellyUEhsY3hwYjBrNGRsdnZFUWRxY1l4TTlaUzB5a0pxZThPUWhPVUpzdUJfRkc4bjhuazZiU0NUVmh6NERnczdMVTlsWGdHX3Z3Nm1tZEU5cHV5NkE5ejVvdS1pNXgtZ1Jxdmd4LWc5cFk1VnAxclNGTktvcHdqU0t3TW0xLUF1M3BLWjRyM1RQVG10YW9YMFk0Sk5QV2l5d1E?oc=5",
       "is_followup": false
     },
     {
@@ -421,6 +519,20 @@
       "is_followup": false
     },
     {
+      "id": "SAMSUNG-IMEC-ASML-18NM-20261207",
+      "title": "삼성전자, 아이멕·ASML과 차세대 노광장비 18나노 배선 검증",
+      "original_title": "",
+      "date": "2026-12-07",
+      "company": "삼성전자",
+      "source_type": "뉴스",
+      "topic": "공정 기술",
+      "summary": "삼성전자가 유럽 반도체 연구기관 아이멕(imec), 노광장비 업체 ASML과 협력해 차세대 노광장비를 활용한 18나노 배선 검증을 진행한 것으로 보도되었습니다. 이번 검증은 초미세 공정 구현에 필수적인 차세대 노광 기술과 배선 패터닝 역량을 점검하기 위한 공동 연구 차원으로 풀이됩니다. 다만 구체적인 양산 적용 시점이나 수율 데이터는 이번 보도에 포함되지 않았습니다.",
+      "takeaway": "글로벌 연구기관 및 장비사와의 공동 검증은 삼성전자의 차세대 선단 공정 경쟁력 확보와 공급망 협력 강화를 뒷받침하는 행보입니다.",
+      "source_name": "전자신문",
+      "source_url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFByVlp1VDFiQkZhWWpvMVlxUTVvTzVzbFdPdzdjclJWLUZCRkpqTFBucGpIMDd5S1JlSXVxdGN3NGRJYVItRmI0X1d6TXktdw?oc=5",
+      "is_followup": false
+    },
+    {
       "id": "SAMSUNG-FOUNDRY-HYUNDAI-2NM-20261207",
       "title": "삼성전자 파운드리, 현대차 차량용 칩 2나노 공정 도입 논의",
       "original_title": "",
@@ -463,6 +575,34 @@
       "is_followup": false
     },
     {
+      "id": "SAMSUNG-DS-LOGIC-VP-20261206",
+      "title": "삼성전자 DS부문 로직개발팀장에 박진표 부사장 선임",
+      "original_title": "",
+      "date": "2026-12-06",
+      "company": "삼성전자",
+      "source_type": "뉴스",
+      "topic": "공급망",
+      "summary": "삼성전자가 DS(디바이스솔루션)부문 로직개발팀장에 박진표 부사장을 선임한 것으로 보도되었습니다. 로직개발팀장은 삼성전자의 시스템반도체 및 파운드리 관련 로직 공정·제품 개발을 이끄는 핵심 보직입니다. 이번 인사를 통해 삼성전자 DS부문이 로직 반도체 개발 조직을 정비하고 선단 공정 대응력을 높이려는 것으로 해석됩니다.",
+      "takeaway": "핵심 개발 보직 인사는 삼성전자 DS부문의 로직 반도체 기술 개발 방향과 파운드리 경쟁력 회복 노력과 맞물려 주목됩니다.",
+      "source_name": "전자신문",
+      "source_url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBlb0tqekplRzZON2pQeDdQU2pLNi1JazAwRktRR2ZudGo5dDJySmVZU055dnh3bWR6bHIyN0g2WDhYR0xGQ1I0RUlfSFZ3Zw?oc=5",
+      "is_followup": false
+    },
+    {
+      "id": "TSMC-US-INVESTMENT-100B-20261205",
+      "title": "TSMC, 애리조나 확장 착공 맞춰 대미 투자 1,000억 달러 확대 발표",
+      "original_title": "TSMC says it will boost US investment by $100 billion as Trump breaks ground on Arizona expansion",
+      "date": "2026-12-05",
+      "company": "TSMC",
+      "source_type": "뉴스",
+      "topic": "설비투자",
+      "summary": "TSMC가 도널드 트럼프 대통령의 애리조나 공장 확장 착공식 참석에 맞춰 미국 내 투자를 1,000억 달러 확대하겠다고 밝혔습니다. 로이터 보도에 따르면 이번 발표는 기존 미국 애리조나주 반도체 생산 거점의 확장 행보와 맞물려 이뤄졌습니다. 다만 추가 투자금의 구체적인 연도별 집행 계획이나 세부 공정 노드 배정 등은 이번 요약에 명시되지 않았습니다.",
+      "takeaway": "TSMC의 대규모 대미 설비투자 확대는 북미 반도체 제조 공급망 재편과 선단 파운드리 생산 기지 다변화를 가속화할 전망입니다.",
+      "source_name": "Reuters",
+      "source_url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNYm5lTTVLMzRxbmZQQXNUSkJQZER0bkRYZktnUFhYcVA4LUpoZXZ5UG1uLUdiaWdQb1RuNTF4bXU4amt5QnBHaHNwakMtZi1xS3pjdnV5MEpZOHNjY1Ztb2lwa0g5d3dvTDI5VkNoX1pvVzN3S1RwSEJTalNaY3VCUDNTNGl3M2cyeS1nQlRwYTliaXNqM3JtcXlOX1N0aWF1blMzNnMyUHdHUDNfc3p3aFdzYUdScnpnaVBJ?oc=5",
+      "is_followup": false
+    },
+    {
       "id": "SKHYNIX-CANCEL-US-NAND-FAB-20261205",
       "title": "SK하이닉스, 미국 뉴욕주 60조 원 규모 낸드 팹 건립 계획 철회",
       "original_title": "",
@@ -491,6 +631,20 @@
       "is_followup": false
     },
     {
+      "id": "SAMSUNG-NAND-ORGANIC-SUBSTRATE-20261204",
+      "title": "삼성전자, 차세대 낸드 원가 절감 위해 오가닉 기판 패키징 도입",
+      "original_title": "",
+      "date": "2026-12-04",
+      "company": "삼성전자",
+      "source_type": "뉴스",
+      "topic": "패키징",
+      "summary": "삼성전자가 차세대 낸드플래시의 생산 원가를 낮추기 위해 실리콘 인터포저를 제외하고 오가닉 기판을 사용하는 새로운 패키징 방식을 도입합니다. 기존의 실리콘 기반 공정보다 비용 효율성이 높으며, 데이터 전송 효율을 유지하면서도 전체적인 제조 비용을 절감하는 것을 목표로 합니다. 이를 통해 고성능 낸드 솔루션의 가격 경쟁력을 확보하고 시장 점유율을 확대하려는 전략입니다.",
+      "takeaway": "실리콘 인터포저 대체 기술을 통해 낸드 메모리의 원가 경쟁력을 강화하려는 시도로 보입니다.",
+      "source_name": "전자신문",
+      "source_url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFA4cExESlZnUGdfZ09KdmZqbXRDZlRvZmgteVY2bHd0NmZPYU9DZ2hqV19FSEtoaFJWakpwcHMxMFZOQlJhaTExYlVsNFhPZw?oc=5",
+      "is_followup": false
+    },
+    {
       "id": "20261203-INTEL-ARC-PRO-B65-SUPER",
       "title": "Intel, 전문가용 및 AI 워크로드 겨냥 워크스테이션 그래픽카드 Intel Arc Pro B65 Super 출시",
       "original_title": "",
@@ -502,6 +656,20 @@
       "takeaway": "Intel이 워크스테이션용 그래픽카드 라인업을 확장하며 AI 연산 하드웨어 시장 내 제품 포트폴리오를 다변화하고 있습니다.",
       "source_name": "Intel",
       "source_url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNcldqTy1KUHFmV0pOenJKbjN4dmIybXRlV25NWjVUQ3lySlIxUDFfVm9aay1CT3ZsZ2ZQSTdhVGU1aW9OMnB4MmlMZ0VSUTdmZE42WHRuOHhzZ0xjajdpNlBjdXNWdElOTHBYZVBQUEVKUUNmaHZwUVQ2NUU1SlhvaFBKTVpYVTJNZnBNYVBXVW1iaEROVlhCMnlFWXh3aHNMNWxYTld4ZERLN0dPTWVWeXRjTUY?oc=5",
+      "is_followup": false
+    },
+    {
+      "id": "NVIDIA-VERA-RUBIN-NVL72-SPACEX-20261201",
+      "title": "NVIDIA, SpaceX와 협력해 Vera Rubin NVL72 우주 컴퓨팅 플랫폼 출시",
+      "original_title": "",
+      "date": "2026-12-01",
+      "company": "NVIDIA",
+      "source_type": "공식",
+      "topic": "AI 칩",
+      "summary": "NVIDIA가 공식 뉴스룸을 통해 SpaceX와 협력하여 'Vera Rubin NVL72' 우주 컴퓨팅 플랫폼을 출시했다고 밝혔습니다. 이번 발표는 NVIDIA의 차세대 Vera Rubin NVL72 하드웨어 아키텍처를 우주 컴퓨팅 환경으로 확장하는 공식 출시 소식입니다. 현재 공개된 공식 발표 요약본 외에 구체적인 칩셋 세부 사양이나 출하 일정, 투자 규모 등은 추가로 확인되지 않았습니다.",
+      "takeaway": "NVIDIA가 차세대 Vera Rubin NVL72 플랫폼의 적용 영역을 우주 컴퓨팅 인프라로 확대하며 하드웨어 생태계를 다각화하고 있습니다.",
+      "source_name": "NVIDIA Newsroom",
+      "source_url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNVFlnZ21WWjE5R2xDUE9HeW1lVnFGeDNhTTNsdVlSSkEtZFA4MnpqUXdCbktDZzJhSGl1OU1Ia2NLUWxTSXoxSlMzSURHZ3ZGTEhMLUdlWUFEMV8wUEV0YUxZZ1k1UVNLd2ZBaEhKSE5BcE9BdnBld29HbGpRaGdvMWRmODl2ajAxS3NXUm84SllHeXlHa2ZxazBQeEo3dXZGcUtlRW1tb2ZyRC14c1dfWFpxVHExaXRwSTc0?oc=5",
       "is_followup": false
     },
     {
