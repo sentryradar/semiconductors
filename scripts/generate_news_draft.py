@@ -1029,7 +1029,7 @@ def collect_semi_news_candidates(
                     ),
                     (
                         "Google News Texas Instruments Official/PR",
-                        '("Texas Instruments" (site:ti.com OR site:news.ti.com OR site:prnewswire.com))',
+                        '("Texas Instruments" (site:news.ti.com OR site:prnewswire.com))',
                     ),
                 ],
                 "Tokyo Electron": [
@@ -1124,7 +1124,7 @@ def collect_semi_news_candidates(
             ("Google News Memory (Hynix/Micron)", _gn_url(f"(\"SK Hynix\" OR Micron OR \"Samsung Semiconductor\" OR \"Samsung Foundry\" OR HBM OR DRAM OR NAND) when:{gn_days}d")),
             ("Google News China Semi (SMIC/CXMT)", _gn_url(f"(SMIC OR CXMT OR \"ChangXin\") when:{gn_wide_days}d")),
             ("Google News Texas Instruments", _gn_url(f"\"Texas Instruments\" when:{gn_wide_days}d")),
-            ("Google News Texas Instruments Official/PR", _gn_url(f'("Texas Instruments" (site:ti.com OR site:news.ti.com OR site:prnewswire.com)) when:{gn_wide_days}d')),
+            ("Google News Texas Instruments Official/PR", _gn_url(f'("Texas Instruments" (site:news.ti.com OR site:prnewswire.com)) when:{gn_wide_days}d')),
             ("Google News Equipment (WFE)", _gn_url(f"(ASML OR \"Applied Materials\" OR \"Lam Research\" OR \"Tokyo Electron\" OR \"TEL\") when:{gn_wide_days}d")),
             ("Google News KR Semi", _gn_url(f"(삼성전자 반도체 OR 삼성전자 파운드리 OR SK하이닉스 OR HBM OR TSMC OR ASML OR 도쿄일렉트론 OR 엔비디아) (site:www.yna.co.kr OR site:zdnet.co.kr OR site:etnews.com) when:{gn_days}d", "hl=ko&gl=KR&ceid=KR:ko")),
             ("BBC Business", "https://feeds.bbci.co.uk/news/business/rss.xml"),
