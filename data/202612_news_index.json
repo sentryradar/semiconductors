@@ -1,6 +1,20 @@
 {
   "items": [
     {
+      "id": "SAMSUNG-HIGH-NA-EUV-DRAM-20261231",
+      "title": "삼성전자, 2027년 High-NA EUV 검증 및 2028년 DRAM 양산 목표 보도",
+      "original_title": "[News] Samsung Reportedly Plans High-NA EUV Validation in 2027, Targets Industry-First DRAM Mass Production in 2028",
+      "date": "2026-12-31",
+      "company": "삼성전자",
+      "source_type": "뉴스",
+      "topic": "메모리",
+      "summary": "삼성전자가 2027년 차세대 극자외선 노광 장비인 High-NA EUV의 검증을 진행할 계획인 것으로 보도되었습니다. TrendForce 보도에 따르면 삼성전자는 2027년 검증을 거쳐 2028년 업계 최초로 DRAM 공정에 High-NA EUV를 적용해 양산하는 것을 목표로 하고 있습니다. 다만 이는 보도된 계획 단계로, 실제 양산 적용을 위한 공정 검증 과정이 남아 있습니다.",
+      "takeaway": "메모리 미세화 한계 돌파를 위한 High-NA EUV 장비의 DRAM 공정 도입 일정이 구체화되고 있습니다.",
+      "source_name": "TrendForce",
+      "source_url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxOQ0o4eTctUVpKcmJoR2Z3ZXR3bUhRV1JiTWhvVjZlY1FIMUhmTU81Y2RzZEpnSjVYUDRyMVFNM1NXZFBzbVp6aU5sZkdLa2JWNHhadHdINk5fVDdsZFNyUXlTUTg5aUFsRFdUSlpRSmNTaWM3ODlBdURTVTlwWmM2dmxBQ0VFWThpUlE1cHQyM3lQdUZGR0o2NkNseUQtaHJ0cEZaQS0zYzUzUElxeEZaQi1zTkE2ZVZFak9LRURDSXllVjBtUjVvaWhjM3h6dWJyVDZZVklWZFZ1OXA2X3FxanYzWkdpWFNIY04yMA?oc=5",
+      "is_followup": false
+    },
+    {
       "id": "TEL-WAFER-PROBER-CAPACITY-20261230",
       "title": "Tokyo Electron, AI로 인한 테스트 수요 증가로 웨이퍼 프로버 생산능력 확대",
       "original_title": "Tokyo Electron, Tokyo Seimitsu Accelerate Wafer Prober Capacity as AI Drives Testing Demand",
