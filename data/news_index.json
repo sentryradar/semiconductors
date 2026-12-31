@@ -1,6 +1,20 @@
 {
   "items": [
     {
+      "id": "TEL-WAFER-PROBER-CAPACITY-20261230",
+      "title": "Tokyo Electron, AI로 인한 테스트 수요 증가로 웨이퍼 프로버 생산능력 확대",
+      "original_title": "Tokyo Electron, Tokyo Seimitsu Accelerate Wafer Prober Capacity as AI Drives Testing Demand",
+      "date": "2026-12-30",
+      "company": "Tokyo Electron",
+      "source_type": "뉴스",
+      "topic": "장비",
+      "summary": "Tokyo Electron은 AI 반도체 수요 증가로 인해 발생하는 테스트 수요 급증에 대응하기 위해 웨이퍼 프로버(Wafer Prober) 생산능력을 확대하고 있습니다. AI 칩셋의 복잡성이 증가하면서 더 정밀한 웨이퍼 레벨 테스트가 웨이퍼의 수율로 결정적인적인 역할을 하고 있습니다. 이에 따라 Tokyo Electron과 Tokyo Seimitsu는 생산 설비 투자를 확대하여 글로벌 반도체 제조사들의 요구사항을 맞추기 위해 생산량을 늘리고 있습니다.",
+      "takeaway": "AI 반도체 공정의 복잡성 증가로 인해 전공정 후반부의 테스트 장비 수요가 확대되는 추세입니다.",
+      "source_name": "digitimes",
+      "source_url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPVnU1ejFVMWkyY1B5NzA0MWk3VWIxSlZ4bDlsZjBlQ01lcW1Obmo1S0llOTU5VHU0WHhKZWlnZ01YQWJLVE5jUmtMTHhOcFh0WFpMbTlTWTB6cV92emd4UFpYZkwtTl9kVVlfcXptenBsdWtwNVc2d0NzNGQ2bHprY3NLZmxnUHdSbEtNdlg3SXVRbmYzamRnS1k0VQ?oc=5",
+      "is_followup": false
+    },
+    {
       "id": "SKHYNIX-ASML-DUV-INVESTMENT-20261230",
       "title": "[후속] SK하이닉스, ASML로부터 약 70억 달러 규모의 DUV 노광 장비 도입",
       "original_title": "SK Hynix to buy $6.9 billion worth of DUV chipmaking tools from ASML",
@@ -264,6 +278,20 @@
       "takeaway": "핵심 서브컴포넌트 수급난에 대비한 메모리 제조사의 직접적인 공급망 개입이 장비 인도 일정 유지에 결정적 역할을 할 것으로 평가됩니다.",
       "source_name": "TrendForce",
       "source_url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxQLXhkdzZuWjE2TXBFaTdURFh6VjREaXdjbjFXckpfOThBX2F3SW5nNmIzejJmZ2JJYUlCUi1LaEswNGpXUWN5bEhOeTFmUXRwcGJVZ1NJLXVJZm4tX2tmWFhBODlfemRXeWpmdVJUN3RHdTJTdDEzVHRMb3ZFZk1ncWowRU1TQVFaS3Uyd0ZVbnZLTjAyVHFTdXJ3TFAxbWlJOWpTWk5SdDVxeVFmSEFRaGpRbS15a003WGNSUmp2blA2alBwWDJ2Z1Z3NzRDUkszLXhhTGJ2bHZnQU9fTmUtTEIzYWwzQjR6a2ZwYXRiVUdYbUE?oc=5",
+      "is_followup": false
+    },
+    {
+      "id": "ARM-CSS-MOBILE-2-AI-20261218",
+      "title": "Arm, 모바일 AI 경험 고도화 위한 'Arm CSS for Mobile 2' 플랫폼으로 확산",
+      "original_title": "Arm CSS for Mobile 2 delivers advanced AI-powered mobile experiences across the ecosystem",
+      "date": "2026-12-18",
+      "company": "Arm",
+      "source_type": "공식",
+      "topic": "아키텍처",
+      "summary": "Arm은 온디바이스 AI와 고성능 모바일 게이밍 경험을 강화하기 위한 컴퓨팅 기반인 'Arm CSS for Mobile 2'의 생태계 확산을 추진하고 있습니다. 해당 플랫폼은 Arm C2 CPU 클러스터와 Scalable Matrix Extension 2(SME2) 기술을 결합하여 CPU 기반의 AI 연산 효율을 높였습니다. 또한, Arm Neural Technology가 적용된 Mali G2-Ultra NX GPU를 통해 뉴럴 그래픽스를 네이티브로 실행하여 더 빠른 응답성과 효율적인 AI 성능을 제공합니다.",
+      "takeaway": "Arm의 차세대 모바일 아키텍처는 CPU와 GPU의 AI 전용 가속 기능을 강화하여 온디바이스 AI의 성능적 기반을 마련하고 있습니다.",
+      "source_name": "Arm Newsroom",
+      "source_url": "https://newsroom.arm.com/blog/arm-css-for-mobile-2-smartphones-mobile-gaming",
       "is_followup": false
     },
     {
