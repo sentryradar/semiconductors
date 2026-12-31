@@ -1008,7 +1008,7 @@ def collect_semi_news_candidates(
                 [
                     (
                         f"Google News Semi Fabless Backfill ({tag})",
-                        _gn_url(f"(Nvidia OR AMD OR Broadcom OR Qualcomm OR \"Arm Holdings\" OR \"Arm chip\") after:{w_start} before:{w_end}"),
+                        _gn_url(f"(Nvidia OR AMD OR Broadcom OR Qualcomm OR \"Arm Holdings\" OR \"Arm chip\" OR \"Arm Cortex\" OR \"Arm Neoverse\") after:{w_start} before:{w_end}"),
                     ),
                     (
                         f"Google News Semi Foundry/Memory Backfill ({tag})",
@@ -1016,11 +1016,11 @@ def collect_semi_news_candidates(
                     ),
                     (
                         f"Google News Semi Equipment Backfill ({tag})",
-                        _gn_url(f"(ASML OR \"Applied Materials\" OR \"Lam Research\" OR \"Tokyo Electron\") after:{w_start} before:{w_end}"),
+                        _gn_url(f"(ASML OR \"Applied Materials\" OR \"Lam Research\" OR \"Tokyo Electron\" OR \"TEL\") after:{w_start} before:{w_end}"),
                     ),
                     (
                         f"Google News Semi KR Backfill ({tag})",
-                        _gn_url(f"(삼성전자 반도체 OR 삼성 파운드리 OR SK하이닉스 OR HBM OR TSMC OR ASML) (site:www.yna.co.kr OR site:zdnet.co.kr OR site:etnews.com) after:{w_start} before:{w_end}", "hl=ko&gl=KR&ceid=KR:ko"),
+                        _gn_url(f"(삼성전자 반도체 OR 삼성 파운드리 OR SK하이닉스 OR HBM OR TSMC OR ASML OR 도쿄일렉트론) (site:www.yna.co.kr OR site:zdnet.co.kr OR site:etnews.com) after:{w_start} before:{w_end}", "hl=ko&gl=KR&ceid=KR:ko"),
                     ),
                 ]
             )
@@ -1029,15 +1029,17 @@ def collect_semi_news_candidates(
         gn_wide_days = max(lookback_days, 7)
         feeds = [
             ("Nvidia Newsroom", "https://nvidianews.nvidia.com/releases.xml"),
+            ("Arm Newsroom", "https://newsroom.arm.com/feed"),
+            ("AMD IR Press Releases", "https://ir.amd.com/news-events/press-releases/rss"),
             ("Google News Nvidia Hardware", _gn_url(f"Nvidia (chip OR GPU OR Blackwell OR Rubin OR HBM OR CoWoS OR TSMC OR tariff OR export) when:{gn_days}d")),
             ("Google News AMD/Broadcom", _gn_url(f"(AMD OR Broadcom) (chip OR CPU OR GPU OR ASIC OR wafer OR foundry OR earnings OR AI) when:{gn_days}d")),
-            ("Google News Qualcomm/Arm", _gn_url(f"(Qualcomm OR Snapdragon OR \"Arm Holdings\" OR \"Arm chip\") when:{gn_wide_days}d")),
+            ("Google News Qualcomm/Arm", _gn_url(f"(Qualcomm OR Snapdragon OR \"Arm Holdings\" OR \"Arm chip\" OR \"Arm Cortex\" OR \"Arm Neoverse\") when:{gn_wide_days}d")),
             ("Google News TSMC/Intel", _gn_url(f"(TSMC OR Intel) (foundry OR 2nm OR 3nm OR fab OR packaging OR CoWoS OR wafer OR chip OR earnings) when:{gn_days}d")),
             ("Google News Memory (Hynix/Micron)", _gn_url(f"(\"SK Hynix\" OR Micron OR \"Samsung Semiconductor\" OR \"Samsung Foundry\" OR HBM OR DRAM OR NAND) when:{gn_days}d")),
             ("Google News China Semi (SMIC/CXMT)", _gn_url(f"(SMIC OR CXMT OR \"ChangXin\") when:{gn_wide_days}d")),
-            ("Google News Texas Instruments", _gn_url(f"\"Texas Instruments\" (chip OR fab OR analog OR earnings OR CHIPS OR semiconductor) when:{gn_wide_days}d")),
-            ("Google News Equipment (WFE)", _gn_url(f"(ASML OR \"Applied Materials\" OR \"Lam Research\" OR \"Tokyo Electron\") when:{gn_wide_days}d")),
-            ("Google News KR Semi", _gn_url(f"(삼성전자 반도체 OR 삼성전자 파운드리 OR SK하이닉스 OR HBM OR TSMC OR ASML OR 엔비디아) (site:www.yna.co.kr OR site:zdnet.co.kr OR site:etnews.com) when:{gn_days}d", "hl=ko&gl=KR&ceid=KR:ko")),
+            ("Google News Texas Instruments", _gn_url(f"\"Texas Instruments\" when:{gn_wide_days}d")),
+            ("Google News Equipment (WFE)", _gn_url(f"(ASML OR \"Applied Materials\" OR \"Lam Research\" OR \"Tokyo Electron\" OR \"TEL\") when:{gn_wide_days}d")),
+            ("Google News KR Semi", _gn_url(f"(삼성전자 반도체 OR 삼성전자 파운드리 OR SK하이닉스 OR HBM OR TSMC OR ASML OR 도쿄일렉트론 OR 엔비디아) (site:www.yna.co.kr OR site:zdnet.co.kr OR site:etnews.com) when:{gn_days}d", "hl=ko&gl=KR&ceid=KR:ko")),
             ("BBC Business", "https://feeds.bbci.co.uk/news/business/rss.xml"),
             ("CNBC Tech", "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=19854910"),
             ("Ars Technica", "https://feeds.arstechnica.com/arstechnica/technology-lab"),
@@ -1345,6 +1347,15 @@ def is_model_unavailable_error(exc: Exception) -> bool:
     )
 
 
+def is_bad_request_error(exc: Exception) -> bool:
+    """Detect HTTP 400 / invalid_request client errors so fallback chain and batch-skip can recover."""
+    text = f"{type(exc).__name__} {exc}".lower()
+    return any(
+        m in text
+        for m in ("400", "invalid_request", "invalid argument", "badrequesterror", "createinteractionclienterror")
+    )
+
+
 def _create_genai_client(api_key: str) -> Any:
     from google import genai  # pylint: disable=import-outside-toplevel
 
@@ -1437,6 +1448,9 @@ def call_gemini_with_retry_and_fallback(
                         time.sleep(wait_sec)
                         continue
                     print(f"[Fallback] {model_name} failed after {max_attempts} attempts; switching model.", flush=True)
+                    break
+                if is_bad_request_error(exc):
+                    print(f"[Fallback] {model_name} rejected request with 400 ({err_snippet}); switching model.", flush=True)
                     break
                 raise
 
@@ -1659,7 +1673,7 @@ def request_gemini_semi_news(
                 gemma_min_interval=gemma_interval,
             )
         except Exception as exc:  # noqa: BLE001
-            if not (isinstance(exc, QuotaExhaustedError) or is_retryable_api_error(exc)):
+            if not (isinstance(exc, QuotaExhaustedError) or is_retryable_api_error(exc) or is_bad_request_error(exc)):
                 raise
             failed_batches += 1
             consecutive_failures += 1

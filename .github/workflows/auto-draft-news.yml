@@ -1,8 +1,6 @@
 name: Auto Draft Semiconductors News
 
 on:
-  schedule:
-    - cron: "7 * * * *"
   workflow_dispatch:
     inputs:
       lookback_days:
