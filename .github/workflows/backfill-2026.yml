@@ -53,6 +53,15 @@ jobs:
       - name: Install dependencies
         run: python -m pip install --upgrade pip && pip install -r requirements.txt
 
+      - name: Pull deduplication cache from Cloudflare R2
+        id: pull-cache
+        env:
+          R2_ACCOUNT_ID: ${{ secrets.R2_ACCOUNT_ID }}
+          R2_ACCESS_KEY_ID: ${{ secrets.R2_ACCESS_KEY_ID }}
+          R2_SECRET_ACCESS_KEY: ${{ secrets.R2_SECRET_ACCESS_KEY }}
+          R2_BUCKET_NAME: ${{ secrets.R2_BUCKET_NAME }}
+        run: python scripts/r2_cache.py pull data/reported_news.json cache/semiconductors/reported_news.json
+
       - name: Backfill Semiconductors news for date range
         env:
           PYTHONUNBUFFERED: "1"
@@ -81,14 +90,24 @@ jobs:
             --backfill-mode \
             $EXTRA_FLAGS
 
+      - name: Push deduplication cache to Cloudflare R2
+        if: ${{ !cancelled() && steps.pull-cache.outcome == 'success' }}
+        env:
+          R2_ACCOUNT_ID: ${{ secrets.R2_ACCOUNT_ID }}
+          R2_ACCESS_KEY_ID: ${{ secrets.R2_ACCESS_KEY_ID }}
+          R2_SECRET_ACCESS_KEY: ${{ secrets.R2_SECRET_ACCESS_KEY }}
+          R2_BUCKET_NAME: ${{ secrets.R2_BUCKET_NAME }}
+        run: python scripts/r2_cache.py push data/reported_news.json cache/semiconductors/reported_news.json
+
       - name: Auto-union merge, shard, and PR merge to main (up to 3 attempts)
         env:
           GH_TOKEN: ${{ secrets.GH_PAT || github.token }}
           START_DATE: ${{ github.event.inputs.start_date }}
           END_DATE: ${{ github.event.inputs.end_date }}
         run: |
-          if [ -z "$(git status --porcelain data/)" ]; then
-            echo "해당 기간(${START_DATE} ~ ${END_DATE})에서 신규 백필 항목이 없어 커밋을 건너뜁니다."
+          git checkout -- data/reported_news.json
+          if [ -z "$(git status --porcelain data/news_index.json)" ]; then
+            echo "해당 기간(${START_DATE} ~ ${END_DATE})에서 신규 백필 카드가 없어 커밋을 건너뜁니다. (캐시는 R2에 저장됨)"
             exit 0
           fi
 
@@ -103,6 +122,7 @@ jobs:
             git fetch origin main
             python scripts/merge_backfill_data.py origin/main
             python scripts/build_index.py
+            git checkout -- data/reported_news.json
             git reset --soft origin/main
 
             git add data/
