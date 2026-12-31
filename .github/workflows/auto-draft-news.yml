@@ -38,6 +38,15 @@ jobs:
       - name: Install dependencies
         run: python -m pip install --upgrade pip && pip install -r requirements.txt
 
+      - name: Pull deduplication cache from Cloudflare R2
+        id: pull-cache
+        env:
+          R2_ACCOUNT_ID: ${{ secrets.R2_ACCOUNT_ID }}
+          R2_ACCESS_KEY_ID: ${{ secrets.R2_ACCESS_KEY_ID }}
+          R2_SECRET_ACCESS_KEY: ${{ secrets.R2_SECRET_ACCESS_KEY }}
+          R2_BUCKET_NAME: ${{ secrets.R2_BUCKET_NAME }}
+        run: python scripts/r2_cache.py pull data/reported_news.json cache/semiconductors/reported_news.json
+
       - name: Check semiconductor feeds and generate cards
         env:
           PYTHONUNBUFFERED: "1"
@@ -50,16 +59,26 @@ jobs:
           LOOKBACK="${{ github.event.inputs.lookback_days || '2' }}"
           python scripts/generate_news_draft.py --lookback-days "$LOOKBACK" || true
 
-      - name: Sort index and create Pull Request only when data changed
+      - name: Push deduplication cache to Cloudflare R2
+        if: ${{ !cancelled() && steps.pull-cache.outcome == 'success' }}
+        env:
+          R2_ACCOUNT_ID: ${{ secrets.R2_ACCOUNT_ID }}
+          R2_ACCESS_KEY_ID: ${{ secrets.R2_ACCESS_KEY_ID }}
+          R2_SECRET_ACCESS_KEY: ${{ secrets.R2_SECRET_ACCESS_KEY }}
+          R2_BUCKET_NAME: ${{ secrets.R2_BUCKET_NAME }}
+        run: python scripts/r2_cache.py push data/reported_news.json cache/semiconductors/reported_news.json
+
+      - name: Sort index and create Pull Request only when new cards were generated
         env:
           GH_TOKEN: ${{ secrets.GH_PAT || github.token }}
         run: |
-          if [ -z "$(git status --porcelain data/)" ]; then
-            echo "신규 반도체 뉴스 및 캐시 변경이 없어 PR을 생성하지 않고 종료합니다."
+          git checkout -- data/reported_news.json
+          HAS_CARDS=$(git status --porcelain data/news_index.json)
+          if [ -z "$HAS_CARDS" ]; then
+            echo "신규 반도체 뉴스 카드가 없어 Git PR을 생성하지 않고 종료합니다. (캐시는 R2에 저장됨)"
             exit 0
           fi
 
-          HAS_CARDS=$(git status --porcelain data/news_index.json)
           python scripts/build_index.py
 
           BRANCH_NAME="auto-semi-news/$(date -u +%Y%m%d-%H%M%S)-${GITHUB_RUN_ID}"
@@ -72,15 +91,9 @@ jobs:
             exit 0
           fi
 
-          if [ -n "$HAS_CARDS" ]; then
-            COMMIT_MSG="[Add] auto-drafted semiconductors news cards"
-            PR_TITLE="[Auto-Draft] 반도체 뉴스 브리핑 업데이트 ($(date -u +%Y-%m-%d))"
-            PR_BODY="GitHub Actions 2단계 하이브리드 파이프라인(3.5 Flash Lite 선별 → Gemma 4 31B 4단 체인 작성)으로 자동 생성 및 머지한 카드 브리핑 PR입니다."
-          else
-            COMMIT_MSG="[Chore] update triaged semiconductors RSS cache"
-            PR_TITLE="[Chore] 반도체 검토 완료 RSS 캐시 갱신 ($(date -u +%Y-%m-%d))"
-            PR_BODY="신규 카드화 대상이 없는 시간대의 검토 완료 RSS URL(seen_urls)을 기록해 중복 호출을 방지하는 자동 캐시 갱신 PR입니다."
-          fi
+          COMMIT_MSG="[Add] auto-drafted semiconductors news cards"
+          PR_TITLE="[Auto-Draft] 반도체 뉴스 브리핑 업데이트 ($(date -u +%Y-%m-%d))"
+          PR_BODY="GitHub Actions 2단계 하이브리드 파이프라인(3.5 Flash Lite 선별 → Gemma 4 31B 4단 체인 작성)으로 자동 생성 및 머지한 카드 브리핑 PR입니다."
 
           git commit -m "$COMMIT_MSG"
           git fetch origin main
