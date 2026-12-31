@@ -23,6 +23,11 @@ on:
         required: false
         default: false
         type: boolean
+      company_filter:
+        description: "특정 기업만 백필 (쉼표 구분, 예: Arm, Texas Instruments, Tokyo Electron; 비우면 전체)"
+        required: false
+        default: ""
+        type: string
 
 permissions:
   contents: write
@@ -71,6 +76,7 @@ jobs:
           END_DATE: ${{ github.event.inputs.end_date }}
           IGNORE_SEEN: ${{ github.event.inputs.ignore_seen_cache }}
           ALLOW_BIG_FALLBACK: ${{ github.event.inputs.allow_big_fallback }}
+          COMPANY_FILTER: ${{ github.event.inputs.company_filter }}
           GEMINI_HTTP_TIMEOUT: "110"
           GEMINI_WALL_TIMEOUT: "135"
         run: |
@@ -79,16 +85,19 @@ jobs:
           else
             export GEMINI_MODEL_CHAIN="gemma-4-31b-it"
           fi
-          EXTRA_FLAGS=""
+          EXTRA_ARGS=()
           if [ "$IGNORE_SEEN" = "true" ]; then
-            EXTRA_FLAGS="--ignore-seen-cache"
+            EXTRA_ARGS+=(--ignore-seen-cache)
           fi
-          echo "Running range backfill: ${START_DATE} ~ ${END_DATE} | chain=${GEMINI_MODEL_CHAIN} | ignore_seen=${IGNORE_SEEN}"
+          if [ -n "$COMPANY_FILTER" ]; then
+            EXTRA_ARGS+=(--company-filter "$COMPANY_FILTER")
+          fi
+          echo "Running range backfill: ${START_DATE} ~ ${END_DATE} | chain=${GEMINI_MODEL_CHAIN} | ignore_seen=${IGNORE_SEEN} | company_filter=${COMPANY_FILTER:-ALL}"
           python scripts/generate_news_draft.py \
             --start-date "$START_DATE" \
             --end-date "$END_DATE" \
             --backfill-mode \
-            $EXTRA_FLAGS
+            "${EXTRA_ARGS[@]}"
 
       - name: Push deduplication cache to Cloudflare R2
         if: ${{ !cancelled() && steps.pull-cache.outcome == 'success' }}

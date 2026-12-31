@@ -992,6 +992,7 @@ def collect_semi_news_candidates(
     start_date: str = "",
     end_date: str = "",
     ignore_seen_cache: bool = False,
+    company_filters: tuple[str, ...] = (),
 ) -> list[dict[str, str]]:
     """Collect unseen semiconductor candidates across all 17 companies and Tier 1-3 feeds."""
     is_range_mode = bool((start_date and end_date) or target_month)
@@ -1002,28 +1003,106 @@ def collect_semi_news_candidates(
             else _month_5day_windows(target_month)
         )
         feeds = []
-        for w_start, w_end in windows:
-            tag = f"{w_start[5:]}~{w_end[5:]}"
-            feeds.extend(
-                [
+        if company_filters:
+            filter_set = {c.strip() for c in company_filters if c.strip()}
+            kr_sites = "(site:www.yna.co.kr OR site:zdnet.co.kr OR site:etnews.com)"
+            direct_by_company: dict[str, list[tuple[str, str]]] = {
+                "Arm": [("Arm Newsroom", "https://newsroom.arm.com/feed")],
+            }
+            for company_name in company_filters:
+                if company_name in filter_set and company_name in direct_by_company:
+                    feeds.extend(direct_by_company[company_name])
+            en_by_company: dict[str, list[tuple[str, str]]] = {
+                "Arm": [
                     (
-                        f"Google News Semi Fabless Backfill ({tag})",
-                        _gn_url(f"(Nvidia OR AMD OR Broadcom OR Qualcomm OR \"Arm Holdings\" OR \"Arm chip\" OR \"Arm Cortex\" OR \"Arm Neoverse\") after:{w_start} before:{w_end}"),
+                        "Google News Arm Backfill",
+                        '("Arm Holdings" OR "Arm chip" OR "Arm Cortex" OR "Arm Neoverse" OR "Arm Lumex" OR "Arm CSS")',
                     ),
+                ],
+                "Texas Instruments": [
                     (
-                        f"Google News Semi Foundry/Memory Backfill ({tag})",
-                        _gn_url(f"(TSMC OR Intel OR SMIC OR \"SK Hynix\" OR Micron OR CXMT OR \"Texas Instruments\" OR \"Samsung Foundry\" OR \"Samsung Semiconductor\") after:{w_start} before:{w_end}"),
+                        "Google News Texas Instruments Backfill",
+                        '("Texas Instruments" OR "TI analog" OR "TI semiconductor" OR "TXN") (chip OR fab OR wafer OR analog OR embedded OR earnings OR plant)',
                     ),
+                ],
+                "Tokyo Electron": [
                     (
-                        f"Google News Semi Equipment Backfill ({tag})",
-                        _gn_url(f"(ASML OR \"Applied Materials\" OR \"Lam Research\" OR \"Tokyo Electron\" OR \"TEL\") after:{w_start} before:{w_end}"),
+                        "Google News Tokyo Electron Backfill",
+                        '("Tokyo Electron" OR "TEL semiconductor") (chip OR wafer OR etch OR lithography OR fab OR equipment OR earnings)',
                     ),
+                ],
+            }
+            kr_by_company: dict[str, list[tuple[str, str]]] = {
+                "Arm": [
                     (
-                        f"Google News Semi KR Backfill ({tag})",
-                        _gn_url(f"(삼성전자 반도체 OR 삼성 파운드리 OR SK하이닉스 OR HBM OR TSMC OR ASML OR 도쿄일렉트론) (site:www.yna.co.kr OR site:zdnet.co.kr OR site:etnews.com) after:{w_start} before:{w_end}", "hl=ko&gl=KR&ceid=KR:ko"),
+                        "Google News Arm KR Backfill",
+                        f'(Arm 반도체 OR 암 홀딩스 OR Arm 칩 OR Arm Neoverse OR Arm Cortex) {kr_sites}',
                     ),
-                ]
-            )
+                ],
+                "Texas Instruments": [
+                    (
+                        "Google News Texas Instruments KR Backfill",
+                        f'("텍사스 인스트루먼트" OR "Texas Instruments") {kr_sites}',
+                    ),
+                ],
+                "Tokyo Electron": [
+                    (
+                        "Google News Tokyo Electron KR Backfill",
+                        f'(도쿄일렉트론 OR "Tokyo Electron") {kr_sites}',
+                    ),
+                ],
+            }
+            for w_start, w_end in windows:
+                tag = f"{w_start[5:]}~{w_end[5:]}"
+                for company_name in company_filters:
+                    if company_name not in filter_set:
+                        continue
+                    en_specs = en_by_company.get(
+                        company_name,
+                        [
+                            (
+                                f"Google News {company_name} Backfill",
+                                f'"{company_name}" (semiconductor OR chip OR wafer OR fab OR AI)',
+                            )
+                        ],
+                    )
+                    for label, query in en_specs:
+                        feeds.append(
+                            (f"{label} ({tag})", _gn_url(f"{query} after:{w_start} before:{w_end}"))
+                        )
+                    for label, query in kr_by_company.get(company_name, []):
+                        feeds.append(
+                            (
+                                f"{label} ({tag})",
+                                _gn_url(
+                                    f"{query} after:{w_start} before:{w_end}",
+                                    "hl=ko&gl=KR&ceid=KR:ko",
+                                ),
+                            )
+                        )
+        else:
+            for w_start, w_end in windows:
+                tag = f"{w_start[5:]}~{w_end[5:]}"
+                feeds.extend(
+                    [
+                        (
+                            f"Google News Semi Fabless Backfill ({tag})",
+                            _gn_url(f"(Nvidia OR AMD OR Broadcom OR Qualcomm OR \"Arm Holdings\" OR \"Arm chip\" OR \"Arm Cortex\" OR \"Arm Neoverse\") after:{w_start} before:{w_end}"),
+                        ),
+                        (
+                            f"Google News Semi Foundry/Memory Backfill ({tag})",
+                            _gn_url(f"(TSMC OR Intel OR SMIC OR \"SK Hynix\" OR Micron OR CXMT OR \"Texas Instruments\" OR \"Samsung Foundry\" OR \"Samsung Semiconductor\") after:{w_start} before:{w_end}"),
+                        ),
+                        (
+                            f"Google News Semi Equipment Backfill ({tag})",
+                            _gn_url(f"(ASML OR \"Applied Materials\" OR \"Lam Research\" OR \"Tokyo Electron\" OR \"TEL\") after:{w_start} before:{w_end}"),
+                        ),
+                        (
+                            f"Google News Semi KR Backfill ({tag})",
+                            _gn_url(f"(삼성전자 반도체 OR 삼성 파운드리 OR SK하이닉스 OR HBM OR TSMC OR ASML OR 도쿄일렉트론) (site:www.yna.co.kr OR site:zdnet.co.kr OR site:etnews.com) after:{w_start} before:{w_end}", "hl=ko&gl=KR&ceid=KR:ko"),
+                        ),
+                    ]
+                )
     else:
         gn_days = max(lookback_days, 3)
         gn_wide_days = max(lookback_days, 7)
@@ -1121,6 +1200,7 @@ def collect_semi_news_candidates(
 def build_triage_prompt(
     active_story_keys: list[str],
     candidates: list[dict[str, str]],
+    company_filters: tuple[str, ...] = (),
 ) -> str:
     """Build ultra-compact Stage 1 triage prompt for Gemini 3.5 Flash Lite."""
     compact_candidates = [
@@ -1134,13 +1214,19 @@ def build_triage_prompt(
         }
         for idx, item in enumerate(candidates)
     ]
+    filter_line = (
+        f"- [기업 필터 제한] 이번 실행은 반드시 다음 기업 관련 발표만 선택하십시오: {', '.join(company_filters)}\n"
+        if company_filters
+        else ""
+    )
     active_keys_json = json.dumps(active_story_keys, ensure_ascii=False)
     candidates_json = json.dumps(compact_candidates, ensure_ascii=False, indent=2)
     return (
         '아래 RSS/Atom 신규 후보 목록에서 반도체 카드 브리핑으로 작성할 가치가 있는 후보의 idx만 선별하여 '
         '{"selected_indices": [...]} 형식으로 반환하십시오.\n\n'
         "[1. 포함 기준 (Include)]\n"
-        "- 대상 17개 기업: NVIDIA(GPU·AI 가속기·네트워킹·패키징·수출 규제 등 하드웨어 한정), "
+        + filter_line
+        + "- 대상 17개 기업: NVIDIA(GPU·AI 가속기·네트워킹·패키징·수출 규제 등 하드웨어 한정), "
         "AMD, Broadcom, Qualcomm, Arm, TSMC, Intel, 삼성전자(DS부문: 메모리·파운드리·시스템LSI·Exynos 한정), "
         "SMIC, SK하이닉스, Micron, CXMT, Texas Instruments, ASML, Applied Materials, Lam Research, Tokyo Electron\n"
         "- 주제: AI 가속기·GPU·CPU·ASIC·SoC·아날로그 칩 발표, 선단 파운드리 공정(2nm·3nm·GAA 등)·수율·첨단 패키징(CoWoS 등), "
@@ -1222,6 +1308,7 @@ def build_prompt(
     target_month: str = "",
     start_date: str = "",
     end_date: str = "",
+    company_filters: tuple[str, ...] = (),
 ) -> str:
     """Build deterministic Stage 2 drafting prompt grounded solely on triaged candidates."""
     today_utc = datetime.now(timezone.utc).strftime("%Y-%m-%d")
@@ -1241,12 +1328,18 @@ def build_prompt(
     else:
         cutoff_date = (datetime.now(timezone.utc) - timedelta(days=lookback_days)).strftime("%Y-%m-%d")
         period_line = f"오늘 날짜(UTC): {today_utc}. 탐색 대상 기간: {cutoff_date} ~ {today_utc}.\n\n"
+    filter_line = (
+        f"- [기업 필터 제한] 이번 실행에서는 company 필드가 {', '.join(company_filters)}에 해당하는 카드만 생성하십시오.\n"
+        if company_filters
+        else ""
+    )
     active_keys_text = ", ".join(active_story_keys) if active_story_keys else "없음"
     candidates_json = json.dumps(candidates, ensure_ascii=False, indent=2)
     return (
         period_line
         + "포함 범위 (오직 아래 글로벌 반도체 기업 및 공급망 주제만 수집):\n"
-        "- 대상 기업 (17개): NVIDIA(하드웨어·칩·패키징·수출 규제 한정), AMD, Broadcom, Qualcomm, Arm, "
+        + filter_line
+        + "- 대상 기업 (17개): NVIDIA(하드웨어·칩·패키징·수출 규제 한정), AMD, Broadcom, Qualcomm, Arm, "
         "TSMC, Intel, 삼성전자(DS부문 한정), SMIC, SK하이닉스, Micron, CXMT, Texas Instruments, "
         "ASML, Applied Materials, Lam Research, Tokyo Electron\n"
         "- 대상 주제: AI 가속기·GPU·CPU·ASIC·SoC·아날로그 칩, 선단 파운드리 공정·수율, 첨단 패키징, "
@@ -1541,6 +1634,7 @@ def triage_semi_news_candidates(
     client: Any,
     active_story_keys: list[str],
     candidates: list[dict[str, str]],
+    company_filters: tuple[str, ...] = (),
 ) -> tuple[list[dict[str, str]], list[dict[str, str]], str, bool]:
     triage_model = resolve_triage_model()
     system_instruction = (
@@ -1564,7 +1658,11 @@ def triage_semi_news_candidates(
             raw_json, used_model = call_gemini_with_retry_and_fallback(
                 client=client,
                 system_instruction=system_instruction,
-                prompt=build_triage_prompt(active_story_keys, chunk),
+                prompt=build_triage_prompt(
+                    active_story_keys,
+                    chunk,
+                    company_filters=company_filters,
+                ),
                 schema=schema,
                 models=[triage_model],
                 max_output_tokens=1024,
@@ -1615,6 +1713,7 @@ def request_gemini_semi_news(
     target_month: str = "",
     start_date: str = "",
     end_date: str = "",
+    company_filters: tuple[str, ...] = (),
 ) -> tuple[list[SemiNewsItem], str, bool, set[str], set[str], int]:
     system_instruction = (
         "당신은 글로벌 반도체 기업과 공급망 소식만 엄선해 카드 한 장으로 압축하는 중립적 리서치 에디터입니다. "
@@ -1667,6 +1766,7 @@ def request_gemini_semi_news(
                     target_month=target_month,
                     start_date=start_date,
                     end_date=end_date,
+                    company_filters=company_filters,
                 ),
                 schema=schema,
                 max_output_tokens=8192,
@@ -1716,11 +1816,13 @@ def parse_args(argv: list[str] | None = None) -> argparse.Namespace:
     parser.add_argument("--end-date", default="")
     parser.add_argument("--ignore-seen-cache", action="store_true")
     parser.add_argument("--backfill-mode", action="store_true")
+    parser.add_argument("--company-filter", default="")
     return parser.parse_args(argv)
 
 
 def main(argv: list[str] | None = None) -> int:
     args = parse_args(argv)
+    company_filters = tuple(x.strip() for x in args.company_filter.split(",") if x.strip())
     now_utc = datetime.now(timezone.utc)
     now_iso = now_utc.isoformat()
     target_month = args.month.strip()
@@ -1755,6 +1857,7 @@ def main(argv: list[str] | None = None) -> int:
         start_date=start_date,
         end_date=end_date,
         ignore_seen_cache=bool(args.ignore_seen_cache),
+        company_filters=company_filters,
     )
     candidate_source_by_url = {
         str(cand.get("url", "")).strip(): str(cand.get("source_name", "")).strip()
@@ -1778,6 +1881,7 @@ def main(argv: list[str] | None = None) -> int:
         client=client,
         active_story_keys=active_story_keys,
         candidates=rss_candidates,
+        company_filters=company_filters,
     )
     quota_exhausted = triage_quota_hit
     succeeded_urls: set[str] = set()
@@ -1804,6 +1908,7 @@ def main(argv: list[str] | None = None) -> int:
             target_month=target_month,
             start_date=start_date,
             end_date=end_date,
+            company_filters=company_filters,
         )
         quota_exhausted = quota_exhausted or draft_quota_hit
     else:
@@ -1830,6 +1935,9 @@ def main(argv: list[str] | None = None) -> int:
             continue
         if not is_clean_semi_news_item(item):
             print(f"[SKIP excluded/filtered] {item.item_id}")
+            continue
+        if company_filters and item.company not in company_filters:
+            print(f"[SKIP company_filter mismatch] {item.item_id} ({item.company})")
             continue
 
         story_exists = item.story_key in active_story_keys
