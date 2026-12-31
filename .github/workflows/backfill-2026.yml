@@ -79,7 +79,7 @@ jobs:
             --start-date "$START_DATE" \
             --end-date "$END_DATE" \
             --backfill-mode \
-            $EXTRA_FLAGS || true
+            $EXTRA_FLAGS
 
       - name: Auto-union merge, shard, and PR merge to main (up to 3 attempts)
         env:
