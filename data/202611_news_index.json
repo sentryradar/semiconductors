@@ -11,7 +11,7 @@
       "summary": "NVIDIA가 파트너사들에게 동남아시아 지역으로의 GPU 출하를 일시적으로 중단해 달라고 요청했다는 소식이 보도되었습니다. 이는 미국 정부의 수출 규제 준수 여부를 검토하고 우회 수출 경로를 차단하기 위한 조치로 풀이됩니다. 현재 규제 대상 국가로의 유입 가능성을 면밀히 점검하고 있는 것으로 알려졌습니다.",
       "takeaway": "미국 정부의 수출 규제 강화에 따라 동남아시아를 통한 AI 칩 우회 수출 경로에 대한 통제가 엄격해질 것으로 보입니다.",
       "source_name": "WSJ",
-      "source_url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOMGFER2Vpbl9JMXo5TFF1MFdQemdLcWFENFE0eGhwRS1pWkVyVTJvMFQ3RnRxUURGSjBxbHVMVVlyYzk0N3ZVU0tfb0tJa3NJREFmSzNmbkVWd0xxdDlvLUlqNzQ1bnBmUExWNWxmVTczRG1UNEQzd3NReXh5N2xTU3IwbkRwcDJFT1BXYzExU3NLMVNkZ3RR?oc=5",
+      "source_url": "https://www.wsj.com/tech/nvidia-tells-partners-to-pause-shipments-to-southeast-asia-5b791cb0",
       "is_followup": false
     },
     {
@@ -25,7 +25,7 @@
       "summary": "삼성전자가 4나노 공정 기반의 완전 디지털 통신 관문 기술을 확보했다고 전자신문이 보도했습니다. 이번 기술 확보는 향후 커스텀 HBM(고대역폭 메모리) 고도화를 위한 핵심 기반이 될 것으로 전해졌습니다. 기존 아날로그 방식 대비 디지털 통신 기술을 적용함으로써 차세대 맞춤형 HBM의 인터페이스 성능을 강화하려는 시도로 풀이됩니다. 다만 구체적인 양산 적용 시점과 고객사 공급 일정 등은 후속 확인이 필요합니다.",
       "takeaway": "4나노 기반 디지털 통신 기술 확보는 삼성전자의 커스텀 HBM 베이스다이 경쟁력과 선단 공정 연계 역량을 높이는 데 의미가 있습니다.",
       "source_name": "전자신문",
-      "source_url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBXeDhzV0FwdDBsQVZfelZaQk1xNkdBSV9HOHZaSHRfdFU2TTdnZWdyNk52RmxraUFLa3A5Nm5ZVmRjZld4TXV1QkxQUnJGdw?oc=5",
+      "source_url": "https://www.etnews.com/20261126000308",
       "is_followup": false
     },
     {
@@ -39,7 +39,7 @@
       "summary": "로이터는 복수의 소식통을 인용해 TSMC가 중국향 AI 칩에 대한 제한 조치를 한층 강화했다고 보도했습니다. 이번 조치는 미국이 새로운 규정을 통해 기존 반도체 제조상의 허점을 차단한 데 따른 대응으로 전해졌습니다. 이에 따라 TSMC는 중국 고객사 대상 첨단 AI 칩 생산 및 공급과 관련한 준수 기준을 더욱 엄격하게 적용하게 되었습니다. 구체적인 제한 대상 공정이나 매출 영향에 대한 공식 수치는 보도되지 않았으며, 추가적인 공식 확인이 필요한 상황입니다.",
       "takeaway": "미국의 대중 수출 규제 강화가 글로벌 파운드리 공급망 전반의 중국향 AI 칩 접근성을 지속적으로 제약하는 요인으로 작용하고 있습니다.",
       "source_name": "Reuters",
-      "source_url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNc1pDUGRULVJNeGdkT21ERVNzMEl6RHJKTEtLRWFFQjFpYjdxWU5NMmM3Zl8zUzlHQUd3UzJlNE1UV2tlZnZFTEZrNnRKSWU1Y1lkSU1ISmF6U1JGNWNEeUJETVpHNDI5QTEwMWJTTmRraUgyaDR2RUJ1UlRadVJZMW9MUTZCeXdpZHRZRWl1X1VIZ0xBbllSWEUxMGxmdmllVFgxbmxuTmljOFFBTUkyUGR2NDRfTmM0Rm5xcXFxaHk?oc=5",
+      "source_url": "https://www.reuters.com/world/china/tsmc-tightens-china-ai-chip-curbs-new-us-rules-close-manufacturing-loophole-2026-11-19/",
       "is_followup": false
     },
     {
@@ -53,7 +53,7 @@
       "summary": "NVIDIA 이사회가 국가 안보 및 수출 통제 감독 위원회를 공식적으로 신설하였습니다. 해당 위원회는 급변하는 글로벌 무역 환경과 각국 정부의 반도체 수출 규제 대응 체계를 강화하기 위해 설립되었습니다. 이를 통해 미국 정부의 수출 통제 지침을 준수하며 제품 공급망의 안정성을 확보하고 리스크 관리를 체계화할 계획입니다.",
       "takeaway": "정부 규제 대응을 위한 전담 기구를 통해 수출 리스크 관리 체계를 강화하려는 전략입니다.",
       "source_name": "NVIDIA Newsroom",
-      "source_url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQWDZiLU4xOS11RzRYaDZaQTNEbjNUYVAyTGtyazd1akRpVDYyTVZyanJ6WTBmc3lMamdVdFZ4Y0V0d3EtTmttZ3VOZ3IydThUcXN2b2RBRU5sQ2hsWm9yWXV2V0JGQ1B5eG42VzQxQkt4czl1SFBzTDZCd1NwNS1xSkJWRHRTUnFqLTBTazdVRTF1T3FudDE4dFZpLWViUzlvdkhseEVkUEcwc09ERU8zdDVfanFsMnV5elR1NFlndDhVTTZXSVlNTg?oc=5",
+      "source_url": "https://nvidianews.nvidia.com/news/nvidia-board-of-directors-establishes-national-security-and-export-control-oversight-committee",
       "is_followup": false
     },
     {
@@ -67,7 +67,7 @@
       "summary": "NVIDIA가 과학, 공학 및 분석 분야의 AI 에이전트 가속을 위한 새로운 GPU인 Rubin HPC를 발표했습니다. 해당 제품은 고성능 컴퓨팅 환경에서 복잡한 시뮬레이션과 데이터 분석 성능을 극대화하도록 설계되었습니다. 특히 과학적 발견과 엔지니어링 최적화를 위한 연산 능력을 대폭 강화하여 연구 개발 효율성을 높이는 데 집중했습니다. 차세대 아키텍처를 통해 기존 시스템 대비 연산 처리량과 에너지 효율성을 개선한 것이 특징입니다.",
       "takeaway": "HPC 특화 Rubin GPU 라인업 확대를 통해 산업용 AI 가속기 시장의 지배력을 더욱 공고히 할 것으로 보입니다.",
       "source_name": "NVIDIA Blog",
-      "source_url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE45VUN4TFNYSi04aUh5dFJOTUNGRUYtbnFrVGI1NkVPaTRibDludFZST2JYd29ETkQ4Y0xJUURqcmNYWERkajZKZ0JZSFRUQ2RmSWc?oc=5",
+      "source_url": "https://blogs.nvidia.com/blog/rubin-hpc/",
       "is_followup": false
     },
     {
@@ -81,7 +81,7 @@
       "summary": "월스트리트저널은 중국 최대 파운드리 기업인 SMIC가 AI 수요 증가에 힘입어 사상 최대 매출을 기록했다고 보도했습니다. 같은 기간 SMIC의 순이익은 기존 대비 두 배 수준으로 크게 증가한 것으로 전해졌습니다. 이번 실적은 대외 규제 환경 속에서도 중국 내 AI 관련 반도체 수요 확대가 SMIC의 가동률과 매출 성장을 뒷받침하고 있음을 보여줍니다. 다만 향후 분기 매출 가이던스나 공정별 비중 등 세부 수치는 이번 요약 자료에 포함되지 않았습니다.",
       "takeaway": "중국 내 AI 반도체 자급 수요가 확대되면서 SMIC의 실적 성장세가 글로벌 파운드리 시장의 중요한 변수로 부상하고 있습니다.",
       "source_name": "WSJ",
-      "source_url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQZ1UwVEFUV2t6MDF4SEl1NERkQ0pJN0NEVFh3N0Z4aXhYWFExdjI2d3lDMlV2VkZialMwc1NIRWRzeUo2T0ZIV293M1A2emFuNkphM05zdzZzN1cteklNQkEzZGRVaDdsdmt4SWhSSzZoQ1dheHpvQk5zWDNRekYxVWVWWlpiR3hSdnRmN0YzM0xLSnBGWlZzZnlNdFRUaWIwNkdwTnJtZ1BfbW1QMDdRQldMbjJhOE5YZ0E?oc=5",
+      "source_url": "https://www.wsj.com/business/earnings/chinas-smic-doubles-profit-posts-record-revenue-on-ai-spillover-effects-0606debc",
       "is_followup": false
     },
     {
@@ -95,7 +95,7 @@
       "summary": "Applied Materials가 강력한 AI 칩 수요에 힘입어 시장 예상치를 웃도는 분기 매출 전망치를 제시했다고 Reuters가 보도했습니다. AI 가속기 및 고대역폭 메모리 등 첨단 반도체 생산 확대로 인해 전공정 장비 발주가 견조하게 이어지고 있는 흐름을 반영한 결과입니다. 구체적인 매출 수치와 세부 부문별 실적 가이던스는 보도 원문에 포함되어 있지 않으나, 전반적인 반도체 설비투자 회복세가 장비 실적 전망에 긍정적으로 작용하고 있습니다.",
       "takeaway": "AI 반도체 중심의 첨단 공정 설비투자 수요가 전공정 장비 업체의 실적 가이던스를 지지하고 있습니다.",
       "source_name": "Reuters",
-      "source_url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNeVJYSC1hal9odmptblkwc25YV0pZQXBaaTd0SGFyMW5tT1ZtNzZaTlN0OGFnY2I0dnI3ZmZRaXpwUThvZW5kay1tMElieklOVVZLTDFBTmtQbkpiSWpUZzlLNnZPRmlJSkxoWVZhZGlveTdzNjVsN0ZtZUVMMnk2REQtYmRHRzQwMDhNMVBYQXVQbjBpcHNNYnFWWldTbUItYV9pT1hMYkwwZi1jS0pvZXp4eHJhbHE4OEp6RW13?oc=5",
+      "source_url": "https://www.reuters.com/business/applied-materials-forecasts-quarterly-revenue-above-estimates-strong-ai-chip-2026-11-12/",
       "is_followup": false
     },
     {
@@ -109,7 +109,7 @@
       "summary": "AMD가 삼성전자와 차세대 반도체 테스트 인프라 구축 및 고도화를 위해 협력한다고 전자신문이 보도했습니다. 이번 협력은 고성능 AI 가속기 및 차세대 칩의 신뢰성과 수율 검증을 강화하기 위한 공급망 협업체계 구축의 일환입니다. 세부적인 협력 규모와 구체적인 적용 제품군은 공개된 요약본에 명시되어 있지 않으나, 양사 간 후공정 및 테스트 영역에서의 기술 연대가 확대되고 있음을 시사합니다.",
       "takeaway": "차세대 반도체의 복잡도가 높아지면서 팹리스와 종합반도체기업 간 테스트 인프라 협력이 공급망 경쟁력의 핵심 요소로 부상하고 있습니다.",
       "source_name": "전자신문",
-      "source_url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE51NU1SY0VwWllacUVabl9NdHh0UHo5dE03WlZSQmxtQWFJQ21fUE9jMTFDTkFxQmI3TkN3SlVkd195N2daN09LQktrLUQxUQ?oc=5",
+      "source_url": "https://www.etnews.com/20261111000326",
       "is_followup": false
     },
     {
@@ -123,7 +123,7 @@
       "summary": "Qualcomm이 SpaceX의 Starlink Mobile 서비스 구축을 위한 5G 네트워크 기술 및 칩셋 솔루션을 공급합니다. 이번 협력을 통해 SpaceX는 Starlink Mobile의 전국적인 5G 네트워크 확장 속도를 높이고 연결성을 강화할 예정입니다. Qualcomm의 최신 모뎀-RF 시스템의 통합과 최적화가 핵심적인 역할을 수행하게 됩니다.",
       "takeaway": "위성 통신과 지상 5G 네트워크의 융합을 통해 Qualcomm의 연결성 솔루션 적용 범위가 우주 인프라 영역으로 확대되었습니다.",
       "source_name": "Qualcomm",
-      "source_url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNQ3pGdGZwT3U0Z2JZQy15cENOSVRzWkNHRTlhSUFuT083SEhHRy1DZ09vMUNiaWh0T2JqaGptNFBOdlAwYms0TEhTSU5Za1JvMG1fZDFFREZXU05rUWhwVUdHekczcVhxckRCTjg0VVVvZjk1MjM4U0ZNSDYyUWQ0dGxHazJxTWF0RHZlNWhHb3RrbEdtVkZhbnRDdXNIcENRZHBybFdrRUNHbm5pYk9uTA?oc=5",
+      "source_url": "https://www.qualcomm.com/news/releases/2026/11/spacex-selects-qualcomm-to-accelerate-starlink-mobile-s-nationwi",
       "is_followup": false
     },
     {
@@ -137,7 +137,7 @@
       "summary": "중국 CXMT가 4F² 공정 기술을 적용한 6세대 D램 시제품의 검증을 완료하였습니다. 회사는 해당 시제품의 성능과 신뢰성을 확인하였으며, 이를 바탕으로 향후 점진적인 양산 체제로 전환할 계획이라고 밝혔습니다. 이번 성과는 중국 내 메모리 반도체 자립도를 높이는 전략의 일환으로 평가받고 있습니다.",
       "takeaway": "중국 메모리 업체가 선단 공정 D램 시제품 검증을 통해 양산 진입을 추진하며 기술 격차 축소에 집중하고 있습니다.",
       "source_name": "연합뉴스",
-      "source_url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1YOE92MzItYVRlLU1YQ2t2d0dLTElJa0NuWEhYb3liVXl1OWRpNHlRNkFMS2tnOXVpbEtvbnkwX0RNOXE3VUJ4c2JjZDNwT19MSzNBX1U5UDdjMWfSAWBBVV95cUxQWURWUURSaUdfZ29GT3pHSjRkNDcxNmNWOVJFSy1lSVN1U0FGeFBqdUk0bjlKYzlQbEhvcnVybU1mY1VSQmgyYS1lYzgyT0luVFhxS1BGeEtBZDhyS0ZEZ0w?oc=5",
+      "source_url": "https://www.yna.co.kr/view/AKR20261101023300089",
       "is_followup": false
     }
   ]

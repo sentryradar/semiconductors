@@ -11,7 +11,7 @@
       "summary": "삼성전자가 2027년 차세대 극자외선 노광 장비인 High-NA EUV의 검증을 진행할 계획인 것으로 보도되었습니다. TrendForce 보도에 따르면 삼성전자는 2027년 검증을 거쳐 2028년 업계 최초로 DRAM 공정에 High-NA EUV를 적용해 양산하는 것을 목표로 하고 있습니다. 다만 이는 보도된 계획 단계로, 실제 양산 적용을 위한 공정 검증 과정이 남아 있습니다.",
       "takeaway": "메모리 미세화 한계 돌파를 위한 High-NA EUV 장비의 DRAM 공정 도입 일정이 구체화되고 있습니다.",
       "source_name": "TrendForce",
-      "source_url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxOQ0o4eTctUVpKcmJoR2Z3ZXR3bUhRV1JiTWhvVjZlY1FIMUhmTU81Y2RzZEpnSjVYUDRyMVFNM1NXZFBzbVp6aU5sZkdLa2JWNHhadHdINk5fVDdsZFNyUXlTUTg5aUFsRFdUSlpRSmNTaWM3ODlBdURTVTlwWmM2dmxBQ0VFWThpUlE1cHQyM3lQdUZGR0o2NkNseUQtaHJ0cEZaQS0zYzUzUElxeEZaQi1zTkE2ZVZFak9LRURDSXllVjBtUjVvaWhjM3h6dWJyVDZZVklWZFZ1OXA2X3FxanYzWkdpWFNIY04yMA?oc=5",
+      "source_url": "https://www.trendforce.com/news/2026/12/31/news-samsung-reportedly-plans-high-na-euv-validation-in-2027-targets-industry-first-dram-mass-production-in-2028/",
       "is_followup": false
     },
     {
@@ -22,10 +22,10 @@
       "company": "Tokyo Electron",
       "source_type": "뉴스",
       "topic": "장비",
-      "summary": "Tokyo Electron은 AI 반도체 수요 증가로 인해 발생하는 테스트 수요 급증에 대응하기 위해 웨이퍼 프로버(Wafer Prober) 생산능력을 확대하고 있습니다. AI 칩셋의 복잡성이 증가하면서 더 정밀한 웨이퍼 레벨 테스트가 웨이퍼의 수율로 결정적인적인 역할을 하고 있습니다. 이에 따라 Tokyo Electron과 Tokyo Seimitsu는 생산 설비 투자를 확대하여 글로벌 반도체 제조사들의 요구사항을 맞추기 위해 생산량을 늘리고 있습니다.",
+      "summary": "Tokyo Electron은 AI 반도체 수요 증가로 인해 발생하는 테스트 수요 급증에 대응하기 위해 웨이퍼 프로버(Wafer Prober) 생산능력을 확대하고 있습니다. AI 칩셋의 복잡성이 증가하면서 더 정밀한 웨이퍼 레벨 테스트가 웨이퍼의 수율로 결정적인 역할을 하고 있습니다. 이에 따라 Tokyo Electron과 Tokyo Seimitsu는 생산 설비 투자를 확대하여 글로벌 반도체 제조사들의 요구사항을 맞추기 위해 생산량을 늘리고 있습니다.",
       "takeaway": "AI 반도체 공정의 복잡성 증가로 인해 전공정 후반부의 테스트 장비 수요가 확대되는 추세입니다.",
       "source_name": "digitimes",
-      "source_url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPVnU1ejFVMWkyY1B5NzA0MWk3VWIxSlZ4bDlsZjBlQ01lcW1Obmo1S0llOTU5VHU0WHhKZWlnZ01YQWJLVE5jUmtMTHhOcFh0WFpMbTlTWTB6cV92emd4UFpYZkwtTl9kVVlfcXptenBsdWtwNVc2d0NzNGQ2bHprY3NLZmxnUHdSbEtNdlg3SXVRbmYzamRnS1k0VQ?oc=5",
+      "source_url": "https://www.digitimes.com/news/a20261230PD226/wafer-testing-capacity-demand-tokyo-electron.html",
       "is_followup": false
     },
     {
@@ -39,7 +39,7 @@
       "summary": "SK하이닉스가 ASML로부터 약 69억 달러에서 70억 달러 규모의 DUV(심자외선) 노광 장비를 구매하기로 결정했습니다. 이번 장비 도입은 차세대 메모리 반도체 생산 능력을 확대하고 공정 미세화를 가속화하기 위한 전략적 투자입니다. 대규모 장비 발주를 통해 고대역폭 메모리(HBM)를 포함한 최신 DRAM 공정의 수율 개선과 생산량 증대에 집중할 계획입니다.",
       "takeaway": "공격적인 설비 투자를 통해 HBM 및 선단 DRAM 시장에서의 지배력을 공고히 하려는 전략으로 분석됩니다.",
       "source_name": "Reuters",
-      "source_url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNQUprS1UxWGJiZFhDWXo5LU5DLVJYbGdzNnVkR2M0Q214a1lkZzA2bFVWTmczNExDZDV5cmdTcDJDdXExZVhqWmtncGtHa0p4TGZYbTVaM0U5eFdqRlNlMEVXZEJJZXJjSnptZ1F1ZFRzYW9KSk9ZMlJkeldkRDNpT2dxSlFOMVBRdmpwSzhxZWtSYXdOaVB3LTRzejhyY1dHMUdUeTF6WVlHMzBYMWdCVWJvNA?oc=5",
+      "source_url": "https://www.reuters.com/world/asia-pacific/south-koreas-sk-hynix-acquire-duv-scanners-asml-69-billion-2026-12-30/",
       "is_followup": true
     },
     {
@@ -53,7 +53,7 @@
       "summary": "블룸버그 보도에 따르면 SK하이닉스가 네덜란드 반도체 장비 기업 ASML의 제조 장비 도입을 위해 70억 달러를 지출할 계획인 것으로 전해졌습니다. 이번 투자 계획은 첨단 메모리 반도체 생산 역량 확충 및 공정 미세화 대응을 위한 핵심 전공정 장비 확보 행보로 해석됩니다. 구체적인 장비 기종과 도입 일정, 배치 팹 위치 등에 대한 세부 내역은 해당 보도 요약에서 확인되지 않았으며 양사의 공식 확인 여부도 추가로 지켜볼 필요가 있습니다.",
       "takeaway": "선단 메모리 공급망 내에서 ASML 장비 확보를 둘러싼 대규모 설비투자 기조가 이어지고 있음을 시사합니다.",
       "source_name": "Bloomberg",
-      "source_url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNMEhuTVR2S0pHVjZqdF9TeWw2RGhNQzl1TmItZFhvRHpLeXR4QUYyRGFrRDdsUWJjSlZQdVFOVTdtZW8tYTVnVGhpTHlUdGJiNUZ5ZVNPWVRNNzlYYnVvUW92QThaYW9vRXdWZmJqOXZJcXNtel9HeE9XUXdsR0tSQUNabmxvS2RKQXNrb2xoT2VUYTFhcnlHamEtX1ZWWFdRdWRSXzJtQURfNmtq?oc=5",
+      "source_url": "https://www.bloomberg.com/news/articles/2026-12-30/sk-hynix-plans-to-spend-7-billion-on-asml-chipmaking-gear",
       "is_followup": false
     },
     {
@@ -67,7 +67,7 @@
       "summary": "CNBC 보도에 따르면 오라클(Oracle)이 오픈AI(OpenAI)용 반도체 칩 확보를 위해 Broadcom으로부터 최대 157억 달러 규모의 물량을 조달하는 방안을 추진하고 있습니다. 이번 소식은 글로벌 클라우드 인프라 기업과 AI 연구 기관의 대규모 연산 수요가 맞춤형 AI 칩(ASIC) 공급망으로 이어지는 흐름을 보여줍니다. 다만 해당 내용은 외신 보도를 통해 전해진 것으로, 구체적인 계약 조건이나 공급 일정은 아직 공식 발표되지 않았습니다.",
       "takeaway": "대형 클라우드 및 AI 기업의 맞춤형 칩 조달 규모가 확대되면서 Broadcom 등 주요 ASIC 설계·공급업체의 수주 가시성이 높아지고 있습니다.",
       "source_name": "CNBC",
-      "source_url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQV2VEaTR6SlN3cmV5bEhfRE5vMUFRbll1dklVS1FmZjBQR1NSajY4c3BXekpVZWJncGpZSG9xa3ZEdWgzN0FyYkF1X2s2NGxETjlkOU5OOFhNbWwzNjh5VjhfQV9DYVQyY3ZCWFkybDZqRGoxbElzcnEtSGg3Umw1Rw?oc=5",
+      "source_url": "https://www.cnbc.com/2026/12/30/oracle-broadcom-financing-openai-chips.html",
       "is_followup": false
     },
     {
@@ -81,7 +81,7 @@
       "summary": "TSMC가 2027년 1분기 선단 공정 파운드리 가격을 5~10% 인상하는 방안을 검토하고 있다고 TrendForce가 보도되었습니다. 이번 가격 인상 검토는 공식 발표가 아닌 보도 단계이며, 구체적인 적용 공정과 고객사별 협상 조건은 아직 확인되지 않았습니다. 시장은 오는 1월 열릴 예정인 TSMC 실적 발표(어닝콜)에서 선단 공정 가격 정책과 관련한 공식 언급이 나올지 주목하고 있습니다.",
       "takeaway": "선단 공정 파운드리 단가가 실제로 인상될 경우 AI 칩 및 첨단 SoC 고객사의 제조 원가와 공급망 수익성에 영향을 미칠 가능성이 있습니다.",
       "source_name": "TrendForce",
-      "source_url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxOTUp4SUltOGI2NmpJOWpXRmVfZS1TU2tHUEtKM0JYcE9Sc0d5QlNUTDVzWDFKdC1hWHJjckpqeTFTRDNXNGp6MVdCa1VQcmFybUpDNkFwVUJOOWpUcmZ5enMzcXJKYjE0UkIyR0gzcjVJTFBnYkNHNE9HamhCRzRKblBNeElvdl9vQS1RVmIyTmhxTTJoTFRnNHN6bE5IbF9FR2phXzJWOVV2R1FTS0YxNzAwV0tENENNS1dNSWhmME9SMjNwdEt6UEc3NjBBaVA4Zk45S0V2SnMwUVk0ZVJlQQ?oc=5",
+      "source_url": "https://www.trendforce.com/news/2026/12/29/news-tsmc-reportedly-eyes-5-10-advanced-node-price-hikes-in-1q27-what-to-watch-at-january-earnings-call/",
       "is_followup": false
     },
     {
@@ -95,7 +95,7 @@
       "summary": "반도체 장비 기업 Lam Research의 인도 내 실리콘 부품 생산 공장이 현지 당국으로부터 경제특구(SEZ) 지위를 획득했다고 digitimes가 보도했습니다. 이번 SEZ 지정은 Lam Research가 인도 현지에 구축 중인 실리콘 부품 제조 거점의 운영 및 세제·통관 등 제도적 기반이 마련되었음을 의미합니다. 글로벌 반도체 장비 공급망이 북미·동아시아 중심에서 인도로 다변화되는 흐름 속에서 현지 부품 조달 역량을 강화하려는 행보로 풀이됩니다.",
       "takeaway": "글로벌 전공정 장비 기업들의 인도 내 부품 제조 거점 확보가 제도적 지원과 맞물려 공급망 다변화로 이어지고 있습니다.",
       "source_name": "digitimes",
-      "source_url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNeHd2VXRxM2VxRlBGU0ltVmxiU2Yxalk0aEdHUmxlWXEwX0tmUGhwemVtM0xNLW1aREdUNXRvTjBlY1hPV0JncWhnU3REM2VpaUx2Nnp5LXFsVVNCUEVrNm1FXzVPMlJkbV9OTTA1VEpHdjl0SnBlYnQycThUa1dlaTY5VXVDSmlBMlJNT1FkU2xRUFBHdmF2YWFQSldZZw?oc=5",
+      "source_url": "https://www.digitimes.com/news/a20261229VL200/lam-research-silicon-plant-equipment-karnataka.html",
       "is_followup": false
     },
     {
@@ -109,7 +109,7 @@
       "summary": "SK하이닉스가 차세대 고대역폭메모리인 HBM4E의 개발을 완료하고 본격적인 양산에 돌입했다고 공식 발표했습니다. 이번 발표는 기존에 전해졌던 조기 양산 추진 소식에 이어 실제 개발 완료와 양산 개시를 공식화한 것입니다. SK하이닉스는 HBM4E 양산을 통해 차세대 인공지능 반도체 시장에서 요구되는 고성능 메모리 공급 역량을 한층 강화하게 되었습니다.",
       "takeaway": "SK하이닉스의 HBM4E 공식 양산 개시로 글로벌 인공지능 가속기용 차세대 메모리 공급망 경쟁이 본격화될 전망입니다.",
       "source_name": "SK hynix",
-      "source_url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9JVEFLWVhOS0xuMlUxU01Hc1NhVzZFZnNZMThmMmJwb2NtazBRQkJzVXRVVk53eVV5NnJKcmV1dFN0Z3NrQnR5clRIeGJuSmRiT3NHbVRja05FQTZZS1BoQ3d3?oc=5",
+      "source_url": "https://news.skhynix.com/en/mass-production-hbm4e-1/",
       "is_followup": false
     },
     {
@@ -123,7 +123,7 @@
       "summary": "싱가포르 정부가 NVIDIA의 AI 가속기를 무단으로 전송한 혐의로 현지 기업 메가스피드(Megaspeed)를 기소했습니다. 해당 사건은 미국 정부의 반도체 수출 통제 지침을 우회하여 칩을 공급하려는 시도와 관련이 있는 것으로 알려졌습니다. 현재 싱가포르 당국은 관련 거래 내역과 유통 경로를 정밀 조사하고 있습니다. 이번 조치는 글로벌 공급망 내의 수출 규제 준수 감시가 더욱 강화되는 추세임을 시사합니다.",
       "takeaway": "미국 수출 규제의 우회 경로로 지목된 싱가포르 내 유통망에 대한 법적 제재가 본격화되었습니다.",
       "source_name": "Financial Times",
-      "source_url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQRDQwRWx1YjQyNjA0MmN4Y2JBbmtiWl9aam9PZzlCOUg1Rjc1NzNpS3M0U1VYTEVWV2s4cDdjUXRHclUtOG96N1NGVjAwNFJTRmcwYkVXNmREb0t2Y1A2cFF5SFB4eHI1d0VDa2hxR3Q0RFFLdERNNUJVVzN1WVVmWXVQcHc?oc=5",
+      "source_url": "https://www.ft.com/content/505f737a-3daa-4140-83c4-b9749207d811?syn-25a6b1a6=1",
       "is_followup": false
     },
     {
@@ -137,7 +137,7 @@
       "summary": "미국 정부가 중국 메모리 반도체 기업인 CXMT를 미 국방부(Pentagon)의 중국 군사 기업 명단에서 제외했다고 로이터 통신이 보도했습니다. 이번 조치는 공식 공고를 통해 확인된 것으로 전해졌습니다. 기존 14일 이내 다룬 CXMT 관련 소식은 DRAM 시제품 및 HBM3E 수율 관련 내용이었으며, 이번 명단 제외는 규제 지위와 관련된 새로운 사실입니다. 구체적인 제외 사유나 후속 제재 변화 여부는 공고의 추가 내용을 확인해야 합니다.",
       "takeaway": "CXMT의 미 국방부 중국 군사 기업 명단 제외는 글로벌 메모리 반도체 공급망 및 대중국 규제 환경에 영향을 줄 수 있는 사안이므로 후속 공식 조치를 주시해야 합니다.",
       "source_name": "Reuters",
-      "source_url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOUXFnSzlNNDFHM3p1WWEzd28tNlFRQndXX1ItT0YyRHlvTWk2dzhFWTRLN0RnaGRESk9QX0NQbUxwUU0xem83VE52R2JXQkNieWpiQk1CdEVjY0VibVhtbl9pMURVS1NaYXYzT2tESlNnQm92dDJuSGEyUFI2aWFpSmx4b1NqRkVDMHhTMUk0S3lDTkZYRnMyV1F2ajZpUkVfT2hQazVnMFZrd2E3aHZxVjBlSnJmbUF2?oc=5",
+      "source_url": "https://www.reuters.com/technology/us-removes-cxmt-pentagons-list-chinese-military-companies-notice-shows-2026-12-28/",
       "is_followup": false
     },
     {
@@ -151,7 +151,7 @@
       "summary": "연합뉴스 보도에 따르면 내년 고대역폭메모리(HBM) 시장에서 NVIDIA의 수요 비중이 과반을 밑돌 것으로 전망되었습니다. 이에 따라 삼성전자와 SK하이닉스 간의 7세대 HBM 경쟁이 본격화될 것으로 전해졌습니다. 다만 구체적인 기업별 점유율 전망치나 7세대 제품의 세부 양산 일정 및 공급 조건 등은 제공된 요약 정보에 포함되지 않았습니다.",
       "takeaway": "NVIDIA 외 다른 AI 칩 고객사들의 HBM 수요 확대 가능성과 함께, 삼성전자·SK하이닉스의 7세대 HBM 기술 및 공급망 경쟁이 심화될 것으로 예상됩니다.",
       "source_name": "연합뉴스",
-      "source_url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9pU1NJTEhwUkZMdHA5c0ZqTFJ6bWU4R0hrMXQ0UWFZMy1PUENrUzBGV2pfcTlQeGhETDI4MVg0VmxLQ0VuNml4UHVXVEZ1VHZONzJ6NDhsQjA5OUHSAWBBVV95cUxOcWxGNHd0dWZpVDViSWFpMFJvbThGd1hJbVUtdm9MUy1DblQ2UTlIMzdSYmNjbFZHTDIzYlNmNF83bC1TY2dMeWNJVE1IeGlmU2hRN2pHQkpiY2FpYkdDM2c?oc=5",
+      "source_url": "https://www.yna.co.kr/view/AKR20261226042751003",
       "is_followup": false
     },
     {
@@ -165,7 +165,7 @@
       "summary": "전자신문 보도에 따르면 SK하이닉스가 업계 최초로 7세대 고대역폭메모리인 'HBM4E' 8단 제품의 조기 양산에 돌입했습니다. 이번 양산은 차세대 AI 가속기용 메모리 시장에서 선제적인 공급망을 확보하기 위한 행보로 파악됩니다. 다만 보도 제목 외에 구체적인 양산 물량, 수율, 고객사 공급 일정 및 세부 사양은 제공된 기사 정보에서 확인되지 않았습니다.",
       "takeaway": "HBM4E 8단 조기 양산 소식은 SK하이닉스의 차세대 HBM 세대 전환 속도와 시장 선점 전략을 보여주는 지표로, 향후 실제 수율과 고객사 탑재 검증이 관건입니다.",
       "source_name": "전자신문",
-      "source_url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBNU0xQV2MySVlNaHZMQ1VndWV5QS1MVmNnUTl5Y01JS2lmUGc0aVdtcDlVZmxtcEZCdE9Za1RQMXFlQ0pDaFhFam8tUjlKUQ?oc=5",
+      "source_url": "https://www.etnews.com/20261227000005",
       "is_followup": false
     },
     {
@@ -179,7 +179,7 @@
       "summary": "SK하이닉스가 인공지능(AI) 및 반도체 분야에 100억 달러(USD)를 투자할 계획이라고 로이터가 2026년 12월 24일 보도했습니다. 이번 발표는 SK하이닉스가 AI 및 반도체 부문에 대한 대규모 자본 투입 방침을 공식화한 소식입니다. 현재 공개된 기사 요약에는 구체적인 투자 집행 일정이나 세부 공정·설비 항목은 명시되지 않았으며, 추후 공식 공시를 통한 세부 내용 확인이 필요합니다.",
       "takeaway": "AI 및 반도체 부문에 대한 100억 달러 규모의 투자 계획은 향후 메모리 공급망 내 중장기 생산 능력 및 기술 경쟁력 확보 행보로 해석됩니다.",
       "source_name": "Reuters",
-      "source_url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNczZlUjlKajdLaWZrQmN2QXh3WjFLcFM5cnZhQ21vN3pMaEZVbmEyRjBOSGtwWDhsRTRJSmVlTlMyVl9MZEJqUjR3cTBobmhDdXQtelAteG5tcmE3Tm8zc3VEZE9yQjhuNHJ2QjJMbFZ3TVN4YUQ2Qm1JNU45aFJ3MVlkRVZveUFzTVIxRlVxUWNrbC11MnQ2SWtaQTFfUEFheXBSdjVaUQ?oc=5",
+      "source_url": "https://www.reuters.com/technology/sk-hynix-says-it-will-invest-10-billion-ai-semiconductors-2026-12-23/",
       "is_followup": false
     },
     {
@@ -193,7 +193,7 @@
       "summary": "엔비디아(NVIDIA)가 대만으로 수출한 통제 품목의 선적 과정에 대해 자체 조사를 진행하고 있습니다. 이번 조사는 미국의 수출 통제 규정을 준수했는지 확인하기 위한 절차로 알려졌습니다. 업계에서는 이번 사안이 국내 HBM 및 AI 서버 공급망 전반에 영향을 미칠 가능성을 주목하고 있습니다. 현재 구체적인 위반 사항이나 제재 규모는 공식적으로 확인되지 않은 상태입니다.",
       "takeaway": "미국의 수출 규제 강화 기조 속에서 공급망 관리 리스크가 다시 부각되고 있습니다.",
       "source_name": "전자신문",
-      "source_url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFAzZ3g3SWd2Q05pQVFQblNveGlIMlFjX0daS2VDZ2tSTWQ1QXBwOE9XcTY1aEtJWUhVOW5fRlRhcnVkWE5lTjRZSXFvR21NZw?oc=5",
+      "source_url": "https://www.etnews.com/20261223000274",
       "is_followup": false
     },
     {
@@ -207,7 +207,7 @@
       "summary": "Intel이 자사의 AI 가속기 및 그래픽 처리 장치인 Intel GPU D270의 소프트웨어 지원 준비가 완료되었다고 공식 발표했습니다. 이번 발표는 빠르게 변화하고 진화하는 최신 AI 모델 환경에 맞춰 Intel GPU D270의 소프트웨어 호환성과 최적화 수준을 확보했다는 데 의의가 있습니다. 구체적인 칩셋 아키텍처나 세부 성능 수치는 공개되지 않았으나, 하드웨어 출시와 함께 소프트웨어 생태계 지원을 강조한 행보로 풀이됩니다.",
       "takeaway": "Intel이 GPU D270의 소프트웨어 준비 완료를 공식화하며 AI 가속기 시장 내 하드웨어와 소프트웨어 통합 경쟁력 확보에 주력하고 있습니다.",
       "source_name": "Intel",
-      "source_url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNUGZ5VHItblkyWm1kQU83QlAtSGo4bTVveVU2Qk5xVUdrNlRVYS1BaFM0ZGIzSE82X3hDT18zcGpONHRMVG00TU9WZ0REQzdoRE1ZX3owVDJBMEcwb2tOZEpza2lNcjcydS1XdWdkTWpIMmlpMEs0b2xvTUtBQ0lDUmRWNmMyVmlkb2tZWjB3UURIRDJnNzR1SjJ1QXVwQjk1bmhUMUZBWWxmSHlPNHRR?oc=5",
+      "source_url": "https://www.intel.com/content/www/us/en/newsroom/news/artificial-intelligence/gpu-d270-frontier-ai-models.html",
       "is_followup": false
     },
     {
@@ -221,7 +221,7 @@
       "summary": "로이터 단독 보도에 따르면 인텔(Intel)이 중국 시장에서 주요 AI 칩 공급 약정을 확보한 것으로 전해졌습니다. 해당 보도는 엔비디아(NVIDIA)가 중국 시장 등에서 어려움을 겪는 가운데 인텔이 대체 수요를 확보했다는 내용을 담고 있습니다. 다만 구체적인 AI 칩 제품명이나 계약 규모, 수출 규제 부합 여부 등은 공개된 요약본에 포함되지 않아 추가 확인이 필요합니다.",
       "takeaway": "미국의 대(對)중국 수출 규제 환경 속에서 엔비디아와 인텔 간 중국 AI 가속기 시장 내 점유율 및 공급망 구도 변화가 주목됩니다.",
       "source_name": "Reuters",
-      "source_url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNOVJ5V09vNHYtNnhyMEFZU0NKUndLcFVJZ2hMUThlVTBoR2NUZV9EeFp2a2JYVjM2eDNQWmcyeGN3SU9wZHF4RjN3aFNpS2tWOUhvc1UyYjEtRTJ2V3J2eXh3bXEzdVpSLWx5QkZYSkxqNWxRNHJiZzc1MEptWVlHVFBPR1kzU0FOeFdramNuYVpRVU5QU291VGJERkVkSGdMSzVlZ3ByazE?oc=5",
+      "source_url": "https://www.reuters.com/world/china/intel-wins-major-china-ai-chip-commitments-nvidia-falters-2026-12-22/",
       "is_followup": false
     },
     {
@@ -235,7 +235,7 @@
       "summary": "마이크론(Micron)이 고대역폭메모리(HBM)의 발열 문제를 해결하기 위해 실리콘카바이드(SiC)를 활용하는 방안을 꺼내 들었다고 전자신문이 보도했습니다. HBM은 다수의 D램을 수직으로 적층하는 구조적 특성상 고성능 연산 과정에서 열 제어 기술이 핵심 경쟁력으로 꼽힙니다. 이번 보도는 열전도율이 우수한 SiC 소재를 HBM 방열 및 패키징 구조에 접목하려는 시도로 풀이됩니다. 다만 구체적인 양산 적용 시점과 수율 확보 여부는 향후 공식 발표 및 검증을 통해 확인되어야 합니다.",
       "takeaway": "HBM 고단 적층 경쟁이 심화됨에 따라 SiC 등 차세대 방열 소재 및 첨단 패키징 기술이 메모리 공급망의 주요 차별화 요소로 부상하고 있습니다.",
       "source_name": "전자신문",
-      "source_url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9UV1lyNTBaY0h5Q3BpcFVLX3FoX1NMa2luajdmZWZoLTFZU254X3Z6NTF0cFlfYlc4cDcxWHpzVVVLNlAzUWNXYmxyazhsQQ?oc=5",
+      "source_url": "https://www.etnews.com/20261220000012",
       "is_followup": false
     },
     {
@@ -249,7 +249,7 @@
       "summary": "국제 신용평가사 S&P가 엔비디아(NVIDIA)의 신용등급을 한 단계 하향 조정했다고 로이터가 2026년 12월 22일 보도했습니다. 이번 등급 조정은 지배구조(governance) 관련 우려와 수출 규제 관련 조사(export scrutiny)가 진행되는 가운데 이루어졌습니다. 구체적인 변경 전후 등급 수치나 추가 재무 전망치는 공개된 요약본에 명시되지 않았습니다.",
       "takeaway": "수출 규제 조사가 글로벌 AI 칩 선도 기업의 신용평가와 재무·규제 리스크 요인으로 직접 연결되고 있음을 보여줍니다.",
       "source_name": "Reuters",
-      "source_url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNTHY0MV9sMHRpdVFMSUtKWl92cnpqSjJmc1dLVHVGN1dhLUNNNEpqMEY1eWxKaHowb3IwOW1Ha3lhQXVuUUp2LWpseHRHRVdlNDY2NUotX29YU0UtVlRTaHI1Zm1TR01uNkR0b2RESEF6ZG1hNWJrX1JSc2JNd1JPLTFPdGs?oc=5",
+      "source_url": "https://www.reuters.com/technology/sp-downgrades-nvidia-rating-aa--2026-12-22/",
       "is_followup": false
     },
     {
@@ -263,7 +263,7 @@
       "summary": "네덜란드 반도체 장비 기업 ASML이 미국의 새로운 수출 규제로 인해 글로벌 반도체 공급 부족이 악화될 수 있다고 경고했다고 블룸버그(Bloomberg)가 2026년 12월 22일 보도했습니다. 이는 미국 의회에서 ASML의 반도체 제조 장비를 겨냥한 대중국 규제 법안이 통과된 시점과 맞물려 나온 입장으로 파악됩니다. 다만 ASML이 구체적으로 언급한 피해 규모나 장비 출하 지연 수치 등은 요약본에 공개되지 않았습니다.",
       "takeaway": "핵심 장비 공급사의 수출 통제 우려 제기는 글로벌 파운드리 및 메모리 설비투자 일정 전반의 불확실성 요인으로 작용할 수 있습니다.",
       "source_name": "Bloomberg",
-      "source_url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQUWVSV25hQXRLWURZdk5GUUZETGVxdFplbDRlZXV3dy0yd0JpTm5IcjAzcUFKYzBaQzJfYy1PaG9lOHFZaEhuVjNiOUp3YTVUMUkxYjQ5ekROTU1NSGpxMDdhMW5sUlF0U05fQnlDODdoQmpuNG5nYkNqdDE0aWRMdkRxaEoxampCbFBPN0VCX0JCMUxNZ2RvVGFHQnMydFktVm1EZHVtMVFId2U0aXlLZjJSc1M?oc=5",
+      "source_url": "https://www.bloomberg.com/news/articles/2026-12-21/eu-expresses-dismay-over-us-chip-curb-vote-vows-to-seeks-relief",
       "is_followup": false
     },
     {
@@ -277,7 +277,7 @@
       "summary": "TSMC가 커패시터리스(Capacitorless) 설계와 수직 적층(Vertical Stacking) 기술을 활용해 3D 메모리 파운드리 역할을 수행하는 방안을 모색하고 있다고 TrendForce가 보도했습니다. 기존 로직 반도체 위탁생산에 집중해 온 TSMC가 차세대 3D 메모리 공정 영역으로 파운드리 사업 외연을 넓히려는 시도로 해석됩니다. 다만 현재는 기술 탐색 단계로 보도된 만큼, 실제 고객사 수주나 양산 적용까지는 추가적인 기술 검증과 공정 개발이 남아 있습니다.",
       "takeaway": "TSMC가 3D 메모리 파운드리 가능성을 타진하면서 향후 로직과 메모리를 아우르는 첨단 패키징 및 적층 공정 경쟁이 한층 심화될 전망입니다.",
       "source_name": "TrendForce",
-      "source_url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPRUtTc3hmazQxY2lTa0R5bERmTHZ2TXg4YW5lVGpwYjBROVZHR01pbU53eXhrU1ZtR3d3eDdXQWd3ZVZtV195d3BZZ1QyUzdWM0ExU3BfYmZjTmYzdm9fS2ZsVEwybFZkWXFRZUZjVWpqbVpxUERITUp0Z1lBUkpUbjBjbE43akpxYXdEMUVnLWZuWUk4OThNVUNEWWJZMDhxZU1jdFdRd0c1RkMtcXhndW1LNlgzZm1uMGU2S2NpenB0Rlp3ZTJRVUYyVjhibUFjOGEtTlduQm1xZ0Y4RGZZN3Fn?oc=5",
+      "source_url": "https://www.trendforce.com/news/2026/12/21/news-tsmc-reportedly-explores-3d-memory-foundry-role-through-capacitorless-designs-and-vertical-stacking/",
       "is_followup": false
     },
     {
@@ -291,7 +291,7 @@
       "summary": "삼성전자가 내년 고대역폭메모리(HBM) 시장에서 출하량 기준 점유율 40%를 기록하며 1위에 오를 것이라는 전망이 나왔다고 연합뉴스가 보도했습니다. 글로벌 AI 가속기 수요 확대 속에서 HBM 출하량 비중은 메모리 반도체 기업들의 핵심 실적 지표로 작용하고 있습니다. 이번 수치는 내년 시장 판도에 대한 전망치로, 실제 점유율 달성은 주요 고객사 공급 확대와 선단 공정 수율 안정화에 달려 있습니다. 향후 경쟁사들의 증설 속도와 차세대 HBM 제품 양산 일정에 따라 시장 구도는 변동될 수 있습니다.",
       "takeaway": "HBM 출하량 1위 전망이 현실화되기 위해서는 차세대 제품 품질 인증 및 대규모 양산 수율 확보가 관건입니다.",
       "source_name": "연합뉴스",
-      "source_url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBnWmJiVWJpTDlsQUhUeV9VMmkwRk96a083cnZ2SXNlaFNoLWtIbWxkMG9PcmF6aGFwOERnV0pERjhodVhuZjQ1ZnZnME9tZG1TWUtEZUZ0dlljVlNoMF9hadIBYEFVX3lxTFBnWmJiVWJpTDlsQUhUeV9VMmkwRk96a083cnZ2SXNlaFNoLWtIbWxkMG9PcmF6aGFwOERnV0pERjhodVhuZjQ1ZnZnME9tZG1TWUtEZUZ0dlljVlNoMF9haQ?oc=5",
+      "source_url": "https://www.yna.co.kr/amp/view/AKR20261221071200003",
       "is_followup": false
     },
     {
@@ -305,7 +305,7 @@
       "summary": "삼성전자와 SK하이닉스가 2027년 반도체 제조 장비 인도 지연을 방지하기 위해 질량유량제어기(MFC) 부품 확보에 직접 나선 것으로 나타났습니다. 식각 및 증착 공정에 필수적인 가스 제어 부품 공급 부족이 예상되면서 주요 전공정 장비 공급망 차질 우려가 커졌습니다. 이에 양사는 장비 제조사와의 긴밀한 조율을 통해 핵심 부품의 선제적 물량 확보에 착수했습니다.",
       "takeaway": "핵심 서브컴포넌트 수급난에 대비한 메모리 제조사의 직접적인 공급망 개입이 장비 인도 일정 유지에 결정적 역할을 할 것으로 평가됩니다.",
       "source_name": "TrendForce",
-      "source_url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxQLXhkdzZuWjE2TXBFaTdURFh6VjREaXdjbjFXckpfOThBX2F3SW5nNmIzejJmZ2JJYUlCUi1LaEswNGpXUWN5bEhOeTFmUXRwcGJVZ1NJLXVJZm4tX2tmWFhBODlfemRXeWpmdVJUN3RHdTJTdDEzVHRMb3ZFZk1ncWowRU1TQVFaS3Uyd0ZVbnZLTjAyVHFTdXJ3TFAxbWlJOWpTWk5SdDVxeVFmSEFRaGpRbS15a003WGNSUmp2blA2alBwWDJ2Z1Z3NzRDUkszLXhhTGJ2bHZnQU9fTmUtTEIzYWwzQjR6a2ZwYXRiVUdYbUE?oc=5",
+      "source_url": "https://www.trendforce.com/news/2026/12/21/news-samsung-sk-hynix-reportedly-step-in-to-source-mfcs-as-component-shortages-may-delay-chip-tool-deliveries-in-2027/",
       "is_followup": false
     },
     {
@@ -333,7 +333,7 @@
       "summary": "TSMC가 미국 텍사스주에 첨단 반도체 제조 팹을 건설하고 운영할 계획이라고 공식 발표하였습니다. 이번 투자는 미국 내 선단 공정 생산 능력을 확보하여 글로벌 공급망 안정성을 높이는 것을 목표로 하고 있습니다. 텍사스 팹을 통해 최신 공정 기술이 적용된 칩 생산이 가능해질 전망입니다. 구체적인 가동 시점과 투자 규모에 대한 세부 사항이 포함되었습니다.",
       "takeaway": "미국 내 선단 공정 생산 거점 확보를 통해 지정학적 리스크를 분산하고 고객사 대응력을 강화하는 전략으로 분석됩니다.",
       "source_name": "TSMC",
-      "source_url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE81dGMzcHkwTnZHX2w0SzlOUV9vRVprMHpINlJiRGNlQkthZDlKZFVsYjZUdHRXZDJUbkhqdWZDczY0OVFvR0JMNXFISjRPZw?oc=5",
+      "source_url": "https://pr.tsmc.com/english/news/3364",
       "is_followup": false
     },
     {
@@ -347,7 +347,7 @@
       "summary": "SK하이닉스는 국제전자소자학회(IEDM 2026)에서 소자와 AI 시스템을 연계하는 차세대 HBM STCO(System Technology Co-Optimization) 플랫폼을 공개했습니다. 회사는 AI 서비스 유형에 따라 요구되는 최적 메모리 설루션이 다르다는 점에 착안하여 해당 플랫폼을 제시했습니다. 이번 발표는 메모리 소자 단위의 설계를 넘어 전체 AI 시스템 아키텍처와의 통합 최적화를 강화하려는 기술 방향성을 보여줍니다.",
       "takeaway": "AI 가속기 환경에서 메모리와 시스템 간 공동 최적화가 차세대 HBM 경쟁력의 핵심 변수로 부상하고 있습니다.",
       "source_name": "SK hynix",
-      "source_url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5vRmg2WUdBV3ZscmJubFZKbnFCdDZ6NTIyR3NnLWYyQjZNT2pMclVUQWVTMVlSM2lVZTQzWFl2TEszX3lhdjFiLWE1Y1VRVHlDaEtveEc3QzBaaGZnV1E0?oc=5",
+      "source_url": "https://news.skhynix.com/en/hbm-stco-in-iedm-2026/",
       "is_followup": false
     },
     {
@@ -361,7 +361,7 @@
       "summary": "삼성전자가 미국 텍사스주 반도체 투자 규모를 181조원으로 확대하고 공장 3곳을 추가로 건설한다는 소식이 연합뉴스를 통해 보도되었습니다. 이는 기존 텍사스 파운드리 거점을 중심으로 북미 생산 인프라를 대폭 확충하는 움직임입니다. 글로벌 AI 및 선단 공정 수요에 대응하기 위한 중장기 설비투자 전략의 일환으로 풀이됩니다.",
       "takeaway": "북미 내 대규모 파운드리 생산 거점 확대로 글로벌 선단 공정 공급망 재편과 현지화 속도가 빨라질 전망입니다.",
       "source_name": "연합뉴스",
-      "source_url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5JQTdmUGg1S1dwVVBxZjE0cHhoQ3dhWm8zQnNsekU2TjZtZHpONDRJVHlPUmFvZmpWTXlaY2pTdlZaeFBsbWtlRFFiRnZKTnFST1NmV3gyTkNqQm_SAWBBVV95cUxPQ0xtTlJ1SWlQcGhIUldLUGdwcF9wQUlLZzBXVllQN29kVTRvNFR3VEw5VDhaRmxka3hTMUJpYldsVzFFaVY3M28yVU05M2RFOXlibGREamtkWi11b0Vld0Q?oc=5",
+      "source_url": "https://www.yna.co.kr/view/AKR20261217004000075",
       "is_followup": false
     },
     {
@@ -375,7 +375,7 @@
       "summary": "마이크론이 미국 뉴욕주에 첨단 패키징 사이트를 구축하기 위해 250억 달러를 투자할 계획이라고 밝혔습니다. 이번 투자는 고대역폭 메모리(HBM)를 포함한 AI 메모리 솔루션의 생산 능력을 확대하고 미국 내 공급망 안정성을 강화하는 것을 목표로 하고 있습니다. 해당 시설에서는 차세대 메모리 패키징 기술이 적용되어 AI 가속기용 고성능 메모리 공급에 대응할 예정입니다. 이는 미국 정부의 반도체법(CHIPS Act) 보조금 혜택과 연계된 대규모 설비투자 전략의 일환으로 보도되었습니다.",
       "takeaway": "미국 내 첨단 패키징 생태계 구축을 통해 AI 메모리 공급망의 지리적 리스크를 낮추고 HBM 생산 경쟁력을 확보하려는 전략입니다.",
       "source_name": "WSJ",
-      "source_url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPN1Nzamd4VGdLLVZmcFM2UHZIR2ZZeVYxekNseU0tdkEzdTBmU3ozckxpemUwU2pGMjRMZ19VMlRmVERCUDBSb1Zzem5GUUlmaTcwaFFSTUJTRHV1SmZkdG1zdWJFZjR0WEVJU1RldzE3LVQ2d0FoYVBBX3BZRkRBbG13cVR0eVB4Y3lwamx1Z1c1UFZqZkE?oc=5",
+      "source_url": "https://www.wsj.com/tech/micron-to-invest-25b-in-advanced-packing-site-in-new-york-64348149",
       "is_followup": false
     },
     {
@@ -389,7 +389,7 @@
       "summary": "TSMC가 미국 텍사스주에 226억 달러를 투자하여 새로운 반도체 칩 캠퍼스를 조성하기로 결정했습니다. 이번 투자는 텍사스주 주지사의 발표를 통해 공식화되었으며, 대규모 생산 시설 확충을 통한 북미 지역의 공급망 강화 전략의 일환입니다. 해당 캠퍼스는 첨단 공정의 칩 생산을 담당하며 지역 경제 활성화와 고용 창출에 기여할 예정입니다.",
       "takeaway": "TSMC의 대규모 미국 내 설비투자를 통해 글로벌 파운드리 공급망의 지리적 다변화와 안정성이 강화될 전망입니다.",
       "source_name": "Reuters",
-      "source_url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQTWhDQ0lzWEVKbF9GejJNQ1hCVEFzRk5HbWp5cDByVzFac3p4ejExWGdzSmJvbXdyVS1idnlnM2g5ODE2bWR2b2NoMzFQelBWV2huNGpMTDV5QXJ3UEl1M1Z1VjhUczd2ODZIeVI3WGdnWi1SeTByVFdhYTVoaXkzQ01vb2ZqbWp6ZUVBNHdqS3FIYVJGSTMxaUJzU09ta2lDdkpKbEt2SlRNd2lpNmx3X0RuNA?oc=5",
+      "source_url": "https://www.reuters.com/world/asia-pacific/tsmc-picks-texas-new-226-billion-chip-campus-governor-says-2026-12-16/",
       "is_followup": false
     },
     {
@@ -403,7 +403,7 @@
       "summary": "Micron이 Apple과 85억 달러 규모의 미국산 메모리 칩 공급 계약을 체결하며 파트너십을 확대했습니다. 이번 계약은 미국 내에서 생산된 메모리 솔루션을 Apple 기기에 탑재하는 것을 골자로 하며, 공급망의 현지화와 안정적인 부품 수급을 목표로 합니다. 양사는 이번 협력을 통해 차세대 메모리 기술의 적용과 생산 효율성을 높일 계획입니다.",
       "takeaway": "미국 내 메모리 생산 기반을 갖춘 Micron이 주요 고객사인 Apple의 대규모 수주를 통해 시장 경쟁력을 확보했습니다.",
       "source_name": "Reuters",
-      "source_url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQTE9MR1dLNUFDN2xOWlVQMTRMdld6a25TcTZjaDRldkhJWGxCaDBGcWpaeEloc0tsbnVURDA1VXVNVnhMb2xfQ3VLQVIzMmVQamxYbkttTk5yWmRRTk5KMjdHWXNvMVpSWTBtTnotOVF3UVR6elhnLUl6TmlOTmRON1FsaTlJSG9nQjk0SEExQmZrUEt2OWFlcjdncHh0dHdVdFpRblpyV2ZvaGVyZWl6TkJ0N3NWdw?oc=5",
+      "source_url": "https://www.reuters.com/business/retail-consumer/micron-apple-sign-85-billion-deal-us-made-memory-chips-2026-12-16/",
       "is_followup": false
     },
     {
@@ -417,7 +417,7 @@
       "summary": "지디넷코리아 보도에 따르면 한국과 미국 반도체 업계가 차세대 HBM 패키징의 핵심 공정인 하이브리드 본딩을 두고 서로 다른 도입 전략을 검토하고 있는 것으로 전해졌습니다. 하이브리드 본딩은 칩과 칩을 범프 없이 직접 접합해 전력 효율과 발열 특성을 개선하는 첨단 패키징 기술입니다. 메모리 적층 단수가 높아질수록 해당 공정의 중요성이 커지고 있으나, 초기 투자 비용과 수율 확보 등 양산 검증 과제가 남아 있는 상황입니다. 양국 주요 기업들의 공정 채택 시점과 방식에 따라 향후 HBM 공급망과 패키징 장비 수요의 방향이 달라질 수 있다는 분석이 제기됩니다.",
       "takeaway": "차세대 HBM의 하이브리드 본딩 도입 전략 차이는 향후 패키징 장비 수주와 메모리 제조사별 공정 경쟁력에 직접적인 영향을 미칠 전망입니다.",
       "source_name": "ZDNet Korea",
-      "source_url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1TQm1rMlltdE5IeHhDWVpub2prYkF2RFZhbXZPN05ZVEhEQVUwX1lUUzZaN0EzUWVhNEp3UG1Gb09GaU5kNVo0WW1PU1NZV3ZZNlNtZmJR?oc=5",
+      "source_url": "https://zdnet.co.kr/view/?no=20261216103312",
       "is_followup": false
     },
     {
@@ -431,7 +431,7 @@
       "summary": "Broadcom이 SpaceX와 협력하여 자체 AI 칩을 개발하고 있다는 소식이 전해졌습니다. 이번 협력은 SpaceX의 인공지능 연산 요구량을 충족하기 위한 맞춤형 ASIC 설계를 중심으로 진행되고 있습니다. Broadcom의 물리적 계층(PHY) 기술과 고속 인터페이스 솔루션이 개발 과정에 활용될 예정입니다. 다만 해당 내용은 소식통을 통해 알려진 단계로 공식적인 확인은 남아 있습니다.",
       "takeaway": "빅테크 기업들의 맞춤형 AI 가속기 도입 추세가 우주 항공 및 위성 통신 분야로 확대되고 있음을 시사합니다.",
       "source_name": "Reuters",
-      "source_url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQdFFINHVCZm4zcDFHbHc1UjQ5a1lrNDRVLXZXbHlzc0RQaXhNMWxVV3k2TVZIMFdWRi15aXl2dkNKa0V4U21heEZCZUpXNjg5MS1LdE1RTm5nVDVycENWY196N0NEUkcxVzhTVXlIMHZ4RlZvaWQwdmdOVl90Q0JxZGlGQTlTLWR3SW5mdFhEVzVJWndjaGkwdnFNMHAxYm1SQkdSYXJhcDdZR0ZSbVdwRWpUb0tfRVdPZ1Aw?oc=5",
+      "source_url": "https://www.reuters.com/business/media-telecom/spacex-developing-in-house-ai-chip-with-broadcom-sources-say-2026-12-16/",
       "is_followup": false
     },
     {
@@ -445,7 +445,7 @@
       "summary": "NVIDIA가 미국 수출 규정을 충족하는 일부 AI 칩의 중국향 출하를 중단했다고 로이터통신이 소식통을 인용해 보도했습니다. 이번 조치는 기존 대미 수출 규제 기준을 통과한 제품군까지 출하 중단 대상에 포함되었다는 점에서 공급망의 불확실성을 보여줍니다. 구체적인 중단 대상 칩셋명과 시행 기간, 기업 공식 입장 등은 추가 확인이 필요한 상태입니다.",
       "takeaway": "규정 충족 제품의 출하까지 위축될 경우 중국향 AI 가속기 공급망과 관련 고객사의 조달 계획에 변수가 생길 수 있습니다.",
       "source_name": "Reuters",
-      "source_url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNNmRoMWVWS1JkVGpidHRvV2FVclBnbktER1FTdUJkMXZGNlI0bDdFWExqRkZoSmUxR3RkNEJwaTEzUkNKenZzbEk4eTA1LTNFbUZSYTlLcHZkS2ZoLWhDbG1WSzE2QnVEeXNTb1ltXzdhOEZxRUNJRENkMTZnbGJiZ01icjZlR0dDdmhXeTgwRDUzWmwxc1I0ZjJsTmtZMVhHTm1WWDEzUkRSaTUwcThrME5aSEh1MVFfQlhwVTF0dmNPb3lr?oc=5",
+      "source_url": "https://www.reuters.com/world/china/nvidia-halts-china-shipments-ai-chips-that-comply-with-us-export-rules-sources-2026-12-15/",
       "is_followup": false
     },
     {
@@ -459,7 +459,7 @@
       "summary": "Broadcom이 강력한 AI 칩 수요에 힘입어 2027 회계연도의 AI 관련 매출 전망치를 상향 조정하였습니다. 이번 전망치 상향은 AI 가속기와 맞춤형 ASIC 설계 수요의 지속적인 증가세가 반영된 결과입니다. 시장의 기대치를 상회하는 성장이 예상됨에 따라 AI 인프라 구축을 위한 기업들의 투자가 가속화되고 있는 것으로 분석됩니다.",
       "takeaway": "AI 맞춤형 칩 시장의 성장세가 가속화되며 Broadcom의 실적 성장이 기대됩니다.",
       "source_name": "Reuters",
-      "source_url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQMW5fSF8xNjdVcFVUTUFKbEhHbUNTNnRWRXNxR3F1NTk4SllBd2Z0T05WMlhPTVMzNDhNNXBQSzVER3hNTXhQNEc3aGpNQjhIRjlwR3BvSFNpLXJ1c1JYc2ZfSGxDU2Q4VnZBUk1pcDBiRXE1c1drSEM5UFhabmRKRDB6YW9ld1VtdUd0T2RWeWxBVWZDcm16M042MGhRWWZSR1Fwc3Z1V1VxdEV5YmFzVA?oc=5",
+      "source_url": "https://www.reuters.com/business/broadcom-forecasts-first-quarter-revenue-above-estimates-ai-demand-2026-12-09/",
       "is_followup": false
     },
     {
@@ -473,7 +473,7 @@
       "summary": "로이터는 니혼게이자이신문 보도를 인용해 SK하이닉스가 일본 내에 반도체 시설을 건설할 계획이라고 전했습니다. 이번 소식은 글로벌 메모리 공급망 다변화와 해외 거점 확대 흐름 속에서 전해졌습니다. 다만 구체적인 투자 규모, 착공 일정, 생산 품목 및 팹 위치 등 세부 사항은 제공된 보도 내용에 포함되지 않아 추가적인 공식 발표 확인이 필요합니다.",
       "takeaway": "SK하이닉스의 일본 거점 추진이 현실화될 경우 메모리 제조 및 소재·장비 공급망 협력이 한층 확대될 것으로 예상됩니다.",
       "source_name": "Reuters",
-      "source_url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPM0JNaFdCaGxnMXRpbzBRbTd6Q1Fpc2ZXanNBNmZ2UTF0bTViYUllckRYWlpCSEZPSWx6WmxQaFRLNzE1NUpGVGwzbk55TER4dG0zdUloc2N6UzBNd2o2aG5fS2VLbVoyWFFfVURNY0NINFdKS3UyQnJPNHNlMUI3SFdzbGRvczlPWDBCZHdwRmVTQzBKTzBRS1RQdjMxeXptbUVEd1pramJKZHZ4SzFuc2tKbw?oc=5",
+      "source_url": "https://www.reuters.com/world/asia-pacific/sk-hynix-build-semiconductor-facility-japan-nikkei-reports-2026-12-14/",
       "is_followup": false
     },
     {
@@ -487,7 +487,7 @@
       "summary": "Intel이 글로벌 첨단 패키징 역량 확대를 추진하는 가운데 말레이시아 페낭 공장을 내년 1월에 개소할 예정이라고 TrendForce가 보도했습니다. 이번 개소는 Intel이 전 세계적으로 전개하고 있는 첨단 패키징 생산 거점 강화 전략의 일환으로 전해졌습니다. 다만 제공된 보도 내용만으로는 구체적인 설비 투자 규모나 초기 양산 일정, 적용 패키징 공정 등 세부 사항은 확인되지 않습니다.",
       "takeaway": "Intel의 페낭 거점 개소는 글로벌 첨단 패키징 공급망 다변화 흐름 속에서 향후 후공정 생산 능력 확대로 이어질 가능성이 있습니다.",
       "source_name": "TrendForce",
-      "source_url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPRnFsQzRwd1Bidzc5LTNvSGhuRzRNN1BhTUd1b3ZlMVIwT3FXRk8xZE42VGFTellyUEhsY3hwYjBrNGRsdnZFUWRxY1l4TTlaUzB5a0pxZThPUWhPVUpzdUJfRkc4bjhuazZiU0NUVmh6NERnczdMVTlsWGdHX3Z3Nm1tZEU5cHV5NkE5ejVvdS1pNXgtZ1Jxdmd4LWc5cFk1VnAxclNGTktvcHdqU0t3TW0xLUF1M3BLWjRyM1RQVG10YW9YMFk0Sk5QV2l5d1E?oc=5",
+      "source_url": "https://www.trendforce.com/news/2026/12/11/news-intel-sets-january-opening-for-penang-plant-inside-its-global-advanced-packaging-push/",
       "is_followup": false
     },
     {
@@ -501,7 +501,7 @@
       "summary": "SK하이닉스가 말레이시아에 범용 메모리 패키징 생산 거점 구축을 추진 중인 것으로 보도되었습니다. 전자신문에 따르면 이번 추진은 메모리 후공정 생산 능력을 다변화하고 범용 메모리 패키징 수요에 대응하기 위한 행보로 파악됩니다. 다만 투자 금액, 부지 위치, 구체적인 착공 및 가동 일정 등 세부 사항은 공식 확인되지 않았습니다. 말레이시아는 글로벌 반도체 후공정(OSAT) 및 패키징 생태계가 밀집한 지역으로, 실제 거점 확보 시 공급망 효율화 여부가 주목됩니다.",
       "takeaway": "HBM 중심의 첨단 패키징과 병행해 범용 메모리 후공정 거점을 해외로 다변화하려는 공급망 전략으로 풀이됩니다.",
       "source_name": "전자신문",
-      "source_url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1ja0pEbXBZUXZaLWM2SFlHdjFDWDBHYXNiWUkxNE54VU1UaDgtcXlnSUo5VVM1TGM2Rm9iaV93eE1oUE1mUTg4N044UER0UQ?oc=5",
+      "source_url": "https://www.etnews.com/20261210000504",
       "is_followup": false
     },
     {
@@ -515,7 +515,7 @@
       "summary": "Micron은 업계 최초로 차량용(Automotive-Grade) LPDDR6 메모리 출하를 시작했다고 공식 발표했습니다. 이번 제품은 지능형 엣지 환경에서의 AI 연산 가속을 지원하는 차세대 저전력 메모리로 설계되었습니다. Micron은 투자자 관계(IR) 공식 발표를 통해 차량용 LPDDR6의 최초 출하 사실을 확인하며 관련 시장 공급을 본격화했습니다. 해당 제품의 구체적인 대역폭 수치나 고객사 납품 규모, 향후 양산 확대 일정은 추가 확인이 필요합니다.",
       "takeaway": "차량용 엣지 AI 수요 확대에 맞춰 차세대 LPDDR6 메모리 세대 전환이 본격화되는 신호입니다.",
       "source_name": "Micron Investor Relations",
-      "source_url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxPV1VWZnpHT19PLXZ0a0NHWnJQdzNtMHlwbm1GdFhWYVU2eDdmVnBqa3A5N2NxZlNuOU5adXBEaXluQVFjVmVSOVRHLWJqVVdyOEtiWnNfMmRhUDBhckVndVpCVkMzTVZldzlzNUpVcHBKbkY1WnFHZm9RNWNBbVhPSzRiQTFRZXd3R3dJczdraVN0LXZsZkdwZksyVG9MRlZ1U3Bsa0hqTVJMUFV5RUx5TmZYcks5U0IwaVhuYW1qcEhod05YY0c4UmlmaTU3Q21tRFdWTDNJWEIzUjBJemxwbzM4clM?oc=5",
+      "source_url": "https://investors.micron.com/news/press-release/2026/Micron-First-to-Ship-Automotive-Grade-LPDDR6-Accelerating-AI-at-the-Intelligent-Edge/default.aspx",
       "is_followup": false
     },
     {
@@ -529,7 +529,7 @@
       "summary": "TSMC가 11월 매출액이 인공지능(AI) 수요의 지속적인 강세에 힘입어 전년 동기 대비 63.5% 증가했다는 실적 지표를 발표했습니다. 이는 AI 가속기 및 선단 공정 칩셋의 주문량이 대폭적으로 확대된 결과로 분석됩니다. 전 세계적인 AI 인프라 확충으로 인해 고성능 컴퓨팅(HPC) 시장의 성장이 가속화되고 있습니다. TSMC의 매출 성장은 AI 칩 설계사들의 주문량 증가가 실질적인 매출액으로 연결되고 있음을 보여줍니다.",
       "takeaway": "AI 가속기 수요의 폭발적인 증가가 TSMC의 매출 성장을 강력하게 견인하고 있습니다.",
       "source_name": "Reuters",
-      "source_url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPLW95SaTlucmtqb203V0lfXzJDXzRPVVR0bTVpZHBzcUl3ZVNfZHFjQkF2a2Y0MjVzUHZubUNBb2RwYUVadnJ3eTNEQmt6RWMweFI2TTNRLTM1UHNCRFVpcGp5eWRWcUZTZUQ1bkg0am5VWWk0LUpBcTRXWThXYmdCeTgyMjhnaVBTWmJNRklGUXN3RDdYYTZKcw?oc=5",
+      "source_url": "https://www.reuters.com/world/china/tsmcs-november-revenue-jumps-635-yy-ai-demand-2026-12-10/",
       "is_followup": false
     },
     {
@@ -543,7 +543,7 @@
       "summary": "SK하이닉스가 말레이시아에 반도체 칩의 후공정(Back-end) 처리 시설 구축을 검토하고 있습니다. 이번 시설 구축 검토는 글로벌 공급망 다변화와 후공정 역량 강화를 위한 전략적 판단으로 보입니다. 말레이시아는 전통적으로 반도체 패키징 및 테스트로 유명한 클러스터가 생겨나 있어 인프라 활용도가 높습니다. 최종 결정은 내부적으로 검토 중이며 구체적인 투자 금액이나 규모는 아직 공개되지 않았습니다.",
       "takeaway": "SK하이닉스가 글로벌 후공정 거점 확보를 통해 공급망 안정성과 패키징 역량을 강화하려 합니다.",
       "source_name": "Reuters",
-      "source_url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPRk9KSndGV2thX1MxWWZBMEhHNmM3Q0UyZ1FUTU1GNTdFc1pwaFRiUXliRTNHTVdTd2F1Y0xBNkpGbzBvMnh4U1YxdFZIUGlEUHU5UXdKdmhpVUd0Mm1wQkx0Q0dWYkEzcjhfXzZzMkdNV19ySVRlcjNKTk8xVzdUTFlUaFhyaWZkZmlZWWRyMmc5OE5NVmdFS0Q4WjdSWnZrMHI3aHRDN18xcVo2VGpLV05wZFN5cHlXTENJOTJJZlpVb2RUeUtkeA?oc=5",
+      "source_url": "https://www.reuters.com/world/asia-pacific/south-koreas-sk-hynix-considers-chip-back-end-processing-facility-malaysia-2026-12-10/",
       "is_followup": false
     },
     {
@@ -557,7 +557,7 @@
       "summary": "인텔이 차세대 첨단 패키징 기술인 'EMIB-T'를 도입하여 파운드리 서비스의 생산성과 고객사 확보를 확대하고자 합니다. 이 기술은 기존 EMIB(Embedded Multi-die Interconnect Bridge) 기술을 개선하여 칩렛(Chiplet) 칩셋 간의 연결성과 효율성을 높이는 데 집중하고 있습니다. 이를 통해 인텔은 외부 고객사의 다양한 설계 요구사항을 충족시키고 파운드리 시장에서의 경쟁력을 강화하겠다는 전략입니다.",
       "takeaway": "인텔이 첨단 패키징 솔루션을 통해 파운드리 생태계의 고객사 유치 경쟁력을 높이려는 시도입니다.",
       "source_name": "전자신문",
-      "source_url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1qZ0lXcDhGZTYwa0RERzc2WXVqUDBkNUtOVmtXd3hlQUFwcmVqY1J1eklRSkFPWW9CelM5SEtVSkRuV2IxcUxLVnhnY0lyQQ?oc=5",
+      "source_url": "https://www.etnews.com/20261209000086",
       "is_followup": false
     },
     {
@@ -571,7 +571,7 @@
       "summary": "Broadcom이 AI 수요에 따른 매출 확대에 힘입어 200억 달러 규모의 자사주 매입 승인을 받았다고 WSJ가 보도했습니다. AI 인프라 투자가 지속되면서 관련 반도체 매출이 실적 성장을 뒷받침하고 있는 것으로 나타났습니다. 다만 보도 초록에는 세부 매출액 수치나 AI 가속기·네트워킹 부문별 성장률, 자사주 매입 집행 기간은 구체적으로 명시되지 않았습니다. 이번 자사주 매입 승인은 AI 수요 확대를 배경으로 한 Broadcom의 주주환원 정책 강화로 확인됩니다.",
       "takeaway": "AI 수요가 Broadcom의 매출 성장과 대규모 자사주 매입 여력으로 이어지며 반도체 업황 내 수익성 격차를 시사합니다.",
       "source_name": "WSJ",
-      "source_url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPdDhYX0JsYWdSVUkxNVRpM3huZHNoc21tc1BDLW5jRGlSdl9rSmxNOGJUMDZlM0tSeDBIUW90ajJROUswdW9zdjh5Wk1YMW1ERWt0RFBBVnhQY1dLb2dyVjk0Sk5WeEFFcUFtWElqUm9KSkFBR3M0V3IzWWNmdVFGYXVqS3NVYjM0U3BUSWFqUHI0Rjlpc3FsaEJzQzVuZnhoSTlmWFpROThjY0JjeDVGSTZpOWlmQ2N5Qk8wVF9n?oc=5",
+      "source_url": "https://www.wsj.com/business/earnings/broadcom-gets-20-billion-buyback-authorization-as-ai-demand-boosts-revenue-f6365c16",
       "is_followup": false
     },
     {
@@ -585,7 +585,7 @@
       "summary": "삼성전자가 유럽 반도체 연구기관 아이멕(imec), 노광장비 업체 ASML과 협력해 차세대 노광장비를 활용한 18나노 배선 검증을 진행한 것으로 보도되었습니다. 이번 검증은 초미세 공정 구현에 필수적인 차세대 노광 기술과 배선 패터닝 역량을 점검하기 위한 공동 연구 차원으로 풀이됩니다. 다만 구체적인 양산 적용 시점이나 수율 데이터는 이번 보도에 포함되지 않았습니다.",
       "takeaway": "글로벌 연구기관 및 장비사와의 공동 검증은 삼성전자의 차세대 선단 공정 경쟁력 확보와 공급망 협력 강화를 뒷받침하는 행보입니다.",
       "source_name": "전자신문",
-      "source_url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFByVlp1VDFiQkZhWWpvMVlxUTVvTzVzbFdPdzdjclJWLUZCRkpqTFBucGpIMDd5S1JlSXVxdGN3NGRJYVItRmI0X1d6TXktdw?oc=5",
+      "source_url": "https://www.etnews.com/20261207000270",
       "is_followup": false
     },
     {
@@ -599,7 +599,7 @@
       "summary": "삼성전자 파운드리 사업부와 현대자동차그룹이 차량용 반도체 생산을 위해 2나노 공정 도입을 논의하고 있습니다. 양사는 전장 칩셋의 성능 향상과 전력 효율 최적화를 위해 선단 공정 적용을 확대하는 방안을 검토하고 있습니다. 이번 협력을 통해 현대차의 차세대적으로 설계된 칩의 양산 가능성을 구체화하고 있습니다.",
       "takeaway": "삼성전자 파운드리가 차량용 반도체 시장의 선단 공정 전환을 가속화하며 신규 고객사 확보를 통해 파운드리 가동률을 높일 수 있을 것으로 보입니다.",
       "source_name": "ZDNet Korea",
-      "source_url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1fd1F4N0tkZDdXUUdEZzFlVFp6YzRId3ByUThrQTdhcjI3Q3QyX0FZWDVEdGxON2dsM29jeE9WTGtLVklfVnlLRHdkUGI1LThhZ3cyQkR3?oc=5",
+      "source_url": "https://zdnet.co.kr/view/?no=20261207110331",
       "is_followup": false
     },
     {
@@ -613,7 +613,7 @@
       "summary": "삼성전자가 AI 인프라 투자 수요의 지속적인 증가로 인해 4분기 D램 가격을 전분기 대비 20% 인상했습니다. 고성능 메모리 제품군에 대한 수요가 견조하게 유지되고 있으며, 이는 AI 서버 및 데이터센터 확충으로 인한 영향으로 분석됩니다. 삼성전자는 시장 수요와 제품 믹스 개선을 통해 수익성을 극대화하는 전략을 취하고 있습니다.",
       "takeaway": "AI 가속기 및 서버 인프라 수요가 범용 D램 시장의 가격 상승을 견인하고 있는 것으로 분석됩니다.",
       "source_name": "전자신문",
-      "source_url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1wVHdFOWQtdVdJSDMxX3owVW1ITlJHZXo1cFBhQy12aFJwOUh3QkJRcEVxRVZkWGRkaV96amlWSUs0WkNTME81UVBqbmdMZw?oc=5",
+      "source_url": "https://www.etnews.com/20261207000341",
       "is_followup": false
     },
     {
@@ -627,7 +627,7 @@
       "summary": "중국 CXMT가 HBM3E 제품의 양산을 시작하며 초기 수율 40%를 달성했다는 소식이 보도되었습니다. 해당 제품은 AI 가속기용 고대역폭 메모리로, 중국 내수 시장의 자급률을 높이는 것을 목표로 하고 있습니다. 업계에서는 CXMT의 개발 속도가 기존 주요 메모리 업체의 초기 단계와 비교해 빠르게 진행되고 있다고 평가하고 있습니다.",
       "takeaway": "중국 메모리 기업의 HBM3E 진입으로 인해 글로벌 HBM 공급망의 경쟁 구도가 다변화될 가능성이 있습니다.",
       "source_name": "digitimes",
-      "source_url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPN2tMUzBKUEF0aVA1eFZ4S3hiNnJlYVZMRmIzWHctbGl4RWx2VE45ejgzWnZadnhWQTZPelhjOHRQTXpCV0JsaDR5Y1lIenFKUXB3LXY5UW9FbGVhXy02ZXVvcmxHX3FqMkFwX3c2M3NhZVQxNTVhRUxmNlMwa0ZEWHotYVUwM25OcFE?oc=5",
+      "source_url": "https://www.digitimes.com/news/a20261207VL216/hbm3e-cxmt-sk-hynix-hbm-samsung.html",
       "is_followup": false
     },
     {
@@ -641,7 +641,7 @@
       "summary": "삼성전자가 DS(디바이스솔루션)부문 로직개발팀장에 박진표 부사장을 선임한 것으로 보도되었습니다. 로직개발팀장은 삼성전자의 시스템반도체 및 파운드리 관련 로직 공정·제품 개발을 이끄는 핵심 보직입니다. 이번 인사를 통해 삼성전자 DS부문이 로직 반도체 개발 조직을 정비하고 선단 공정 대응력을 높이려는 것으로 해석됩니다.",
       "takeaway": "핵심 개발 보직 인사는 삼성전자 DS부문의 로직 반도체 기술 개발 방향과 파운드리 경쟁력 회복 노력과 맞물려 주목됩니다.",
       "source_name": "전자신문",
-      "source_url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBlb0tqekplRzZON2pQeDdQU2pLNi1JazAwRktRR2ZudGo5dDJySmVZU055dnh3bWR6bHIyN0g2WDhYR0xGQ1I0RUlfSFZ3Zw?oc=5",
+      "source_url": "https://www.etnews.com/20261206000079",
       "is_followup": false
     },
     {
@@ -655,7 +655,7 @@
       "summary": "TSMC가 도널드 트럼프 대통령의 애리조나 공장 확장 착공식 참석에 맞춰 미국 내 투자를 1,000억 달러 확대하겠다고 밝혔습니다. 로이터 보도에 따르면 이번 발표는 기존 미국 애리조나주 반도체 생산 거점의 확장 행보와 맞물려 이뤄졌습니다. 다만 추가 투자금의 구체적인 연도별 집행 계획이나 세부 공정 노드 배정 등은 이번 요약에 명시되지 않았습니다.",
       "takeaway": "TSMC의 대규모 대미 설비투자 확대는 북미 반도체 제조 공급망 재편과 선단 파운드리 생산 기지 다변화를 가속화할 전망입니다.",
       "source_name": "Reuters",
-      "source_url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNYm5lTTVLMzRxbmZQQXNUSkJQZER0bkRYZktnUFhYcVA4LUpoZXZ5UG1uLUdiaWdQb1RuNTF4bXU4amt5QnBHaHNwakMtZi1xS3pjdnV5MEpZOHNjY1Ztb2lwa0g5d3dvTDI5VkNoX1pvVzN3S1RwSEJTalNaY3VCUDNTNGl3M2cyeS1nQlRwYTliaXNqM3JtcXlOX1N0aWF1blMzNnMyUHdHUDNfc3p3aFdzYUdScnpnaVBJ?oc=5",
+      "source_url": "https://www.reuters.com/legal/government/trump-break-ground-tsmc-arizona-expansion-heart-us-chipmaking-push-2026-12-04/",
       "is_followup": false
     },
     {
@@ -669,7 +669,7 @@
       "summary": "SK하이닉스가 미국 뉴욕주에 검토 중이던 약 60조 원(약 450억 달러) 규모의 낸드플래시 메모리 신규 공장 건설 계획을 백지화한 것으로 알려졌습니다. 당초 미국 상무부의 반도체법(CHIPS Act) 지원 및 인디애나 첨단 패키징 팹과의 시너지를 고려해 대규모 메모리 생산 기지 구축을 검토했으나, 투자 효율성과 고대역폭메모리(HBM) 중심 포트폴리오 집중을 위해 재검토에 들어간 것으로 전해졌습니다. 회사는 기존 인디애나 첨단 패키징 시설과 국내 청주 M15X, 용인 반도체 클러스터 투자에 자원을 우선 배분할 방침입니다.",
       "takeaway": "글로벌 낸드 시장의 구조적 수요 조정 속에 설비투자 우선순위가 차세대 첨단 패키징과 HBM 인프라로 재정렬되고 있습니다.",
       "source_name": "전자신문",
-      "source_url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5WZ08wQmVzamx5M3NLSGlGdkRLR1k5dkpMazZaUW9UakdLUjlJMTdUWllwUmhva3RjcURYSVl1aWduQWduNWRDMjNkN0VzUQ?oc=5",
+      "source_url": "https://www.etnews.com/20261205000039",
       "is_followup": false
     },
     {
@@ -683,7 +683,7 @@
       "summary": "TSMC는 미국 애리조나주 피닉스 사이트의 성공적인 확장과 선단 노드 생산 준비 현황을 공식 발표했습니다. 회사는 현지 4나노미터(N4) 공정 기반 팹(Fab 21)의 시제품 양산 검증 순항과 함께 차세대 3나노미터 및 2나노미터 지원을 위한 제2팹과 제3팹 설비 확충을 차질 없이 진행 중이라고 설명했습니다. 아울러 고객사 및 공급망 파트너들과 긴밀히 협력하여 북미 첨단 제조 인프라를 안정적으로 안착시키겠다고 강조했습니다.",
       "takeaway": "북미 팹의 성공적인 양산 단계 진입을 통해 글로벌 팹리스 고객사들의 선단 파운드리 공급망 리스크 완화가 가속화되고 있습니다.",
       "source_name": "TSMC",
-      "source_url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5tY3FkU01BZFVUSElLcmc5NXRMaU9QMFpCTVU5YU5fdGlJbGFoV1QyVkFjMGVFa1RWdldNQ1VfdmRyWDZ5YTVYNmJKNVJ6dw?oc=5",
+      "source_url": "https://pr.tsmc.com/english/news/3358",
       "is_followup": false
     },
     {
@@ -697,7 +697,7 @@
       "summary": "삼성전자가 차세대 낸드플래시의 생산 원가를 낮추기 위해 실리콘 인터포저를 제외하고 오가닉 기판을 사용하는 새로운 패키징 방식을 도입합니다. 기존의 실리콘 기반 공정보다 비용 효율성이 높으며, 데이터 전송 효율을 유지하면서도 전체적인 제조 비용을 절감하는 것을 목표로 합니다. 이를 통해 고성능 낸드 솔루션의 가격 경쟁력을 확보하고 시장 점유율을 확대하려는 전략입니다.",
       "takeaway": "실리콘 인터포저 대체 기술을 통해 낸드 메모리의 원가 경쟁력을 강화하려는 시도로 보입니다.",
       "source_name": "전자신문",
-      "source_url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFA4cExESlZnUGdfZ09KdmZqbXRDZlRvZmgteVY2bHd0NmZPYU9DZ2hqV19FSEtoaFJWakpwcHMxMFZOQlJhaTExYlVsNFhPZw?oc=5",
+      "source_url": "https://www.etnews.com/20261204000207",
       "is_followup": false
     },
     {
@@ -711,7 +711,7 @@
       "summary": "Intel은 공식 발표를 통해 전문가용 및 AI 워크로드를 위한 신규 워크스테이션 그래픽카드인 Intel Arc Pro B65 Super를 출시했다고 밝혔습니다. 이번 신제품은 기업 및 전문가 환경에서 요구되는 그래픽 처리와 AI 연산 수요에 대응하기 위한 라인업입니다. 제공된 공식 자료에는 구체적인 공정 노드나 세부 사양, 출하 일정 및 가격 정보는 포함되지 않았습니다.",
       "takeaway": "Intel이 워크스테이션용 그래픽카드 라인업을 확장하며 AI 연산 하드웨어 시장 내 제품 포트폴리오를 다변화하고 있습니다.",
       "source_name": "Intel",
-      "source_url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNcldqTy1KUHFmV0pOenJKbjN4dmIybXRlV25NWjVUQ3lySlIxUDFfVm9aay1CT3ZsZ2ZQSTdhVGU1aW9OMnB4MmlMZ0VSUTdmZE42WHRuOHhzZ0xjajdpNlBjdXNWdElOTHBYZVBQUEVKUUNmaHZwUVQ2NUU1SlhvaFBKTVpYVTJNZnBNYVBXVW1iaEROVlhCMnlFWXh3aHNMNWxYTld4ZERLN0dPTWVWeXRjTUY?oc=5",
+      "source_url": "https://www.intel.com/content/www/us/en/newsroom/news/client-computing/arc-pro-b65-super-workstation-graphics.html",
       "is_followup": false
     },
     {
@@ -725,7 +725,7 @@
       "summary": "NVIDIA가 공식 뉴스룸을 통해 SpaceX와 협력하여 'Vera Rubin NVL72' 우주 컴퓨팅 플랫폼을 출시했다고 밝혔습니다. 이번 발표는 NVIDIA의 차세대 Vera Rubin NVL72 하드웨어 아키텍처를 우주 컴퓨팅 환경으로 확장하는 공식 출시 소식입니다. 현재 공개된 공식 발표 요약본 외에 구체적인 칩셋 세부 사양이나 출하 일정, 투자 규모 등은 추가로 확인되지 않았습니다.",
       "takeaway": "NVIDIA가 차세대 Vera Rubin NVL72 플랫폼의 적용 영역을 우주 컴퓨팅 인프라로 확대하며 하드웨어 생태계를 다각화하고 있습니다.",
       "source_name": "NVIDIA Newsroom",
-      "source_url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNVFlnZ21WWjE5R2xDUE9HeW1lVnFGeDNhTTNsdVlSSkEtZFA4MnpqUXdCbktDZzJhSGl1OU1Ia2NLUWxTSXoxSlMzSURHZ3ZGTEhMLUdlWUFEMV8wUEV0YUxZZ1k1UVNLd2ZBaEhKSE5BcE9BdnBld29HbGpRaGdvMWRmODl2ajAxS3NXUm84SllHeXlHa2ZxazBQeEo3dXZGcUtlRW1tb2ZyRC14c1dfWFpxVHExaXRwSTc0?oc=5",
+      "source_url": "https://nvidianews.nvidia.com/news/nvidia-launches-vera-rubin-nvl72-space-computing-platform-in-partnership-with-spacex",
       "is_followup": false
     },
     {
@@ -739,7 +739,7 @@
       "summary": "WSJ 보도에 따르면 Micron의 CEO는 메모리 공급 부족 현상이 2028년까지 이어질 것으로 내다보았습니다. 이번 발언은 글로벌 메모리 시장의 중장기 수급 불균형 가능성에 대한 주요 공급사 경영진의 전망을 담고 있습니다. 다만 제공된 보도 제목 외에 구체적인 공급 부족 품목이나 증설 규모, 수요 전망치는 확인되지 않았습니다.",
       "takeaway": "주요 메모리 제조사 경영진이 2028년까지 공급 부족 지속을 언급함에 따라 중장기 메모리 수급 관리와 설비투자 추이에 관심이 이어질 전망입니다.",
       "source_name": "WSJ",
-      "source_url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNaFJxNkVKNTZPWUpoSmlsam9jTDFrX184M3lsQTlJZGNmck9aYXZ1MkVwVTYzRXN4R010b1I5amRTdUlmaGRVa19xaU9oVEtPYmJDNng5ZDc1MEE3MlN2b3ZhMEJ2LU5pVTY0VXB6dk15RkZRc1BRUjRnWlFPTnQyZ25OOW0wZGViMHRsZERUN0dyZjhF?oc=5",
+      "source_url": "https://www.wsj.com/tech/micron-ceo-still-sees-memory-crunch-lasting-through-2028-01c52749",
       "is_followup": false
     },
     {
@@ -753,7 +753,7 @@
       "summary": "NVIDIA가 파트너사들에게 동남아시아 지역으로의 GPU 출하를 일시적으로 중단해 달라고 요청했다는 소식이 보도되었습니다. 이는 미국 정부의 수출 규제 준수 여부를 검토하고 우회 수출 경로를 차단하기 위한 조치로 풀이됩니다. 현재 규제 대상 국가로의 유입 가능성을 면밀히 점검하고 있는 것으로 알려졌습니다.",
       "takeaway": "미국 정부의 수출 규제 강화에 따라 동남아시아를 통한 AI 칩 우회 수출 경로에 대한 통제가 엄격해질 것으로 보입니다.",
       "source_name": "WSJ",
-      "source_url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOMGFER2Vpbl9JMXo5TFF1MFdQemdLcWFENFE0eGhwRS1pWkVyVTJvMFQ3RnRxUURGSjBxbHVMVVlyYzk0N3ZVU0tfb0tJa3NJREFmSzNmbkVWd0xxdDlvLUlqNzQ1bnBmUExWNWxmVTczRG1UNEQzd3NReXh5N2xTU3IwbkRwcDJFT1BXYzExU3NLMVNkZ3RR?oc=5",
+      "source_url": "https://www.wsj.com/tech/nvidia-tells-partners-to-pause-shipments-to-southeast-asia-5b791cb0",
       "is_followup": false
     },
     {
@@ -767,7 +767,7 @@
       "summary": "삼성전자가 4나노 공정 기반의 완전 디지털 통신 관문 기술을 확보했다고 전자신문이 보도했습니다. 이번 기술 확보는 향후 커스텀 HBM(고대역폭 메모리) 고도화를 위한 핵심 기반이 될 것으로 전해졌습니다. 기존 아날로그 방식 대비 디지털 통신 기술을 적용함으로써 차세대 맞춤형 HBM의 인터페이스 성능을 강화하려는 시도로 풀이됩니다. 다만 구체적인 양산 적용 시점과 고객사 공급 일정 등은 후속 확인이 필요합니다.",
       "takeaway": "4나노 기반 디지털 통신 기술 확보는 삼성전자의 커스텀 HBM 베이스다이 경쟁력과 선단 공정 연계 역량을 높이는 데 의미가 있습니다.",
       "source_name": "전자신문",
-      "source_url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBXeDhzV0FwdDBsQVZfelZaQk1xNkdBSV9HOHZaSHRfdFU2TTdnZWdyNk52RmxraUFLa3A5Nm5ZVmRjZld4TXV1QkxQUnJGdw?oc=5",
+      "source_url": "https://www.etnews.com/20261126000308",
       "is_followup": false
     },
     {
@@ -781,7 +781,7 @@
       "summary": "로이터는 복수의 소식통을 인용해 TSMC가 중국향 AI 칩에 대한 제한 조치를 한층 강화했다고 보도했습니다. 이번 조치는 미국이 새로운 규정을 통해 기존 반도체 제조상의 허점을 차단한 데 따른 대응으로 전해졌습니다. 이에 따라 TSMC는 중국 고객사 대상 첨단 AI 칩 생산 및 공급과 관련한 준수 기준을 더욱 엄격하게 적용하게 되었습니다. 구체적인 제한 대상 공정이나 매출 영향에 대한 공식 수치는 보도되지 않았으며, 추가적인 공식 확인이 필요한 상황입니다.",
       "takeaway": "미국의 대중 수출 규제 강화가 글로벌 파운드리 공급망 전반의 중국향 AI 칩 접근성을 지속적으로 제약하는 요인으로 작용하고 있습니다.",
       "source_name": "Reuters",
-      "source_url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNc1pDUGRULVJNeGdkT21ERVNzMEl6RHJKTEtLRWFFQjFpYjdxWU5NMmM3Zl8zUzlHQUd3UzJlNE1UV2tlZnZFTEZrNnRKSWU1Y1lkSU1ISmF6U1JGNWNEeUJETVpHNDI5QTEwMWJTTmRraUgyaDR2RUJ1UlRadVJZMW9MUTZCeXdpZHRZRWl1X1VIZ0xBbllSWEUxMGxmdmllVFgxbmxuTmljOFFBTUkyUGR2NDRfTmM0Rm5xcXFxaHk?oc=5",
+      "source_url": "https://www.reuters.com/world/china/tsmc-tightens-china-ai-chip-curbs-new-us-rules-close-manufacturing-loophole-2026-11-19/",
       "is_followup": false
     },
     {
@@ -795,7 +795,7 @@
       "summary": "NVIDIA 이사회가 국가 안보 및 수출 통제 감독 위원회를 공식적으로 신설하였습니다. 해당 위원회는 급변하는 글로벌 무역 환경과 각국 정부의 반도체 수출 규제 대응 체계를 강화하기 위해 설립되었습니다. 이를 통해 미국 정부의 수출 통제 지침을 준수하며 제품 공급망의 안정성을 확보하고 리스크 관리를 체계화할 계획입니다.",
       "takeaway": "정부 규제 대응을 위한 전담 기구를 통해 수출 리스크 관리 체계를 강화하려는 전략입니다.",
       "source_name": "NVIDIA Newsroom",
-      "source_url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQWDZiLU4xOS11RzRYaDZaQTNEbjNUYVAyTGtyazd1akRpVDYyTVZyanJ6WTBmc3lMamdVdFZ4Y0V0d3EtTmttZ3VOZ3IydThUcXN2b2RBRU5sQ2hsWm9yWXV2V0JGQ1B5eG42VzQxQkt4czl1SFBzTDZCd1NwNS1xSkJWRHRTUnFqLTBTazdVRTF1T3FudDE4dFZpLWViUzlvdkhseEVkUEcwc09ERU8zdDVfanFsMnV5elR1NFlndDhVTTZXSVlNTg?oc=5",
+      "source_url": "https://nvidianews.nvidia.com/news/nvidia-board-of-directors-establishes-national-security-and-export-control-oversight-committee",
       "is_followup": false
     },
     {
@@ -809,7 +809,7 @@
       "summary": "NVIDIA가 과학, 공학 및 분석 분야의 AI 에이전트 가속을 위한 새로운 GPU인 Rubin HPC를 발표했습니다. 해당 제품은 고성능 컴퓨팅 환경에서 복잡한 시뮬레이션과 데이터 분석 성능을 극대화하도록 설계되었습니다. 특히 과학적 발견과 엔지니어링 최적화를 위한 연산 능력을 대폭 강화하여 연구 개발 효율성을 높이는 데 집중했습니다. 차세대 아키텍처를 통해 기존 시스템 대비 연산 처리량과 에너지 효율성을 개선한 것이 특징입니다.",
       "takeaway": "HPC 특화 Rubin GPU 라인업 확대를 통해 산업용 AI 가속기 시장의 지배력을 더욱 공고히 할 것으로 보입니다.",
       "source_name": "NVIDIA Blog",
-      "source_url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE45VUN4TFNYSi04aUh5dFJOTUNGRUYtbnFrVGI1NkVPaTRibDludFZST2JYd29ETkQ4Y0xJUURqcmNYWERkajZKZ0JZSFRUQ2RmSWc?oc=5",
+      "source_url": "https://blogs.nvidia.com/blog/rubin-hpc/",
       "is_followup": false
     },
     {
@@ -823,7 +823,7 @@
       "summary": "월스트리트저널은 중국 최대 파운드리 기업인 SMIC가 AI 수요 증가에 힘입어 사상 최대 매출을 기록했다고 보도했습니다. 같은 기간 SMIC의 순이익은 기존 대비 두 배 수준으로 크게 증가한 것으로 전해졌습니다. 이번 실적은 대외 규제 환경 속에서도 중국 내 AI 관련 반도체 수요 확대가 SMIC의 가동률과 매출 성장을 뒷받침하고 있음을 보여줍니다. 다만 향후 분기 매출 가이던스나 공정별 비중 등 세부 수치는 이번 요약 자료에 포함되지 않았습니다.",
       "takeaway": "중국 내 AI 반도체 자급 수요가 확대되면서 SMIC의 실적 성장세가 글로벌 파운드리 시장의 중요한 변수로 부상하고 있습니다.",
       "source_name": "WSJ",
-      "source_url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQZ1UwVEFUV2t6MDF4SEl1NERkQ0pJN0NEVFh3N0Z4aXhYWFExdjI2d3lDMlV2VkZialMwc1NIRWRzeUo2T0ZIV293M1A2emFuNkphM05zdzZzN1cteklNQkEzZGRVaDdsdmt4SWhSSzZoQ1dheHpvQk5zWDNRekYxVWVWWlpiR3hSdnRmN0YzM0xLSnBGWlZzZnlNdFRUaWIwNkdwTnJtZ1BfbW1QMDdRQldMbjJhOE5YZ0E?oc=5",
+      "source_url": "https://www.wsj.com/business/earnings/chinas-smic-doubles-profit-posts-record-revenue-on-ai-spillover-effects-0606debc",
       "is_followup": false
     },
     {
@@ -837,7 +837,7 @@
       "summary": "Applied Materials가 강력한 AI 칩 수요에 힘입어 시장 예상치를 웃도는 분기 매출 전망치를 제시했다고 Reuters가 보도했습니다. AI 가속기 및 고대역폭 메모리 등 첨단 반도체 생산 확대로 인해 전공정 장비 발주가 견조하게 이어지고 있는 흐름을 반영한 결과입니다. 구체적인 매출 수치와 세부 부문별 실적 가이던스는 보도 원문에 포함되어 있지 않으나, 전반적인 반도체 설비투자 회복세가 장비 실적 전망에 긍정적으로 작용하고 있습니다.",
       "takeaway": "AI 반도체 중심의 첨단 공정 설비투자 수요가 전공정 장비 업체의 실적 가이던스를 지지하고 있습니다.",
       "source_name": "Reuters",
-      "source_url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNeVJYSC1hal9odmptblkwc25YV0pZQXBaaTd0SGFyMW5tT1ZtNzZaTlN0OGFnY2I0dnI3ZmZRaXpwUThvZW5kay1tMElieklOVVZLTDFBTmtQbkpiSWpUZzlLNnZPRmlJSkxoWVZhZGlveTdzNjVsN0ZtZUVMMnk2REQtYmRHRzQwMDhNMVBYQXVQbjBpcHNNYnFWWldTbUItYV9pT1hMYkwwZi1jS0pvZXp4eHJhbHE4OEp6RW13?oc=5",
+      "source_url": "https://www.reuters.com/business/applied-materials-forecasts-quarterly-revenue-above-estimates-strong-ai-chip-2026-11-12/",
       "is_followup": false
     },
     {
@@ -851,7 +851,7 @@
       "summary": "AMD가 삼성전자와 차세대 반도체 테스트 인프라 구축 및 고도화를 위해 협력한다고 전자신문이 보도했습니다. 이번 협력은 고성능 AI 가속기 및 차세대 칩의 신뢰성과 수율 검증을 강화하기 위한 공급망 협업체계 구축의 일환입니다. 세부적인 협력 규모와 구체적인 적용 제품군은 공개된 요약본에 명시되어 있지 않으나, 양사 간 후공정 및 테스트 영역에서의 기술 연대가 확대되고 있음을 시사합니다.",
       "takeaway": "차세대 반도체의 복잡도가 높아지면서 팹리스와 종합반도체기업 간 테스트 인프라 협력이 공급망 경쟁력의 핵심 요소로 부상하고 있습니다.",
       "source_name": "전자신문",
-      "source_url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE51NU1SY0VwWllacUVabl9NdHh0UHo5dE03WlZSQmxtQWFJQ21fUE9jMTFDTkFxQmI3TkN3SlVkd195N2daN09LQktrLUQxUQ?oc=5",
+      "source_url": "https://www.etnews.com/20261111000326",
       "is_followup": false
     },
     {
@@ -865,7 +865,7 @@
       "summary": "Qualcomm이 SpaceX의 Starlink Mobile 서비스 구축을 위한 5G 네트워크 기술 및 칩셋 솔루션을 공급합니다. 이번 협력을 통해 SpaceX는 Starlink Mobile의 전국적인 5G 네트워크 확장 속도를 높이고 연결성을 강화할 예정입니다. Qualcomm의 최신 모뎀-RF 시스템의 통합과 최적화가 핵심적인 역할을 수행하게 됩니다.",
       "takeaway": "위성 통신과 지상 5G 네트워크의 융합을 통해 Qualcomm의 연결성 솔루션 적용 범위가 우주 인프라 영역으로 확대되었습니다.",
       "source_name": "Qualcomm",
-      "source_url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNQ3pGdGZwT3U0Z2JZQy15cENOSVRzWkNHRTlhSUFuT083SEhHRy1DZ09vMUNiaWh0T2JqaGptNFBOdlAwYms0TEhTSU5Za1JvMG1fZDFFREZXU05rUWhwVUdHekczcVhxckRCTjg0VVVvZjk1MjM4U0ZNSDYyUWQ0dGxHazJxTWF0RHZlNWhHb3RrbEdtVkZhbnRDdXNIcENRZHBybFdrRUNHbm5pYk9uTA?oc=5",
+      "source_url": "https://www.qualcomm.com/news/releases/2026/11/spacex-selects-qualcomm-to-accelerate-starlink-mobile-s-nationwi",
       "is_followup": false
     },
     {
@@ -879,7 +879,7 @@
       "summary": "중국 CXMT가 4F² 공정 기술을 적용한 6세대 D램 시제품의 검증을 완료하였습니다. 회사는 해당 시제품의 성능과 신뢰성을 확인하였으며, 이를 바탕으로 향후 점진적인 양산 체제로 전환할 계획이라고 밝혔습니다. 이번 성과는 중국 내 메모리 반도체 자립도를 높이는 전략의 일환으로 평가받고 있습니다.",
       "takeaway": "중국 메모리 업체가 선단 공정 D램 시제품 검증을 통해 양산 진입을 추진하며 기술 격차 축소에 집중하고 있습니다.",
       "source_name": "연합뉴스",
-      "source_url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1YOE92MzItYVRlLU1YQ2t2d0dLTElJa0NuWEhYb3liVXl1OWRpNHlRNkFMS2tnOXVpbEtvbnkwX0RNOXE3VUJ4c2JjZDNwT19MSzNBX1U5UDdjMWfSAWBBVV95cUxQWURWUURSaUdfZ29GT3pHSjRkNDcxNmNWOVJFSy1lSVN1U0FGeFBqdUk0bjlKYzlQbEhvcnVybU1mY1VSQmgyYS1lYzgyT0luVFhxS1BGeEtBZDhyS0ZEZ0w?oc=5",
+      "source_url": "https://www.yna.co.kr/view/AKR20261101023300089",
       "is_followup": false
     }
   ]
