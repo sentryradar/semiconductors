@@ -775,7 +775,8 @@ class SemiNewsItem(BaseModel):
     summary: str = Field(..., min_length=160, max_length=560)
     takeaway: str = Field(..., min_length=12, max_length=220)
     source_name: str = Field(..., min_length=2, max_length=60)
-    source_url: str = Field(..., min_length=12, max_length=400)
+    candidate_index: int | None = None
+    source_url: str = Field(default="", max_length=1000)
     is_material_followup: bool = False
     followup_type: Literal["양산·출시", "설비투자", "수출 규제", "해당 없음"] = "해당 없음"
     is_semiconductor_scope: bool = True
@@ -795,14 +796,14 @@ class SemiNewsItem(BaseModel):
     @field_validator("source_url")
     @classmethod
     def validate_source_url(cls, value: str) -> str:
-        cleaned = value.strip()
+        cleaned = str(value or "").strip()
         if not cleaned.startswith(("https://", "http://")):
             raise ValueError("source_url must start with https:// or http://")
+        if re.search(r"[\s\x00-\x1f\x7f]", cleaned):
+            raise ValueError("source_url must not contain whitespace or control characters")
         host = urlparse(cleaned).netloc.lower()
-        if host == "news.google.com" or host.endswith(".news.google.com"):
-            return cleaned
-        if not any(host == dom or host.endswith(f".{dom}") for dom in ALLOWED_SOURCE_DOMAINS):
-            raise ValueError(f"Unsupported semiconductor news source domain: {host}")
+        if not host:
+            raise ValueError("source_url must include a valid host")
         return cleaned
 
 
@@ -1263,11 +1264,146 @@ def build_triage_prompt(
     )
 
 
+def _is_google_news_host(url: str) -> bool:
+    host = urlparse(str(url or "").strip()).netloc.lower()
+    return host == "news.google.com" or host.endswith(".news.google.com")
+
+
+def _is_bad_redirect_host(url: str) -> bool:
+    host = urlparse(str(url or "").strip()).netloc.lower()
+    return any(
+        host == bh or host.endswith(f".{bh}")
+        for bh in ("news.google.com", "consent.google.com", "accounts.google.com")
+    )
+
+
+def resolve_google_news_url(url: str) -> tuple[str, str]:
+    """Decode a Google News RSS URL into the canonical publisher URL.
+
+    Returns (resolved_url, status) where status is 'ok', 'broken', or 'fallback'.
+    """
+    cleaned = str(url or "").strip()
+    if not _is_google_news_host(cleaned):
+        return cleaned, "ok"
+    if re.search(r"[\s\x00-\x1f\x7f]", cleaned):
+        return "", "broken"
+    browser_headers = {
+        "User-Agent": (
+            "Mozilla/5.0 (Windows NT 10.0; Win64; x64) "
+            "AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+        )
+    }
+    try:
+        resp = requests.get(cleaned, headers=browser_headers, timeout=10, allow_redirects=True)
+        if resp.status_code in (400, 404, 410):
+            return "", "broken"
+        if resp.status_code == 429 or resp.status_code >= 500 or not resp.ok:
+            return cleaned, "fallback"
+        final_host = urlparse(resp.url).netloc.lower()
+        if any(
+            final_host == bh or final_host.endswith(f".{bh}")
+            for bh in ("consent.google.com", "accounts.google.com")
+        ):
+            return cleaned, "fallback"
+        html_text = resp.text
+        m_sig = re.search(r'data-n-a-sg="([^"]+)"', html_text)
+        m_ts = re.search(r'data-n-a-ts="([^"]+)"', html_text)
+        m_id = re.search(r'data-n-a-id="([^"]+)"', html_text)
+        if not (m_sig and m_ts and m_id):
+            return cleaned, "fallback"
+        payload = [
+            [
+                [
+                    "Fbv4je",
+                    json.dumps(
+                        [
+                            "garturlreq",
+                            [
+                                ["X", "X", ["X", "X"], None, None, 1, 1, "US:en", None, 1, None, None, None, None, None, 0, 1],
+                                "X",
+                                "X",
+                                1,
+                                [1, 1, 1],
+                                1,
+                                1,
+                                None,
+                                0,
+                                0,
+                                None,
+                                0,
+                            ],
+                            m_id.group(1),
+                            int(m_ts.group(1)),
+                            m_sig.group(1),
+                        ]
+                    ),
+                    None,
+                    "generic",
+                ]
+            ]
+        ]
+        batch_resp = requests.post(
+            "https://news.google.com/_/DotsSplashUi/data/batchexecute",
+            data={"f.req": json.dumps(payload)},
+            headers={
+                "Content-Type": "application/x-www-form-urlencoded;charset=UTF-8",
+                "User-Agent": browser_headers["User-Agent"],
+            },
+            timeout=10,
+        )
+        if batch_resp.status_code == 429 or batch_resp.status_code >= 500 or not batch_resp.ok:
+            return cleaned, "fallback"
+        for line in batch_resp.text.splitlines():
+            s = line.strip()
+            if s.startswith("[") and "garturlres" in s:
+                outer = json.loads(s)
+                inner = json.loads(outer[0][2])
+                if isinstance(inner, list) and len(inner) >= 2 and isinstance(inner[1], str):
+                    candidate = inner[1].strip()
+                    if (
+                        candidate.startswith(("https://", "http://"))
+                        and not re.search(r"[\s\x00-\x1f\x7f]", candidate)
+                        and not _is_bad_redirect_host(candidate)
+                    ):
+                        return candidate, "ok"
+        if '["wrb.fr","Fbv4je",null,null,null,[5]' in batch_resp.text:
+            return "", "broken"
+        return cleaned, "fallback"
+    except (requests.RequestException, ValueError, KeyError, IndexError, TypeError):
+        return cleaned, "fallback"
+
+
+def bind_grounded_source_url(raw_item: Any, chunk: list[dict[str, str]]) -> bool:
+    """Deterministically bind source_url from the input candidate chunk before Pydantic validation."""
+    if not isinstance(raw_item, dict):
+        return False
+    chunk_urls = {str(c.get("url", "")).strip() for c in chunk if str(c.get("url", "")).strip()}
+    chunk_rss_to_url = {
+        str(c.get("rss_url", "")).strip(): str(c.get("url", "")).strip()
+        for c in chunk
+        if str(c.get("rss_url", "")).strip() and str(c.get("url", "")).strip()
+    }
+    cand_idx = raw_item.get("candidate_index")
+    if isinstance(cand_idx, int) and not isinstance(cand_idx, bool) and 0 <= cand_idx < len(chunk):
+        bound_url = str(chunk[cand_idx].get("url", "")).strip()
+        if bound_url:
+            raw_item["source_url"] = bound_url
+            return True
+    raw_url = str(raw_item.get("source_url", "")).strip()
+    if raw_url in chunk_urls:
+        return True
+    if raw_url in chunk_rss_to_url:
+        raw_item["source_url"] = chunk_rss_to_url[raw_url]
+        return True
+    print(f"[SKIP ungrounded source_url] {raw_url}", flush=True)
+    return False
+
+
 def enrich_selected_candidates_with_body(
     candidates: list[dict[str, str]],
     max_chars: int = 2500,
 ) -> list[dict[str, str]]:
-    """Fetch public article body excerpts for Stage 1-selected non-Google-News candidates."""
+    """Resolve Google News URLs and fetch public article body excerpts for Stage 1-selected candidates."""
     enriched_list: list[dict[str, str]] = []
     browser_headers = {
         "User-Agent": (
@@ -1277,9 +1413,20 @@ def enrich_selected_candidates_with_body(
     }
     for cand in candidates:
         enriched = dict(cand)
-        url = str(cand.get("url", "")).strip()
+        rss_url = str(cand.get("rss_url") or cand.get("url") or "").strip()
+        if not rss_url:
+            continue
+        enriched["rss_url"] = rss_url
+        resolved_url, status = resolve_google_news_url(str(cand.get("url", "")).strip())
+        if status == "broken":
+            print(f"[SKIP broken Google News URL] {rss_url}", flush=True)
+            continue
+        if resolved_url != rss_url and _is_google_news_host(rss_url):
+            print(f"[ResolveGNews] {rss_url[:60]} -> {resolved_url[:80]}", flush=True)
+        enriched["url"] = resolved_url
+        url = resolved_url
         host = urlparse(url).netloc.lower()
-        if not url or host == "news.google.com" or host.endswith(".news.google.com"):
+        if not url or _is_google_news_host(url):
             enriched_list.append(enriched)
             continue
         try:
@@ -1342,7 +1489,8 @@ def build_prompt(
         else ""
     )
     active_keys_text = ", ".join(active_story_keys) if active_story_keys else "없음"
-    candidates_json = json.dumps(candidates, ensure_ascii=False, indent=2)
+    indexed_candidates = [dict(cand, candidate_index=idx) for idx, cand in enumerate(candidates)]
+    candidates_json = json.dumps(indexed_candidates, ensure_ascii=False, indent=2)
     return (
         period_line
         + "포함 범위 (오직 아래 글로벌 반도체 기업 및 공급망 주제만 수집):\n"
@@ -1366,7 +1514,7 @@ def build_prompt(
         "- 단정적·과장된 평가 금지: 특히 공식 확인 전인 수율·양산 루머나 단일 기업의 전망치에 대해 '독점 체제가 무너졌다', '완전히 따라잡았다', '시장을 장악했다' 같은 단정 표현을 쓰지 마십시오. '~라고 밝혔습니다', '~로 보도되었습니다', '양산 검증이 남아 있습니다'처럼 출처 귀속과 확인 상태를 객관적으로 서술하십시오.\n"
         "- 사실·수치·공정·공급망 영향 중심의 건조하고 객관적인 리서치 에디터 어조를 일관되게 유지하십시오.\n\n"
         "출처 및 카드 압축 작성 원칙 (Google Search 그라운딩 미사용):\n"
-        "1. 아래 1차 선별을 통과한 후보 목록의 URL과 사실만 바탕으로 작성하고, 후보에 없는 수치나 URL을 지어내지 마십시오.\n"
+        "1. 아래 1차 선별을 통과한 후보 목록의 사실만 바탕으로 작성하고, 반드시 해당 후보의 정수 `candidate_index`를 그대로 반환하십시오. 후보에 없는 수치나 URL을 지어내지 마십시오.\n"
         "2. 공신력 검증, source_type 및 원문 제목 병기: tier1_official(기업 공식 뉴스룸·정부 기관)은 source_type='공식', tier2_wire/tier3_media(신뢰 통신사·국영/공영 방송·전문 매체)는 source_type='뉴스'로 표기하십시오. tier3_media 미만 출처는 절대 포함하지 마십시오. 특히 tier2_wire 및 tier3_media의 외국어 기사는 반드시 original_title에 원문 제목을 그대로 병기하되, ' - Reuters', ' - Bloomberg.com' 같은 언론사 접미사는 절대 포함하지 마십시오(한국어 원문 기사 또는 공식 발표는 original_title=\"\").\n"
         "3. 태그 규칙: topic에는 '/'로 여러 주제를 묶지 말고 반드시 단일 태그(예: 'AI 칩', '파운드리', '메모리', '장비', '패키징', '공정 기술', '아날로그', '수출 규제', '설비투자', '실적', '공급망', '아키텍처', '인수합병') 1개만 작성하십시오.\n"
         "4. 요약 길이(최소 3줄~최대 5줄) 및 핵심 키워드 보존: summary는 PC 기준 최소 3줄~최대 5줄(180~520자, 최소 3문장, 모든 문장 '~습니다/~입니다' 체)로 작성하십시오. 기사에 등장하는 핵심 고유명사(칩셋명·아키텍처·공정 노드·장비명·팹 위치·규제 기관명)와 핵심 수치(투자 금액·수율·대역폭·출하 일정·매출)를 절대 빠뜨리지 말고 구체적으로 반영하십시오. takeaway에는 과장 없이 1줄 공급망·산업 시사점('~습니다/~입니다' 체)을 작성하십시오.\n"
@@ -1593,9 +1741,18 @@ def prune_expired_reports(
 
 
 def verify_live_source_url(url: str) -> bool:
+    cleaned = str(url or "").strip()
+    if not cleaned.startswith(("https://", "http://")) or re.search(r"[\s\x00-\x1f\x7f]", cleaned):
+        return False
+    browser_headers = {
+        "User-Agent": (
+            "Mozilla/5.0 (Windows NT 10.0; Win64; x64) "
+            "AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+        )
+    }
     try:
-        resp = requests.get(url, headers=HTTP_HEADERS, timeout=6, allow_redirects=True, stream=True)
-        if resp.status_code in (404, 410):
+        resp = requests.get(cleaned, headers=browser_headers, timeout=6, allow_redirects=True, stream=True)
+        if resp.status_code in (400, 404, 410):
             return False
         final_path = urlparse(resp.url).path.rstrip("/").lower()
         if final_path in ("", "/changelog", "/news", "/blog", "/articles", "/press"):
@@ -1748,16 +1905,21 @@ def request_gemini_semi_news(
 
     for chunk_idx in range(total_chunks):
         chunk = candidates[chunk_idx * batch_size : (chunk_idx + 1) * batch_size]
-        chunk_urls = {str(c.get("url", "")).strip() for c in chunk if str(c.get("url", "")).strip()}
+        chunk_urls = {
+            u
+            for c in chunk
+            for u in (str(c.get("url", "")).strip(), str(c.get("rss_url", "")).strip())
+            if u
+        }
         if time.monotonic() - run_start > budget_sec:
             print(
                 f"[TimeGuard] Budget {budget_sec}s exceeded at batch {chunk_idx + 1}/{total_chunks}; keeping remaining URLs unseen.",
                 flush=True,
             )
             for rem_cand in candidates[chunk_idx * batch_size :]:
-                u = str(rem_cand.get("url", "")).strip()
-                if u:
-                    failed_urls.add(u)
+                for u in (str(rem_cand.get("url", "")).strip(), str(rem_cand.get("rss_url", "")).strip()):
+                    if u:
+                        failed_urls.add(u)
             break
         print(
             f"[Draft] Stage 2 batch {chunk_idx + 1}/{total_chunks} ({len(chunk)} selected candidates, gemma_safe={is_gemma_backfill})",
@@ -1794,9 +1956,9 @@ def request_gemini_semi_news(
             if consecutive_failures >= 3:
                 quota_exhausted = True
                 for rem_cand in candidates[(chunk_idx + 1) * batch_size :]:
-                    u = str(rem_cand.get("url", "")).strip()
-                    if u:
-                        failed_urls.add(u)
+                    for u in (str(rem_cand.get("url", "")).strip(), str(rem_cand.get("rss_url", "")).strip()):
+                        if u:
+                            failed_urls.add(u)
                 print("[CircuitBreaker] 3 consecutive batch failures; stopping early to preserve remaining URLs.", flush=True)
                 break
             continue
@@ -1809,6 +1971,8 @@ def request_gemini_semi_news(
         if not isinstance(raw_items, list):
             continue
         for raw_item in raw_items:
+            if not bind_grounded_source_url(raw_item, chunk):
+                continue
             try:
                 validated_items.append(SemiNewsItem.model_validate(raw_item))
             except ValidationError as exc:
@@ -1900,6 +2064,12 @@ def main(argv: list[str] | None = None) -> int:
         enriched_selected = enrich_selected_candidates_with_body(
             selected_candidates, max_chars=1200 if is_gemma_bf else 2500
         )
+        for cand in enriched_selected:
+            src_name = str(cand.get("source_name", "")).strip()
+            if src_name:
+                for u in (str(cand.get("url", "")).strip(), str(cand.get("rss_url", "")).strip()):
+                    if u:
+                        candidate_source_by_url[u] = src_name
         (
             candidates,
             draft_model,
